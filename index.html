@@ -75,18 +75,26 @@
     .search-bar {
       display: flex; align-items: center; gap: 10px;
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; padding: 0 16px; box-shadow: var(--shadow);
+      border-radius: 12px; padding: 6px 6px 6px 16px; box-shadow: var(--shadow);
       transition: border-color .15s ease;
     }
     .search-bar:focus-within { border-color: var(--accent); }
     .search-bar svg { width: 18px; height: 18px; fill: var(--muted); flex: none; }
     .search-bar input {
       flex: 1; min-width: 0; border: none; outline: none; background: transparent;
-      color: var(--text); font-size: 15px; padding: 14px 0;
+      color: var(--text); font-size: 15px; padding: 12px 0;
       font-family: inherit;
     }
     .search-bar input::placeholder { color: var(--muted); }
     .search-bar .count { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .search-btn {
+      flex: none; border: none; cursor: pointer;
+      background: var(--accent); color: #fff; font-family: inherit;
+      font-size: 14px; font-weight: 500; padding: 9px 20px; border-radius: 8px;
+      transition: opacity .15s ease, transform .15s ease;
+    }
+    .search-btn:hover { opacity: .9; }
+    .search-btn:active { transform: scale(.97); }
     .status { font-size: 13px; color: var(--muted); margin: 16px 2px 0; min-height: 20px; }
     .status.error { color: #cf222e; }
     @media (prefers-color-scheme: dark) { .status.error { color: #f85149; } }
@@ -145,12 +153,13 @@
 
     <section id="repos" class="wrap repos-section">
       <h2>项目搜索</h2>
-      <p class="sub">实时搜索 GitHub 上的公开项目，输入关键词即时过滤。</p>
-      <div class="search-bar">
+      <p class="sub">输入关键词，点击「确定」或按回车搜索 GitHub 上的公开项目。</p>
+      <form class="search-bar" id="repo-form" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
-        <input id="repo-search" type="search" placeholder="搜索项目名称、描述或语言…" autocomplete="off" aria-label="搜索 GitHub 项目">
+        <input id="repo-search" type="text" placeholder="搜索项目名称、描述或语言…" autocomplete="off" aria-label="搜索 GitHub 项目">
         <span class="count" id="repo-count"></span>
-      </div>
+        <button class="search-btn" type="submit">确定</button>
+      </form>
       <div class="status" id="repo-status">正在加载 GitHub 项目…</div>
       <div class="repo-grid" id="repo-grid"></div>
     </section>
@@ -164,6 +173,7 @@
 
     (function () {
       var USER = 'ql7lql';
+      var form = document.getElementById('repo-form');
       var input = document.getElementById('repo-search');
       var statusEl = document.getElementById('repo-status');
       var grid = document.getElementById('repo-grid');
@@ -208,7 +218,11 @@
         render(hits);
       }
 
-      input.addEventListener('input', filter);
+      // 点「确定」或按回车均执行搜索，阻止表单默认刷新页面
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        filter();
+      });
 
       // 读取定时任务生成的静态文件，避免 GitHub 匿名 API 限流
       fetch('projects.json?t=' + Date.now())
