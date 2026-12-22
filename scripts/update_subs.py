@@ -34,6 +34,12 @@ EXTRA_URLS = [
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
 ]
 
+# 从 README 区块中排除的失效链接（源站长期拒绝访问 / 403，抓取必然失败）。
+# 按最终抓取 URL（含日期替换后）精确匹配；不想再采集时在此追加即可。
+EXCLUDE_URLS = [
+    "https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d",
+]
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "subs"
 HISTORY_DIR = OUT_DIR / "history"
@@ -96,6 +102,13 @@ def collect_links(readme):
       - (url, True)：含写死日期，抓取前替换为当天日期
     """
     links = extract_links(extract_block(readme))
+    # 过滤失效源（按日期替换后的实际 URL 匹配）
+    excluded = {u.rstrip("/") for u in EXCLUDE_URLS}
+    links = [
+        (raw, needs_date)
+        for raw, needs_date in links
+        if (apply_today(raw) if needs_date else raw).rstrip("/") not in excluded
+    ]
     for item in EXTRA_URLS:
         if isinstance(item, (tuple, list)):
             links.append((item[0], bool(item[1])))
