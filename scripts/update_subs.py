@@ -22,6 +22,17 @@ from pathlib import Path
 
 SOURCE_README = "https://api.github.com/repos/free18/v2ray/contents/README.md"
 MARKER = "———★Clash Meta订阅✶———"
+
+# 手动补充的订阅链接（README 区块之外想额外采集的）。
+# 用法：每行一个链接字符串即可，格式：
+#   "https://example.com/sub.yaml",
+# 若链接里含写死的日期、需要每天自动替换成当天日期，则写成二元组：
+#   ("https://example.com/20261216.yaml", True),
+# 追加新链接后提交推送即可，下一次定时任务会自动带上它（重复链接自动去重）。
+EXTRA_URLS = [
+    "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
+]
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "subs"
 HISTORY_DIR = OUT_DIR / "history"
@@ -68,6 +79,33 @@ def extract_links(block):
         needs_date = "需更改日期" in line
         links.append((url, needs_date))
     return links
+
+
+def collect_links(readme):
+    """合并 README 区块链接与手动补充清单，按实际抓取 URL 去重。
+
+    EXTRA_URLS 支持两种写法：
+      - 字符串：普通链接，不做日期替换
+      - (url, True)：含写死日期，抓取前替换为当天日期
+    """
+    links = extract_links(extract_block(readme))
+    for item in EXTRA_URLS:
+        if isinstance(item, (tuple, list)):
+            links.append((item[0], bool(item[1])))
+        else:
+            links.append((item, False))
+
+    # 按最终抓取 URL 去重（保留首次出现），避免同一链接重复抓取
+    seen = set()
+    unique = []
+    for raw_url, needs_date in links:
+        actual = apply_today(raw_url) if needs_date else raw_url
+        key = actual.rstrip("/")
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append((raw_url, needs_date))
+    return unique
 
 
 def apply_today(url):
@@ -457,7 +495,7 @@ def clean_previous_files(keep):
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     readme = read_source_readme()
-    links = extract_links(extract_block(readme))
+    links = collect_links(readme)
     if not links:
         raise RuntimeError("未解析到任何订阅链接")
 
