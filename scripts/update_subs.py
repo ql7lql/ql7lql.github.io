@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import shutil
 import sys
 import urllib.error
 import urllib.request
@@ -20,7 +21,9 @@ SOURCE_README = "https://api.github.com/repos/free18/v2ray/contents/README.md"
 MARKER = "———★Clash Meta订阅✶———"
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "subs"
+HISTORY_DIR = OUT_DIR / "history"
 STATE_FILE = OUT_DIR / "index.json"
+RETENTION_DAYS = 7
 TIMEOUT = 40
 UA = "Mozilla/5.0 (compatible; SubUpdater/1.0; +https://github.com/ql7lql/ql7lql.github.io)"
 
@@ -155,6 +158,23 @@ def build_html(index):
             "通常是源站临时不可用或拒绝访问；下次运行会自动重试。</div>"
         )
 
+    history = index.get("history", [])
+    if history:
+        chips = "".join(
+            f'<a class="chip" href="history/{html.escape(h["date"])}/" '
+            f'target="_blank" rel="noopener">{html.escape(h["date"])}'
+            f'<span>{h["count"]} 个文件</span></a>'
+            for h in history
+        )
+        history_section = (
+            '<h2>历史归档</h2>'
+            f'<p class="sub">每日快照保留最近 {index.get("retention_days", 7)} 天，'
+            "更早的自动清理。</p>"
+            f'<div class="chips">{chips}</div>'
+        )
+    else:
+        history_section = ""
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -201,6 +221,13 @@ button.copy{{background:var(--btn);color:var(--btnfg);border:none;border-radius:
 padding:6px 10px;font-size:12px;cursor:pointer;white-space:nowrap}}
 button.copy:disabled{{opacity:.7;cursor:default}}
 .muted{{color:var(--mut)}}
+h2{{font-size:17px;margin:32px 0 6px}}
+.chips{{display:flex;flex-wrap:wrap;gap:10px}}
+.chip{{display:inline-flex;flex-direction:column;background:var(--card);
+border:1px solid var(--bd);border-radius:10px;padding:10px 14px;
+color:var(--fg);font-weight:500;text-decoration:none;min-width:120px}}
+.chip:hover{{border-color:var(--btn);text-decoration:none}}
+.chip span{{font-size:11px;color:var(--mut);font-weight:400;margin-top:2px}}
 footer{{margin-top:24px;font-size:12px;color:var(--mut)}}
 code{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg);
 border:1px solid var(--bd);border-radius:4px;padding:1px 5px}}
@@ -222,6 +249,7 @@ border:1px solid var(--bd);border-radius:4px;padding:1px 5px}}
 {''.join(rows)}
 </tbody>
 </table>
+{history_section}
 <footer>订阅地址形如 <code>https://ql7lql.github.io/subs/文件名</code>，复制到 Clash Meta 的「订阅 URL」即可导入。</footer>
 </div>
 <script>
@@ -240,20 +268,93 @@ document.querySelectorAll('button.copy').forEach(function(b){{
 """
 
 
-def beijing_time():
-    """返回北京时间字符串（GitHub Actions 运行在 UTC）。"""
+def beijing_now():
+    """返回北京时间 datetime（GitHub Actions 运行在 UTC）。"""
     utc = datetime.datetime.now(datetime.timezone.utc)
-    bj = utc.astimezone(datetime.timezone(datetime.timedelta(hours=8)))
-    return bj.strftime("%Y-%m-%d %H:%M:%S")
+    return utc.astimezone(datetime.timezone(datetime.timedelta(hours=8)))
 
 
-def write_index(records):
+def beijing_time():
+    """返回北京时间字符串。"""
+    return beijing_now().strftime("%Y-%m-%d %H:%M:%S")
+
+
+def archive_today(records, date_str):
+    """把本次抓取的文件复制到 subs/history/YYYYMMDD/ 归档。"""
+    day_dir = HISTORY_DIR / date_str
+    day_dir.mkdir(parents=True, exist_ok=True)
+    saved = []
+    for r in records:
+        if r.get("file"):
+            src = OUT_DIR / r["file"]
+            if src.exists():
+                shutil.copy2(src, day_dir / r["file"])
+                saved.append(r["file"])
+
+    links = "".join(
+        f'<li><a href="{html.escape(name)}">{html.escape(name)}</a></li>'
+        for name in saved
+    )
+    (day_dir / "index.html").write_text(
+        f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{date_str} 订阅归档</title><style>
+body{{font-family:-apple-system,"PingFang SC",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;
+color:#1f2328;background:#f6f8fa;line-height:1.7}}
+a{{color:#0969da}}li{{margin:6px 0}}h1{{font-size:22px}}
+</style></head><body><h1>{date_str} 订阅归档</h1>
+<p><a href="../">← 返回索引</a> · 共 {len(saved)} 个文件</p><ul>{links}</ul></body></html>""",
+        encoding="utf-8",
+    )
+    return day_dir
+
+
+def clean_old_history():
+    """删除超过 RETENTION_DAYS 天的归档目录，其余全部保留。"""
+    # 保留最近 RETENTION_DAYS 天（含今天），即日期 >= 今天-(N-1) 的归档
+    cutoff = (beijing_now() - datetime.timedelta(days=RETENTION_DAYS - 1)).date()
+    removed = []
+    if not HISTORY_DIR.exists():
+        return removed
+    for path in HISTORY_DIR.iterdir():
+        if not path.is_dir():
+            continue
+        try:
+            day = datetime.datetime.strptime(path.name, "%Y%m%d").date()
+        except ValueError:
+            continue
+        if day < cutoff:
+            for f in path.iterdir():
+                if f.is_file():
+                    f.unlink()
+            path.rmdir()
+            removed.append(path.name)
+    return removed
+
+
+def list_history():
+    """列出保留的归档日期（含每个日期的文件数），供索引页展示。"""
+    result = []
+    if not HISTORY_DIR.exists():
+        return result
+    for path in sorted(HISTORY_DIR.iterdir(), reverse=True):
+        if not path.is_dir() or not re.fullmatch(r"\d{8}", path.name):
+            continue
+        count = sum(1 for f in path.iterdir() if f.is_file() and f.name != "index.html")
+        result.append({"date": path.name, "count": count})
+    return result
+
+
+def write_index(records, history=None):
     now = beijing_time()
+    history = history if history is not None else list_history()
     index = {
         "updated": now,
         "source": "https://github.com/free18/v2ray",
         "total": len(records),
         "ok": sum(1 for r in records if r["status"] == "ok"),
+        "retention_days": RETENTION_DAYS,
+        "history": history,
         "records": records,
     }
     STATE_FILE.write_text(
@@ -329,12 +430,22 @@ def main():
             print(f"[{idx:02d}] FAIL  {url}  ({record['error']})")
         records.append(record)
 
-    # 清理旧文件：保留本次成功生成的文件 + 索引文件
-    keep = {"README.md", "index.json"}
+    # 归档当天采集结果（复制到 history/YYYYMMDD/），保证可回溯一周
+    date_str = beijing_now().strftime("%Y%m%d")
+    day_dir = archive_today(records, date_str)
+    print(f"已归档到 subs/history/{date_str}/")
+
+    # 清理超过 7 天的归档目录
+    removed = clean_old_history()
+    if removed:
+        print(f"已清理过期归档：{', '.join(removed)}")
+
+    # 清理根目录里非本次的订阅文件（保留索引文件与 history 目录）
+    keep = {"README.md", "index.json", "index.html"}
     keep.update(r["file"] for r in records if r["file"])
     clean_previous_files(keep)
 
-    write_index(records)
+    write_index(records, list_history())
     ok = sum(1 for r in records if r["status"] == "ok")
     print(f"\n完成：{ok}/{len(records)} 个源抓取成功")
     return 0 if ok else 1
