@@ -31,6 +31,7 @@ MARKER = "———★Clash Meta订阅✶———"
 # 追加新链接后提交推送即可，下一次定时任务会自动带上它（重复链接自动去重）。
 EXTRA_URLS = [
     "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
+    "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
