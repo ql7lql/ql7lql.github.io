@@ -1,8 +1,8 @@
 # 订阅抓取索引
 
-- 最后更新：2026-12-22 11:23:15
+- 最后更新：2026-12-22 11:26:57
 - 数据源：https://github.com/free18/v2ray （Clash Meta订阅区块）
-- 成功：8/9
+- 成功：9/10
 
 | # | 文件 | 类型 | 大小 | 状态 | 原始链接 |
 |---|------|------|------|------|----------|
@@ -15,3 +15,4 @@
 | 7 | `subs/07_20261222.yml` | text | 16 B | ok | https://clashgithub.com/wp-content/uploads/rss/20261216.yml |
 | 8 | `subs/08_20261222.yaml` | clash-yaml | 13958 B | ok | https://static.v2rayshare.net/2026/12/20261216.yaml |
 | 9 | `subs/09_wzjd-20261222.txt` | base64-subscription | 13817 B | ok | https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt |
+| 10 | `subs/10_clash.yml` | clash-yaml | 21917 B | ok | https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml |
