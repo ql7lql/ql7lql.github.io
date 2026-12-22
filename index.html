@@ -56,17 +56,7 @@
     .nav-links a { color: var(--muted); }
     .nav-links a:hover { color: var(--accent); text-decoration: none; }
 
-    .hero { padding: 88px 0 64px; text-align: center; }
-    .avatar {
-      width: 96px; height: 96px; border-radius: 50%;
-      display: grid; place-items: center; margin: 0 auto 24px;
-      background: var(--accent-soft); color: var(--accent);
-      border: 1px solid var(--border);
-      font-size: 34px; font-weight: 600; letter-spacing: -0.03em;
-    }
-    .hero h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -0.02em; }
-    .hero .tagline { margin: 0 0 8px; font-size: 18px; color: var(--muted); }
-    .hero .location { margin: 0 0 28px; font-size: 14px; color: var(--muted); }
+    .hero { padding: 56px 0 48px; text-align: center; }
     .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
@@ -117,8 +107,7 @@
 
     footer { border-top: 1px solid var(--border); padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: 13px; }
     @media (max-width: 640px) {
-      .hero { padding: 56px 0 48px; }
-      .hero h1 { font-size: 28px; }
+      .hero { padding: 40px 0 36px; }
       .repo-grid { grid-template-columns: 1fr; }
       .nav-links { gap: 14px; }
     }
@@ -138,10 +127,6 @@
 
   <main>
     <div class="wrap hero" id="top">
-      <div class="avatar">QL</div>
-      <h1>你好，我是 ql7lql</h1>
-      <p class="tagline">写代码，做点有意思的东西。</p>
-      <p class="location">欢迎来到我的个人主页</p>
       <div class="buttons">
         <a class="btn primary" href="https://github.com/ql7lql/ql7lql.github.io/tree/main/subs/history" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h6l2 2h10v3H3V3Zm0 6h18l-1.6 11a2 2 0 0 1-2 1.7H6.6a2 2 0 0 1-2-1.7L3 9Zm5 3v2h8v-2H8Z"/></svg>
