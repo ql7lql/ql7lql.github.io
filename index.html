@@ -95,6 +95,7 @@
     }
     .search-btn:hover { opacity: .9; }
     .search-btn:active { transform: scale(.97); }
+    .search-btn:disabled { opacity: .6; cursor: wait; }
     .status { font-size: 13px; color: var(--muted); margin: 16px 2px 0; min-height: 20px; }
     .status.error { color: #cf222e; }
     @media (prefers-color-scheme: dark) { .status.error { color: #f85149; } }
@@ -152,13 +153,13 @@
     </div>
 
     <section id="repos" class="wrap repos-section">
-      <h2>项目搜索</h2>
-      <p class="sub">输入关键词，点击「确定」或按回车搜索 GitHub 上的公开项目。</p>
+      <h2>GitHub 项目搜索</h2>
+      <p class="sub">输入关键词，点击「确定」或按回车搜索整个 GitHub 的公开仓库（按星标排序）；留空则显示我的项目。</p>
       <form class="search-bar" id="repo-form" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
-        <input id="repo-search" type="text" placeholder="搜索项目名称、描述或语言…" autocomplete="off" aria-label="搜索 GitHub 项目">
+        <input id="repo-search" type="text" placeholder="搜索整个 GitHub：项目名、描述、语言或关键字…" autocomplete="off" aria-label="搜索 GitHub 全站项目">
         <span class="count" id="repo-count"></span>
-        <button class="search-btn" type="submit">确定</button>
+        <button class="search-btn" type="submit" id="search-btn">确定</button>
       </form>
       <div class="status" id="repo-status">正在加载 GitHub 项目…</div>
       <div class="repo-grid" id="repo-grid"></div>
@@ -173,12 +174,18 @@
 
     (function () {
       var USER = 'ql7lql';
+      var PER_PAGE = 24;
       var form = document.getElementById('repo-form');
       var input = document.getElementById('repo-search');
       var statusEl = document.getElementById('repo-status');
       var grid = document.getElementById('repo-grid');
       var countEl = document.getElementById('repo-count');
+      var btn = document.getElementById('search-btn');
       var repos = [];
+      var totalCount = 0;
+      var cache = {};
+      var myRepos = [];
+      var myUpdated = '';
 
       function escapeHtml(s) {
         return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -187,7 +194,9 @@
       }
 
       function render(list) {
-        countEl.textContent = list.length + ' / ' + repos.length;
+        countEl.textContent = totalCount > list.length
+          ? list.length + ' / ' + totalCount
+          : String(list.length);
         if (!list.length) {
           grid.innerHTML = '<div class="empty">没有匹配的项目，换个关键词试试。</div>';
           return;
@@ -209,37 +218,105 @@
         }).join('');
       }
 
-      function filter() {
-        var q = input.value.trim().toLowerCase();
-        if (!q) { render(repos); return; }
-        var hits = repos.filter(function (r) {
-          return (r.name + ' ' + (r.description || '') + ' ' + (r.language || '')).toLowerCase().indexOf(q) !== -1;
-        });
-        render(hits);
+      function showMyRepos() {
+        repos = myRepos;
+        totalCount = myRepos.length;
+        statusEl.classList.remove('error');
+        statusEl.textContent = '我的公开项目 · 共 ' + repos.length + ' 个' +
+          (myUpdated ? ' · 更新于 ' + myUpdated : '') +
+          ' · 输入关键词可搜索整个 GitHub';
+        render(repos);
       }
 
-      // 点「确定」或按回车均执行搜索，阻止表单默认刷新页面
+      // 调用 GitHub 全站仓库搜索 API（匿名 10 次/分钟，结果做本地缓存）
+      function searchGithub(q) {
+        if (cache[q]) {
+          repos = cache[q].items;
+          totalCount = cache[q].total;
+          statusEl.classList.remove('error');
+          statusEl.textContent = '「' + q + '」共找到 ' + totalCount + ' 个仓库' +
+            (totalCount > repos.length ? '，显示星标最高的前 ' + repos.length + ' 个' : '');
+          render(repos);
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = '搜索中…';
+        statusEl.classList.remove('error');
+        statusEl.textContent = '正在搜索整个 GitHub…';
+
+        var url = 'https://api.github.com/search/repositories?q=' +
+          encodeURIComponent(q) + '&sort=stars&order=desc&per_page=' + PER_PAGE;
+        var ghLink = 'https://github.com/search?q=' + encodeURIComponent(q) + '&type=repositories';
+
+        fetch(url, { headers: { Accept: 'application/vnd.github+json' } })
+          .then(function (res) {
+            if (!res.ok) {
+              if (res.status === 403 || res.status === 429) throw new Error('rate');
+              if (res.status === 422) throw new Error('invalid');
+              throw new Error('HTTP ' + res.status);
+            }
+            return res.json();
+          })
+          .then(function (data) {
+            var items = (data.items || []).map(function (it) {
+              return {
+                name: it.full_name,
+                description: it.description,
+                language: it.language,
+                stars: it.stargazers_count,
+                forks: it.forks_count,
+                updated: it.pushed_at ? it.pushed_at.slice(0, 10) : '',
+                url: it.html_url
+              };
+            });
+            cache[q] = { items: items, total: data.total_count };
+            repos = items;
+            totalCount = data.total_count;
+            statusEl.textContent = '「' + q + '」共找到 ' + totalCount + ' 个仓库' +
+              (totalCount > items.length ? '，显示星标最高的前 ' + items.length + ' 个' : '');
+            render(repos);
+          })
+          .catch(function (err) {
+            statusEl.classList.add('error');
+            if (err.message === 'rate') {
+              statusEl.innerHTML = '搜索太频繁，GitHub 匿名接口限流（每分钟 10 次），请稍后再试，或前往 ' +
+                '<a href="' + ghLink + '" target="_blank" rel="noopener">GitHub 直接搜索</a>。';
+            } else if (err.message === 'invalid') {
+              statusEl.textContent = '关键词无效，请换个词试试。';
+            } else {
+              statusEl.innerHTML = '搜索失败（' + escapeHtml(err.message) + '），可前往 ' +
+                '<a href="' + ghLink + '" target="_blank" rel="noopener">GitHub 直接搜索</a>。';
+            }
+          })
+          .finally(function () {
+            btn.disabled = false;
+            btn.textContent = '确定';
+          });
+      }
+
+      // 点「确定」或按回车均执行全站搜索，阻止表单默认刷新页面
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        filter();
+        var q = input.value.trim();
+        if (!q) { showMyRepos(); return; }
+        searchGithub(q);
       });
 
-      // 读取定时任务生成的静态文件，避免 GitHub 匿名 API 限流
+      // 初始展示我的公开项目（静态文件，无限流风险）
       fetch('projects.json?t=' + Date.now())
         .then(function (res) {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();
         })
         .then(function (data) {
-          repos = data.projects || [];
-          statusEl.textContent = '共 ' + repos.length + ' 个公开项目' +
-            (data.updated ? ' · 更新于 ' + data.updated : '');
-          render(repos);
+          myRepos = data.projects || [];
+          myUpdated = data.updated || '';
+          showMyRepos();
         })
         .catch(function (err) {
           statusEl.classList.add('error');
-          statusEl.innerHTML = '项目加载失败（' + escapeHtml(err.message) + '），可前往 ' +
-            '<a href="https://github.com/' + USER + '?tab=repositories" target="_blank" rel="noopener">GitHub 仓库列表</a> 查看。';
+          statusEl.innerHTML = '项目列表加载失败（' + escapeHtml(err.message) + '），但你仍可直接输入关键词搜索整个 GitHub。';
         });
     })();
   </script>
