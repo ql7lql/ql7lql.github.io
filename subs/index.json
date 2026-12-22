@@ -1,0 +1,115 @@
+{
+  "updated": "2026-12-22 03:06:25",
+  "source": "https://github.com/free18/v2ray",
+  "total": 9,
+  "ok": 8,
+  "records": [
+    {
+      "index": 1,
+      "source_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+      "fetch_url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
+      "date_replaced": false,
+      "status": "ok",
+      "file": "01_list.meta.yml",
+      "bytes": 516489,
+      "kind": "clash-yaml",
+      "error": null,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "index": 2,
+      "source_url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
+      "fetch_url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
+      "date_replaced": false,
+      "status": "ok",
+      "file": "02_clash_config.yaml",
+      "bytes": 5283,
+      "kind": "clash-yaml",
+      "error": null,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "index": 3,
+      "source_url": "https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d",
+      "fetch_url": "https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d",
+      "date_replaced": false,
+      "status": "failed",
+      "file": null,
+      "bytes": null,
+      "kind": null,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 4,
+      "source_url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
+      "fetch_url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml",
+      "date_replaced": false,
+      "status": "ok",
+      "file": "04_clash-meta-2.yaml",
+      "bytes": 518365,
+      "kind": "clash-yaml",
+      "error": null,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "index": 5,
+      "source_url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
+      "fetch_url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
+      "date_replaced": false,
+      "status": "ok",
+      "file": "05_clash",
+      "bytes": 199993,
+      "kind": "clash-yaml",
+      "error": null,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "index": 6,
+      "source_url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+      "fetch_url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+      "date_replaced": false,
+      "status": "ok",
+      "file": "06_sub",
+      "bytes": 8504,
+      "kind": "base64-subscription",
+      "error": null,
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "index": 7,
+      "source_url": "https://clashgithub.com/wp-content/uploads/rss/20261216.yml",
+      "fetch_url": "https://clashgithub.com/wp-content/uploads/rss/20261222.yml",
+      "date_replaced": true,
+      "status": "ok",
+      "file": "07_20261222.yml",
+      "bytes": 16,
+      "kind": "text",
+      "error": null,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "index": 8,
+      "source_url": "https://static.v2rayshare.net/2026/12/20261216.yaml",
+      "fetch_url": "https://static.v2rayshare.net/2026/12/20261222.yaml",
+      "date_replaced": true,
+      "status": "ok",
+      "file": "08_20261222.yaml",
+      "bytes": 13958,
+      "kind": "clash-yaml",
+      "error": null,
+      "content_type": "text/yaml"
+    },
+    {
+      "index": 9,
+      "source_url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt",
+      "fetch_url": "https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261222.txt",
+      "date_replaced": true,
+      "status": "ok",
+      "file": "09_wzjd-20261222.txt",
+      "bytes": 13817,
+      "kind": "base64-subscription",
+      "error": null,
+      "content_type": "text/plain"
+    }
+  ]
+}
