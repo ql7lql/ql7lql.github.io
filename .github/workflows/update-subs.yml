@@ -29,13 +29,15 @@ jobs:
           python-version: "3.11"
 
       - name: Fetch subscriptions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_subs.py
 
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add subs/
+          git add subs/ projects.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else

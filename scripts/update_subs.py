@@ -37,6 +37,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "subs"
 HISTORY_DIR = OUT_DIR / "history"
 STATE_FILE = OUT_DIR / "index.json"
+PROJECTS_FILE = ROOT / "projects.json"
+GITHUB_USER = "ql7lql"
 RETENTION_DAYS = 7
 FETCH_BUDGET = 20     # 单个源整体时间预算（秒）：连接+读取总时长超此值即跳过
 MAX_BYTES = 8 * 1024 * 1024  # 单文件上限 8MB，避免异常超大响应拖死任务
@@ -359,6 +361,57 @@ def beijing_time():
     return beijing_now().strftime("%Y-%m-%d %H:%M:%S")
 
 
+def write_projects_json():
+    """抓取本账号公开仓库列表，生成首页项目搜索框用的静态 projects.json。
+
+    优先用 GITHUB_TOKEN 环境变量（Actions 里由 secrets.GITHUB_TOKEN 提供）避免
+    匿名限流；失败时保留旧文件，不让订阅抓取主流程受影响。
+    """
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    url = f"https://api.github.com/users/{GITHUB_USER}/repos?per_page=100&sort=updated"
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
+            data = json.load(resp)
+        projects = []
+        for r in data:
+            if r.get("private") or r.get("archived") or r.get("fork"):
+                continue
+            projects.append({
+                "name": r.get("name", ""),
+                "description": r.get("description") or "",
+                "language": r.get("language"),
+                "stars": r.get("stargazers_count", 0),
+                "forks": r.get("forks_count", 0),
+                "updated": (r.get("updated_at") or "")[:10],
+                "url": r.get("html_url", ""),
+            })
+        payload = {
+            "user": GITHUB_USER,
+            "updated": beijing_time(),
+            "count": len(projects),
+            "projects": projects,
+        }
+        PROJECTS_FILE.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        print(f"已生成 projects.json（{len(projects)} 个公开项目）")
+    except Exception as exc:  # noqa: BLE001
+        # 失败时保留旧文件，避免首页搜索框数据丢失
+        if PROJECTS_FILE.exists():
+            print(f"projects.json 更新失败，保留旧文件：{type(exc).__name__}: {exc}")
+        else:
+            PROJECTS_FILE.write_text(
+                json.dumps({"user": GITHUB_USER, "count": 0, "projects": []},
+                           ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            print(f"projects.json 更新失败，已写空列表：{type(exc).__name__}: {exc}")
+
+
 def archive_today(records, stamp):
     """把本次抓取的文件归档到 subs/history/YYYYMMDD_HHMM/。
 
@@ -547,6 +600,10 @@ def main():
     clean_previous_files(keep)
 
     write_index(records, list_history())
+
+    # 更新首页项目搜索框的数据（失败不影响订阅抓取结果）
+    write_projects_json()
+
     ok = sum(1 for r in records if r["status"] == "ok")
     print(f"\n完成：{ok}/{len(records)} 个源抓取成功")
     return 0 if ok else 1

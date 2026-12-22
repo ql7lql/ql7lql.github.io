@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ql7lql 的个人主页">
+  <meta name="description" content="ql7lql 的个人主页 · GitHub 项目搜索">
   <title>ql7lql · 个人主页</title>
   <style>
     :root {
@@ -78,31 +78,48 @@
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
     .btn svg { width: 16px; height: 16px; fill: currentColor; }
 
-    section { padding: 48px 0; border-top: 1px solid var(--border); }
-    h2 { font-size: 22px; margin: 0 0 20px; letter-spacing: -0.01em; }
-    .about p { margin: 0 0 16px; color: var(--muted); }
-    .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-    .skill {
-      padding: 4px 12px; border-radius: 999px; font-size: 13px;
-      background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
-    }
-
-    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .card {
+    /* 项目搜索区 */
+    .repos-section { padding: 48px 0 64px; border-top: 1px solid var(--border); }
+    .repos-section h2 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+    .repos-section .sub { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+    .search-bar {
+      display: flex; align-items: center; gap: 10px;
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 12px; padding: 22px; box-shadow: var(--shadow);
-      transition: transform .15s ease, border-color .15s ease;
+      border-radius: 12px; padding: 0 16px; box-shadow: var(--shadow);
+      transition: border-color .15s ease;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
-    .card h3 { margin: 0 0 8px; font-size: 16px; }
-    .card p { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
-    .card .meta { font-size: 12px; color: var(--muted); }
+    .search-bar:focus-within { border-color: var(--accent); }
+    .search-bar svg { width: 18px; height: 18px; fill: var(--muted); flex: none; }
+    .search-bar input {
+      flex: 1; min-width: 0; border: none; outline: none; background: transparent;
+      color: var(--text); font-size: 15px; padding: 14px 0;
+      font-family: inherit;
+    }
+    .search-bar input::placeholder { color: var(--muted); }
+    .search-bar .count { font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .status { font-size: 13px; color: var(--muted); margin: 16px 2px 0; min-height: 20px; }
+    .status.error { color: #cf222e; }
+    @media (prefers-color-scheme: dark) { .status.error { color: #f85149; } }
+
+    .repo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+    .repo-card {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow);
+      transition: transform .15s ease, border-color .15s ease; color: var(--text);
+    }
+    .repo-card:hover { transform: translateY(-3px); border-color: var(--accent); text-decoration: none; }
+    .repo-card h3 { margin: 0 0 6px; font-size: 15px; word-break: break-word; }
+    .repo-card .desc { margin: 0 0 14px; font-size: 13px; color: var(--muted); min-height: 20px; }
+    .repo-meta { display: flex; gap: 14px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+    .repo-meta .dot { display: inline-flex; align-items: center; gap: 5px; }
+    .lang-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    .empty { text-align: center; color: var(--muted); padding: 32px 0; font-size: 14px; }
 
     footer { border-top: 1px solid var(--border); padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: 13px; }
     @media (max-width: 640px) {
       .hero { padding: 56px 0 48px; }
       .hero h1 { font-size: 28px; }
-      .cards { grid-template-columns: 1fr; }
+      .repo-grid { grid-template-columns: 1fr; }
       .nav-links { gap: 14px; }
     }
   </style>
@@ -112,15 +129,15 @@
     <div class="wrap nav">
       <div class="brand">ql7lql</div>
       <nav class="nav-links">
-        <a href="#about">关于</a>
-        <a href="#projects">项目</a>
-        <a href="#contact">联系</a>
+        <a href="#top">首页</a>
+        <a href="#repos">项目搜索</a>
+        <a href="https://github.com/ql7lql" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <div class="wrap hero">
+    <div class="wrap hero" id="top">
       <div class="avatar">QL</div>
       <h1>你好，我是 ql7lql</h1>
       <p class="tagline">写代码，做点有意思的东西。</p>
@@ -141,57 +158,91 @@
       </div>
     </div>
 
-    <section id="about" class="wrap about">
-      <h2>关于我</h2>
-      <!-- TODO: 把下面的介绍改成你自己的 -->
-      <p>这是我的 GitHub Pages 个人主页。你可以在这里放上自我介绍、正在学习的技术、写过的小项目，以及联系我的方式。</p>
-      <p>页面是纯 HTML + CSS 写的，没有依赖任何框架，直接修改本文件就能更新内容。</p>
-      <div class="skills">
-        <span class="skill">HTML</span>
-        <span class="skill">CSS</span>
-        <span class="skill">JavaScript</span>
-        <span class="skill">Git</span>
-        <span class="skill">持续学习中</span>
+    <section id="repos" class="wrap repos-section">
+      <h2>项目搜索</h2>
+      <p class="sub">实时搜索 GitHub 上的公开项目，输入关键词即时过滤。</p>
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5Zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
+        <input id="repo-search" type="search" placeholder="搜索项目名称、描述或语言…" autocomplete="off" aria-label="搜索 GitHub 项目">
+        <span class="count" id="repo-count"></span>
       </div>
-    </section>
-
-    <section id="projects" class="wrap">
-      <h2>项目</h2>
-      <!-- TODO: 替换成你自己的项目，把 href="#" 改成仓库地址 -->
-      <div class="cards">
-        <article class="card">
-          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目一</a></h3>
-          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
-          <div class="meta">HTML · CSS · JavaScript</div>
-        </article>
-        <article class="card">
-          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目二</a></h3>
-          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
-          <div class="meta">Python · 数据分析</div>
-        </article>
-        <article class="card">
-          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目三</a></h3>
-          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
-          <div class="meta">进行中</div>
-        </article>
-        <article class="card">
-          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">更多作品</a></h3>
-          <p>都放在我的 GitHub 上，欢迎去看看，也欢迎 star。</p>
-          <div class="meta">github.com/ql7lql</div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="wrap">
-      <h2>联系我</h2>
-      <!-- TODO: 换成你常用邮箱 -->
-      <p style="color:var(--muted);margin:0">有想法或者想聊聊？发邮件给我：<a href="mailto:ql7lql@users.noreply.github.com">ql7lql@users.noreply.github.com</a>，也可以在 GitHub 上给我留言。</p>
+      <div class="status" id="repo-status">正在加载 GitHub 项目…</div>
+      <div class="repo-grid" id="repo-grid"></div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">© <span id="year">2026</span> ql7lql · Built with HTML &amp; GitHub Pages</div>
   </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      var USER = 'ql7lql';
+      var input = document.getElementById('repo-search');
+      var statusEl = document.getElementById('repo-status');
+      var grid = document.getElementById('repo-grid');
+      var countEl = document.getElementById('repo-count');
+      var repos = [];
+
+      function escapeHtml(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      function render(list) {
+        countEl.textContent = list.length + ' / ' + repos.length;
+        if (!list.length) {
+          grid.innerHTML = '<div class="empty">没有匹配的项目，换个关键词试试。</div>';
+          return;
+        }
+        grid.innerHTML = list.map(function (r) {
+          var lang = r.language
+            ? '<span class="dot"><span class="lang-dot"></span>' + escapeHtml(r.language) + '</span>'
+            : '';
+          var star = '<span class="dot">★ ' + (r.stars || 0) + '</span>';
+          var fork = '<span class="dot">⑂ ' + (r.forks || 0) + '</span>';
+          var updated = r.updated
+            ? '<span class="dot">更新 ' + escapeHtml(r.updated) + '</span>'
+            : '';
+          return '<a class="repo-card" href="' + escapeHtml(r.url) + '" target="_blank" rel="noopener">' +
+            '<h3>' + escapeHtml(r.name) + '</h3>' +
+            '<p class="desc">' + escapeHtml(r.description || '暂无描述') + '</p>' +
+            '<div class="repo-meta">' + lang + star + fork + updated + '</div>' +
+            '</a>';
+        }).join('');
+      }
+
+      function filter() {
+        var q = input.value.trim().toLowerCase();
+        if (!q) { render(repos); return; }
+        var hits = repos.filter(function (r) {
+          return (r.name + ' ' + (r.description || '') + ' ' + (r.language || '')).toLowerCase().indexOf(q) !== -1;
+        });
+        render(hits);
+      }
+
+      input.addEventListener('input', filter);
+
+      // 读取定时任务生成的静态文件，避免 GitHub 匿名 API 限流
+      fetch('projects.json?t=' + Date.now())
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          repos = data.projects || [];
+          statusEl.textContent = '共 ' + repos.length + ' 个公开项目' +
+            (data.updated ? ' · 更新于 ' + data.updated : '');
+          render(repos);
+        })
+        .catch(function (err) {
+          statusEl.classList.add('error');
+          statusEl.innerHTML = '项目加载失败（' + escapeHtml(err.message) + '），可前往 ' +
+            '<a href="https://github.com/' + USER + '?tab=repositories" target="_blank" rel="noopener">GitHub 仓库列表</a> 查看。';
+        });
+    })();
+  </script>
 </body>
 </html>
