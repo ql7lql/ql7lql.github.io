@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-22 13:28:48",
+  "updated": "2026-12-22 17:40:47",
   "source": "https://github.com/free18/v2ray",
   "total": 10,
   "ok": 9,
   "retention_days": 7,
   "history": [
+    {
+      "date": "20261222_1740",
+      "label": "2026-12-22 17:40",
+      "count": 9
+    },
     {
       "date": "20261222_1328",
       "label": "2026-12-22 13:28",
@@ -19,9 +24,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "01_list.meta.yml",
-      "bytes": 107330,
-      "raw_bytes": 516489,
-      "nodes": 355,
+      "bytes": 104546,
+      "raw_bytes": 511741,
+      "nodes": 347,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -33,9 +38,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "02_clash_config.yaml",
-      "bytes": 6414,
-      "raw_bytes": 5283,
-      "nodes": 28,
+      "bytes": 7520,
+      "raw_bytes": 5940,
+      "nodes": 33,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -75,9 +80,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "05_sub",
-      "bytes": 6060,
-      "raw_bytes": 6060,
-      "nodes": 16,
+      "bytes": 5188,
+      "raw_bytes": 5188,
+      "nodes": 12,
       "kind": "base64-subscription",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
