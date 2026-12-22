@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clash 订阅索引 · ql7lql</title>
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--fg:#1f2328;--mut:#656d76;--bd:#d8dee4;
+--ok:#1a7f37;--okbg:#dafbe1;--bad:#cf222e;--badbg:#ffebe9;--btn:#0969da;--btnfg:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;
+--mut:#8b949e;--bd:#30363d;--ok:#3fb950;--okbg:#12261a;--bad:#f85149;--badbg:#2d1416;
+--btn:#2f81f7;--btnfg:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);font-size:14px;margin:0 0 24px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;
+padding:14px 18px;min-width:120px}
+.stat b{display:block;font-size:22px;font-weight:600}
+.stat span{font-size:12px;color:var(--mut)}
+.note{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--btn);
+border-radius:8px;padding:12px 16px;font-size:13px;color:var(--mut);margin-bottom:20px}
+table{width:100%;border-collapse:collapse;background:var(--card);
+border:1px solid var(--bd);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:500;background:var(--bg)}
+tr:last-child td{border-bottom:none}
+.num{color:var(--mut);width:32px;text-align:center}
+.file{color:var(--btn);font-weight:500;word-break:break-all}
+.detail{font-size:11px;color:var(--mut);margin-top:4px;max-width:360px;
+white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kind{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;
+background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:2px 7px}
+.size{white-space:nowrap;color:var(--mut);font-size:13px}
+.badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.badge.ok{color:var(--ok);background:var(--okbg)}
+.badge.bad{color:var(--bad);background:var(--badbg)}
+.act{width:120px}
+button.copy{background:var(--btn);color:var(--btnfg);border:none;border-radius:6px;
+padding:6px 10px;font-size:12px;cursor:pointer;white-space:nowrap}
+button.copy:disabled{opacity:.7;cursor:default}
+.muted{color:var(--mut)}
+footer{margin-top:24px;font-size:12px;color:var(--mut)}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg);
+border:1px solid var(--bd);border-radius:4px;padding:1px 5px}
+@media(max-width:640px){th:nth-child(3),td:nth-child(3),th:nth-child(4),td:nth-child(4){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Clash 订阅索引</h1>
+<p class="sub">数据源：free18/v2ray 的 Clash Meta 订阅区块 · 每天 07:00 与 17:00 自动更新</p>
+<div class="stats">
+<div class="stat"><b>8/9</b><span>抓取成功</span></div>
+<div class="stat"><b>2026-12-22 11:09:54</b><span>最后更新（北京时间）</span></div>
+</div>
+<div class="note">有 1 个源抓取失败（序号 3），通常是源站临时不可用或拒绝访问；下次运行会自动重试。</div>
+<table>
+<thead><tr><th>#</th><th>文件 / 来源</th><th>类型</th><th>大小</th><th>状态</th><th>操作</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td><a class="file" href="01_list.meta.yml" target="_blank" rel="noopener">01_list.meta.yml</a><div class="detail" title="https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml">https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml</div></td><td><span class="kind">clash-yaml</span></td><td class="size">504.4 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/01_list.meta.yml">复制订阅地址</button></td></tr><tr><td class="num">2</td><td><a class="file" href="02_clash_config.yaml" target="_blank" rel="noopener">02_clash_config.yaml</a><div class="detail" title="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml">https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml</div></td><td><span class="kind">clash-yaml</span></td><td class="size">5.2 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/02_clash_config.yaml">复制订阅地址</button></td></tr><tr><td class="num">3</td><td><span class="muted">—</span><div class="detail" title="HTTPError: HTTP Error 403: Forbidden">HTTPError: HTTP Error 403: Forbidden</div></td><td><span class="kind">—</span></td><td class="size">—</td><td><span class="badge bad">失败</span></td><td class="act"></td></tr><tr><td class="num">4</td><td><a class="file" href="04_clash-meta-2.yaml" target="_blank" rel="noopener">04_clash-meta-2.yaml</a><div class="detail" title="https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml">https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml</div></td><td><span class="kind">clash-yaml</span></td><td class="size">506.2 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/04_clash-meta-2.yaml">复制订阅地址</button></td></tr><tr><td class="num">5</td><td><a class="file" href="05_clash" target="_blank" rel="noopener">05_clash</a><div class="detail" title="https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash">https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash</div></td><td><span class="kind">clash-yaml</span></td><td class="size">195.3 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/05_clash">复制订阅地址</button></td></tr><tr><td class="num">6</td><td><a class="file" href="06_sub" target="_blank" rel="noopener">06_sub</a><div class="detail" title="https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub">https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub</div></td><td><span class="kind">base64-subscription</span></td><td class="size">8.3 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/06_sub">复制订阅地址</button></td></tr><tr><td class="num">7</td><td><a class="file" href="07_20261222.yml" target="_blank" rel="noopener">07_20261222.yml</a><div class="detail" title="https://clashgithub.com/wp-content/uploads/rss/20261222.yml">https://clashgithub.com/wp-content/uploads/rss/20261222.yml</div></td><td><span class="kind">text</span></td><td class="size">16 B</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/07_20261222.yml">复制订阅地址</button></td></tr><tr><td class="num">8</td><td><a class="file" href="08_20261222.yaml" target="_blank" rel="noopener">08_20261222.yaml</a><div class="detail" title="https://static.v2rayshare.net/2026/12/20261222.yaml">https://static.v2rayshare.net/2026/12/20261222.yaml</div></td><td><span class="kind">clash-yaml</span></td><td class="size">13.6 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/08_20261222.yaml">复制订阅地址</button></td></tr><tr><td class="num">9</td><td><a class="file" href="09_wzjd-20261222.txt" target="_blank" rel="noopener">09_wzjd-20261222.txt</a><div class="detail" title="https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261222.txt">https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261222.txt</div></td><td><span class="kind">base64-subscription</span></td><td class="size">13.5 KB</td><td><span class="badge ok">正常</span></td><td class="act"><button class="copy" data-url="subs/09_wzjd-20261222.txt">复制订阅地址</button></td></tr>
+</tbody>
+</table>
+<footer>订阅地址形如 <code>https://ql7lql.github.io/subs/文件名</code>，复制到 Clash Meta 的「订阅 URL」即可导入。</footer>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var url = new URL(b.dataset.url, location.href).href;
+    navigator.clipboard.writeText(url).then(function(){
+      var old=b.textContent; b.textContent='已复制'; b.disabled=true;
+      setTimeout(function(){b.textContent=old;b.disabled=false;},1500);
+    });
+  });
+});
+</script>
+</body>
+</html>

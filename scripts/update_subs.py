@@ -7,6 +7,7 @@
 """
 import base64
 import datetime
+import html
 import json
 import os
 import re
@@ -63,8 +64,9 @@ def extract_links(block):
 
 
 def apply_today(url):
-    """把 URL 里写死的日期替换成今天：20261216 / 2026/12/ 两种形式。"""
-    now = datetime.datetime.now()
+    """把 URL 里写死的日期替换成北京时间今天：20261216 / 2026/12/ 两种形式。"""
+    utc = datetime.datetime.now(datetime.timezone.utc)
+    now = utc.astimezone(datetime.timezone(datetime.timedelta(hours=8)))
     url = re.sub(r"\d{4}/\d{2}/", now.strftime("%Y/%m/"), url)
     url = re.sub(r"\d{8}", now.strftime("%Y%m%d"), url)
     return url
@@ -99,8 +101,154 @@ def classify(data):
     return "text"
 
 
+def human_size(n):
+    if n is None:
+        return "—"
+    if n < 1024:
+        return f"{n} B"
+    if n < 1024 * 1024:
+        return f"{n / 1024:.1f} KB"
+    return f"{n / 1024 / 1024:.2f} MB"
+
+
+def build_html(index):
+    """生成静态索引页 subs/index.html，数据来自本次抓取结果。"""
+    rows = []
+    for r in index["records"]:
+        ok = r["status"] == "ok"
+        badge = (
+            '<span class="badge ok">正常</span>'
+            if ok
+            else '<span class="badge bad">失败</span>'
+        )
+        if r["file"]:
+            file_url = f"subs/{r['file']}"
+            name_cell = (
+                f'<a class="file" href="{html.escape(r["file"])}" '
+                f'target="_blank" rel="noopener">{html.escape(r["file"])}</a>'
+            )
+            copy_btn = (
+                f'<button class="copy" data-url="{html.escape(file_url)}">复制订阅地址</button>'
+            )
+        else:
+            name_cell = '<span class="muted">—</span>'
+            copy_btn = ""
+        detail = r.get("error") or r.get("fetch_url") or r["source_url"]
+        rows.append(
+            "<tr>"
+            f'<td class="num">{r["index"]}</td>'
+            f"<td>{name_cell}<div class=\"detail\" title=\"{html.escape(detail)}\">"
+            f"{html.escape(detail)}</div></td>"
+            f'<td><span class="kind">{html.escape(r.get("kind") or "—")}</span></td>'
+            f'<td class="size">{human_size(r["bytes"])}</td>'
+            f"<td>{badge}</td>"
+            f'<td class="act">{copy_btn}</td>'
+            "</tr>"
+        )
+
+    note = ""
+    if index["ok"] < index["total"]:
+        failed = [r["index"] for r in index["records"] if r["status"] != "ok"]
+        note = (
+            '<div class="note">有 '
+            f"{len(failed)} 个源抓取失败（序号 {', '.join(map(str, failed))}），"
+            "通常是源站临时不可用或拒绝访问；下次运行会自动重试。</div>"
+        )
+
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clash 订阅索引 · ql7lql</title>
+<style>
+:root{{--bg:#f6f8fa;--card:#fff;--fg:#1f2328;--mut:#656d76;--bd:#d8dee4;
+--ok:#1a7f37;--okbg:#dafbe1;--bad:#cf222e;--badbg:#ffebe9;--btn:#0969da;--btnfg:#fff}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;
+--mut:#8b949e;--bd:#30363d;--ok:#3fb950;--okbg:#12261a;--bad:#f85149;--badbg:#2d1416;
+--btn:#2f81f7;--btnfg:#fff}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--fg);
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+line-height:1.6;-webkit-font-smoothing:antialiased}}
+.wrap{{max-width:960px;margin:0 auto;padding:32px 20px 64px}}
+h1{{font-size:24px;margin:0 0 4px;letter-spacing:-.02em}}
+.sub{{color:var(--mut);font-size:14px;margin:0 0 24px}}
+.stats{{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}}
+.stat{{background:var(--card);border:1px solid var(--bd);border-radius:12px;
+padding:14px 18px;min-width:120px}}
+.stat b{{display:block;font-size:22px;font-weight:600}}
+.stat span{{font-size:12px;color:var(--mut)}}
+.note{{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--btn);
+border-radius:8px;padding:12px 16px;font-size:13px;color:var(--mut);margin-bottom:20px}}
+table{{width:100%;border-collapse:collapse;background:var(--card);
+border:1px solid var(--bd);border-radius:12px;overflow:hidden;font-size:14px}}
+th,td{{padding:12px 14px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}}
+th{{font-size:12px;color:var(--mut);font-weight:500;background:var(--bg)}}
+tr:last-child td{{border-bottom:none}}
+.num{{color:var(--mut);width:32px;text-align:center}}
+.file{{color:var(--btn);font-weight:500;word-break:break-all}}
+.detail{{font-size:11px;color:var(--mut);margin-top:4px;max-width:360px;
+white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.kind{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;
+background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:2px 7px}}
+.size{{white-space:nowrap;color:var(--mut);font-size:13px}}
+.badge{{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;white-space:nowrap}}
+.badge.ok{{color:var(--ok);background:var(--okbg)}}
+.badge.bad{{color:var(--bad);background:var(--badbg)}}
+.act{{width:120px}}
+button.copy{{background:var(--btn);color:var(--btnfg);border:none;border-radius:6px;
+padding:6px 10px;font-size:12px;cursor:pointer;white-space:nowrap}}
+button.copy:disabled{{opacity:.7;cursor:default}}
+.muted{{color:var(--mut)}}
+footer{{margin-top:24px;font-size:12px;color:var(--mut)}}
+code{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg);
+border:1px solid var(--bd);border-radius:4px;padding:1px 5px}}
+@media(max-width:640px){{th:nth-child(3),td:nth-child(3),th:nth-child(4),td:nth-child(4){{display:none}}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Clash 订阅索引</h1>
+<p class="sub">数据源：free18/v2ray 的 Clash Meta 订阅区块 · 每天 07:00 与 17:00 自动更新</p>
+<div class="stats">
+<div class="stat"><b>{index["ok"]}/{index["total"]}</b><span>抓取成功</span></div>
+<div class="stat"><b>{html.escape(index["updated"])}</b><span>最后更新（北京时间）</span></div>
+</div>
+{note}
+<table>
+<thead><tr><th>#</th><th>文件 / 来源</th><th>类型</th><th>大小</th><th>状态</th><th>操作</th></tr></thead>
+<tbody>
+{''.join(rows)}
+</tbody>
+</table>
+<footer>订阅地址形如 <code>https://ql7lql.github.io/subs/文件名</code>，复制到 Clash Meta 的「订阅 URL」即可导入。</footer>
+</div>
+<script>
+document.querySelectorAll('button.copy').forEach(function(b){{
+  b.addEventListener('click',function(){{
+    var url = new URL(b.dataset.url, location.href).href;
+    navigator.clipboard.writeText(url).then(function(){{
+      var old=b.textContent; b.textContent='已复制'; b.disabled=true;
+      setTimeout(function(){{b.textContent=old;b.disabled=false;}},1500);
+    }});
+  }});
+}});
+</script>
+</body>
+</html>
+"""
+
+
+def beijing_time():
+    """返回北京时间字符串（GitHub Actions 运行在 UTC）。"""
+    utc = datetime.datetime.now(datetime.timezone.utc)
+    bj = utc.astimezone(datetime.timezone(datetime.timedelta(hours=8)))
+    return bj.strftime("%Y-%m-%d %H:%M:%S")
+
+
 def write_index(records):
-    now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    now = beijing_time()
     index = {
         "updated": now,
         "source": "https://github.com/free18/v2ray",
@@ -111,6 +259,7 @@ def write_index(records):
     STATE_FILE.write_text(
         json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+    (OUT_DIR / "index.html").write_text(build_html(index), encoding="utf-8")
     lines = [
         "# 订阅抓取索引",
         "",
@@ -136,7 +285,7 @@ def clean_previous_files(keep):
     for path in OUT_DIR.iterdir():
         if not path.is_file():
             continue
-        if path.name in ("README.md", "index.json"):
+        if path.name in ("README.md", "index.json", "index.html"):
             continue
         if path.name not in keep:
             path.unlink()
