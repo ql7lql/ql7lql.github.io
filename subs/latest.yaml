@@ -1,12 +1,5 @@
 # 由 ql7lql 本地节点筛选工具生成
-# 生成时间：2026-12-22 14:38:39
-# 有效节点：125/515  |  测试方式：mihomo 真实代理延迟测试
-# 数据源：ql7lql.github.io/subs（8 个文件）
-mixed-port: 7890
-allow-lan: false
-mode: rule
-log-level: warning
-unified-delay: true
+
 proxies:
   - client-fingerprint: chrome
     name: 🇭🇰HK_1|1.1MB/s
@@ -955,6 +948,7 @@ proxies:
     wpayloadsize: 40-90
   - {name: 🇮🇹 意大利 | ITA 3, server: 185.164.175.61, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
   - {name: "🇩🇪 德国 | DEU 8 (2)", server: leviko-sg4106.shopingggg.ir, port: 443, type: vless, uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e, tls: true, encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4, servername: bsay.de, client-fingerprint: chrome, network: ws, ws-opts: {path: /ss, headers: {Host: botw.ircloud.space}}, udp: true}
+
 proxy-groups:
   - name: "♻️ 自动选择"
     type: url-test
@@ -1216,5 +1210,6 @@ proxy-groups:
       - "🇨🇳CN_6|3.5MB/s"
       - "🇮🇹 意大利 | ITA 3"
       - "🇩🇪 德国 | DEU 8 (2)"
+
 rules:
   - "MATCH,🚀 手动选择"
