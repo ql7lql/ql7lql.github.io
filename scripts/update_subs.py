@@ -204,6 +204,150 @@ def classify(data):
     return "text"
 
 
+def clean_yaml(data):
+    """只保留 proxies 节点并去重，重建最小可用 Clash Meta 配置。
+
+    丢弃各源自带的 rules（大量重复的广告拦截规则）、proxy-groups、dns、
+    rule-providers 等配置，避免多个订阅在客户端重复叠加规则、撑大配置。
+    非 YAML 订阅（base64 / 纯节点 URI）原样返回。
+    """
+    text = data.decode("utf-8", "replace")
+    if not re.search(r"^proxies:\s*(#.*)?$", text, flags=re.MULTILINE):
+        return data
+
+    lines = text.splitlines()
+    start = next(i + 1 for i, line in enumerate(lines)
+                 if re.match(r"^proxies:\s*(#.*)?$", line))
+    block = []
+    for line in lines[start:]:
+        if line and not line[0].isspace() and not line.startswith("-"):
+            break
+        block.append(line)
+
+    # 只在同一缩进级别的 "- " 处切分新节点；更深的 "- " 是节点内部嵌套列表
+    # （如 alpn 的列表），不能误当成新节点。
+    items, cur, base_indent = [], [], None
+    for line in block:
+        m = re.match(r"^(\s*)-\s+", line)
+        if m:
+            ind = len(m.group(1))
+            if base_indent is None:
+                base_indent = ind
+            if ind == base_indent:
+                if cur:
+                    items.append(cur)
+                cur = [line]
+                continue
+        if cur:
+            cur.append(line)
+    if cur:
+        items.append(cur)
+
+    name_re = re.compile(r"(^|[\s,{])name:\s*(?:([\"'])(.*?)\2|([^,\n}]+))", re.MULTILINE)
+    seen_keys, seen_names, kept, names = set(), set(), [], []
+
+    for item in items:
+        joined = "\n".join(item)
+        sm = re.search(r"(?:^|[\s,{])server:\s*['\"]?([^,'\"\s}\]]+)", joined, re.MULTILINE)
+        pm = re.search(r"(?:^|[\s,{])port:\s*['\"]?(\d+)", joined, re.MULTILINE)
+        if not (sm and pm):
+            continue
+        key = (sm.group(1).lower(), pm.group(1))
+        if key in seen_keys:
+            continue
+        nm = name_re.search(joined)
+        base_name = ((nm.group(3) if nm.group(2) else nm.group(4)) if nm else "").strip()
+        base_name = base_name or f"node-{len(kept) + 1}"
+        unique_name = base_name
+        suffix = 2
+        while unique_name in seen_names:
+            unique_name = f"{base_name} ({suffix})"
+            suffix += 1
+        seen_keys.add(key)
+        seen_names.add(unique_name)
+
+        # 规范化缩进：首行 "- " 顶格，其余行与 "- " 后的首字段对齐（2 空格）
+        pad = len(item[0]) - len(item[0].lstrip(" ")) + 2
+        norm = ["- " + re.sub(r"^\s*-\s+", "", item[0], count=1)]
+        for line in item[1:]:
+            norm.append("  " + line[pad:] if line.startswith(" " * pad) else "  " + line.lstrip(" "))
+        if unique_name != base_name:
+            block = name_re.sub(
+                lambda m: m.group(1) + "name: " + json.dumps(unique_name, ensure_ascii=False),
+                "\n".join(norm), count=1,
+            )
+            norm = block.splitlines()
+        kept.append("\n".join(norm))
+        names.append(unique_name)
+
+    if not kept:
+        raise ValueError("YAML 中未解析到有效节点，已跳过")
+
+    quoted = [json.dumps(n, ensure_ascii=False) for n in names]
+    out = [
+        "# 由 ql7lql 自动清洗：仅保留节点，已去除冗余分流规则",
+        f"# 节点数：{len(kept)}",
+        "mixed-port: 7890",
+        "allow-lan: false",
+        "mode: rule",
+        "log-level: info",
+        "proxies:",
+    ]
+    for item in kept:
+        out.extend("  " + line for line in item.splitlines())
+    out.extend([
+        "proxy-groups:",
+        '  - name: "♻️ 自动选择"',
+        "    type: url-test",
+        "    proxies:",
+    ])
+    out.extend(f"      - {q}" for q in quoted)
+    out.extend([
+        "    url: http://www.gstatic.com/generate_204",
+        "    interval: 300",
+        "    tolerance: 50",
+        '  - name: "🚀 手动选择"',
+        "    type: select",
+        "    proxies:",
+        '      - "♻️ 自动选择"',
+    ])
+    out.extend(f"      - {q}" for q in quoted)
+    out.extend([
+        "rules:",
+        '  - "MATCH,🚀 手动选择"',
+        "",
+    ])
+    return "\n".join(out).encode("utf-8")
+
+
+def count_nodes(data):
+    """统计订阅中的节点数量，供索引页展示。"""
+    text = data.decode("utf-8", "replace")
+    if re.search(r"^proxies:\s*(#.*)?$", text, flags=re.MULTILINE):
+        lines = text.splitlines()
+        start = next(i + 1 for i, line in enumerate(lines)
+                     if re.match(r"^proxies:\s*(#.*)?$", line))
+        count, base_indent = 0, None
+        for line in lines[start:]:
+            if line and not line[0].isspace() and not line.startswith("-"):
+                break
+            m = re.match(r"^(\s*)-\s+", line)
+            if m:
+                ind = len(m.group(1))
+                if base_indent is None:
+                    base_indent = ind
+                if ind == base_indent:
+                    count += 1
+        return count
+    # base64 订阅或纯节点 URI 列表
+    if re.fullmatch(r"[A-Za-z0-9+/=\r\n]+", text.strip()):
+        try:
+            text = base64.b64decode(text.strip() + "=" * (-len(text.strip()) % 4)).decode("utf-8", "replace")
+        except Exception:
+            pass
+    return sum(1 for line in text.splitlines() if "://" in line)
+
+
 def human_size(n):
     if n is None:
         return "—"
@@ -237,13 +381,16 @@ def build_html(index):
             name_cell = '<span class="muted">—</span>'
             copy_btn = ""
         detail = r.get("error") or r.get("fetch_url") or r["source_url"]
+        size_cell = human_size(r["bytes"])
+        if r.get("nodes") is not None:
+            size_cell += f'<div class="detail">{r["nodes"]} 个节点</div>'
         rows.append(
             "<tr>"
             f'<td class="num">{r["index"]}</td>'
             f"<td>{name_cell}<div class=\"detail\" title=\"{html.escape(detail)}\">"
             f"{html.escape(detail)}</div></td>"
             f'<td><span class="kind">{html.escape(r.get("kind") or "—")}</span></td>'
-            f'<td class="size">{human_size(r["bytes"])}</td>'
+            f'<td class="size">{size_cell}</td>'
             f"<td>{badge}</td>"
             f'<td class="act">{copy_btn}</td>'
             "</tr>"
@@ -545,6 +692,8 @@ def write_index(records, history=None):
     for r in records:
         file_cell = f"`subs/{r['file']}`" if r["file"] else "—"
         size_cell = f"{r['bytes']} B" if r["bytes"] is not None else "—"
+        if r.get("nodes") is not None:
+            size_cell += f"（{r['nodes']} 节点）"
         lines.append(
             f"| {r['index']} | {file_cell} | {r.get('kind') or '—'} | {size_cell} "
             f"| {r['status']} | {r['source_url']} |"
@@ -581,21 +730,31 @@ def main():
             "status": "failed",
             "file": None,
             "bytes": None,
+            "raw_bytes": None,
+            "nodes": None,
             "kind": None,
             "error": None,
         }
         try:
             data, ctype = fetch(url)
+            raw_bytes = len(data)
+            data = clean_yaml(data)
+            nodes = count_nodes(data)
+            if nodes == 0:
+                raise ValueError("响应中未解析到有效节点，已跳过")
             name = safe_filename(url, idx)
             (OUT_DIR / name).write_bytes(data)
             record.update(
                 status="ok",
                 file=name,
                 bytes=len(data),
+                raw_bytes=raw_bytes,
+                nodes=nodes,
                 kind=classify(data),
                 content_type=ctype,
             )
-            print(f"[{idx:02d}] OK    {len(data):>8} B  -> subs/{name}")
+            print(f"[{idx:02d}] OK    {raw_bytes:>8} B -> {len(data):>8} B  "
+                  f"({nodes} 节点)  -> subs/{name}")
         except Exception as exc:  # noqa: BLE001 - 单个源失败不影响其它源
             record["error"] = f"{type(exc).__name__}: {exc}"
             print(f"[{idx:02d}] FAIL  {url}  ({record['error']})")
