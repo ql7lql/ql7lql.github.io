@@ -13,7 +13,10 @@ import os
 import re
 import shutil
 import sys
+import threading
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -24,7 +27,8 @@ OUT_DIR = ROOT / "subs"
 HISTORY_DIR = OUT_DIR / "history"
 STATE_FILE = OUT_DIR / "index.json"
 RETENTION_DAYS = 7
-TIMEOUT = 40
+FETCH_BUDGET = 20     # 单个源整体时间预算（秒）：连接+读取总时长超此值即跳过
+MAX_BYTES = 8 * 1024 * 1024  # 单文件上限 8MB，避免异常超大响应拖死任务
 UA = "Mozilla/5.0 (compatible; SubUpdater/1.0; +https://github.com/ql7lql/ql7lql.github.io)"
 
 
@@ -34,7 +38,7 @@ def read_source_readme():
         SOURCE_README,
         headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
     )
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+    with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
         payload = json.load(resp)
     return base64.b64decode(payload["content"]).decode("utf-8", "replace")
 
@@ -82,10 +86,48 @@ def safe_filename(url, index):
     return f"{index:02d}_{tail}"
 
 
+def source_label(url):
+    """从订阅 URL 提取简短来源标识，用于归档文件名。
+
+    GitHub raw 用用户名，其余用域名，便于一眼看出来自哪个源。
+    """
+    try:
+        parts = urllib.parse.urlparse(url)
+        host = (parts.hostname or "").lower()
+        segs = [s for s in parts.path.split("/") if s]
+        # 仅 raw.githubusercontent.com 取用户名段；其余一律用域名
+        if host == "raw.githubusercontent.com" and segs:
+            raw = segs[0]
+        else:
+            raw = host or "src"
+        return re.sub(r"[^A-Za-z0-9_-]", "_", raw)[:32] or "src"
+    except Exception:
+        return "src"
+
+
 def fetch(url):
+    """抓取单个源，带整体时间预算：连接后若服务器拖慢，预算耗尽即跳过。
+
+    用分段读取 + 单调时钟计时，避免 ``resp.read()`` 在慢速源上无限阻塞；
+    单个源超时不影响其它源（main 中逐个 try/except）。
+    """
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read(), resp.headers.get("Content-Type", "")
+    started = time.monotonic()
+    parts = []
+    total = 0
+    with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
+        ctype = resp.headers.get("Content-Type", "")
+        while True:
+            if time.monotonic() - started >= FETCH_BUDGET:
+                raise TimeoutError(f"抓取超过 {FETCH_BUDGET}s 时间预算，已跳过")
+            chunk = resp.read(65536)
+            if not chunk:
+                break
+            parts.append(chunk)
+            total += len(chunk)
+            if total > MAX_BYTES:
+                raise ValueError(f"响应超过 {MAX_BYTES} 字节，已跳过")
+    return b"".join(parts), ctype
 
 
 def classify(data):
@@ -162,14 +204,14 @@ def build_html(index):
     if history:
         chips = "".join(
             f'<a class="chip" href="history/{html.escape(h["date"])}/" '
-            f'target="_blank" rel="noopener">{html.escape(h["date"])}'
+            f'target="_blank" rel="noopener">{html.escape(h.get("label", h["date"]))}'
             f'<span>{h["count"]} 个文件</span></a>'
             for h in history
         )
         history_section = (
             '<h2>历史归档</h2>'
-            f'<p class="sub">每日快照保留最近 {index.get("retention_days", 7)} 天，'
-            "更早的自动清理。</p>"
+            f'<p class="sub">按「日期时间 / 来源-文件名」归类，每天 07:00、17:00 各一份；'
+            f'保留最近 {index.get("retention_days", 7)} 天，更早的自动清理。</p>'
             f'<div class="chips">{chips}</div>'
         )
     else:
@@ -279,30 +321,45 @@ def beijing_time():
     return beijing_now().strftime("%Y-%m-%d %H:%M:%S")
 
 
-def archive_today(records, date_str):
-    """把本次抓取的文件复制到 subs/history/YYYYMMDD/ 归档。"""
-    day_dir = HISTORY_DIR / date_str
+def archive_today(records, stamp):
+    """把本次抓取的文件归档到 subs/history/YYYYMMDD_HHMM/。
+
+    目录按采集日期时间命名——每天 07:00、17:00 两次运行各自独立，
+    不再互相覆盖；目录内文件按"来源-文件名"命名。
+    完整路径即"日期时间/来源-文件名"三级归类。
+    """
+    # 迁移：清掉同一天的旧格式目录（YYYYMMDD，无时间），避免新旧并存。
+    # 更早日期的旧格式目录保留到自然过期，不丢失历史。
+    old_dir = HISTORY_DIR / stamp[:8]
+    if old_dir.is_dir():
+        shutil.rmtree(old_dir)
+
+    day_dir = HISTORY_DIR / stamp
     day_dir.mkdir(parents=True, exist_ok=True)
     saved = []
     for r in records:
         if r.get("file"):
             src = OUT_DIR / r["file"]
             if src.exists():
-                shutil.copy2(src, day_dir / r["file"])
-                saved.append(r["file"])
+                label = source_label(r["fetch_url"])
+                origin = re.sub(r"^\d+_", "", r["file"])
+                name = f"{label}-{origin}"
+                shutil.copy2(src, day_dir / name)
+                saved.append(name)
 
     links = "".join(
         f'<li><a href="{html.escape(name)}">{html.escape(name)}</a></li>'
         for name in saved
     )
+    shown = f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]} {stamp[9:11]}:{stamp[11:13]}"
     (day_dir / "index.html").write_text(
         f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{date_str} 订阅归档</title><style>
+<title>{shown} 订阅归档</title><style>
 body{{font-family:-apple-system,"PingFang SC",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;
 color:#1f2328;background:#f6f8fa;line-height:1.7}}
 a{{color:#0969da}}li{{margin:6px 0}}h1{{font-size:22px}}
-</style></head><body><h1>{date_str} 订阅归档</h1>
+</style></head><body><h1>{shown} 订阅归档</h1>
 <p><a href="../">← 返回索引</a> · 共 {len(saved)} 个文件</p><ul>{links}</ul></body></html>""",
         encoding="utf-8",
     )
@@ -317,10 +374,10 @@ def clean_old_history():
     if not HISTORY_DIR.exists():
         return removed
     for path in HISTORY_DIR.iterdir():
-        if not path.is_dir():
+        if not path.is_dir() or not re.fullmatch(r"\d{8}(_\d{4})?", path.name):
             continue
         try:
-            day = datetime.datetime.strptime(path.name, "%Y%m%d").date()
+            day = datetime.datetime.strptime(path.name[:8], "%Y%m%d").date()
         except ValueError:
             continue
         if day < cutoff:
@@ -338,10 +395,15 @@ def list_history():
     if not HISTORY_DIR.exists():
         return result
     for path in sorted(HISTORY_DIR.iterdir(), reverse=True):
-        if not path.is_dir() or not re.fullmatch(r"\d{8}", path.name):
+        if not path.is_dir() or not re.fullmatch(r"\d{8}(_\d{4})?", path.name):
             continue
         count = sum(1 for f in path.iterdir() if f.is_file() and f.name != "index.html")
-        result.append({"date": path.name, "count": count})
+        stamp = path.name
+        # 新格式 YYYYMMDD_HHMM -> 2026-12-22 07:00；旧格式 YYYYMMDD -> 2026-12-22
+        label = f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        if len(stamp) == 13:
+            label += f" {stamp[9:11]}:{stamp[11:]}"
+        result.append({"date": stamp, "label": label, "count": count})
     return result
 
 
@@ -430,10 +492,11 @@ def main():
             print(f"[{idx:02d}] FAIL  {url}  ({record['error']})")
         records.append(record)
 
-    # 归档当天采集结果（复制到 history/YYYYMMDD/），保证可回溯一周
-    date_str = beijing_now().strftime("%Y%m%d")
-    day_dir = archive_today(records, date_str)
-    print(f"已归档到 subs/history/{date_str}/")
+    # 归档本次采集结果（复制到 history/YYYYMMDD_HHMM/）
+    # 目录名带时间，使每天 07:00 与 17:00 两次运行各自独立、互不覆盖
+    stamp = beijing_now().strftime("%Y%m%d_%H%M")
+    day_dir = archive_today(records, stamp)
+    print(f"已归档到 subs/history/{stamp}/")
 
     # 清理超过 7 天的归档目录
     removed = clean_old_history()
