@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ql7lql 的个人主页">
+  <title>ql7lql · 个人主页</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #1f2328;
+      --muted: #656d76;
+      --border: #d8dee4;
+      --accent: #2563eb;
+      --accent-soft: #ddf4ff;
+      --shadow: 0 1px 2px rgba(31,35,40,0.04), 0 8px 24px rgba(31,35,40,0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: #12203a;
+        --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 600; font-size: 16px; letter-spacing: -0.01em; }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    .hero { padding: 88px 0 64px; text-align: center; }
+    .avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      display: grid; place-items: center; margin: 0 auto 24px;
+      background: var(--accent-soft); color: var(--accent);
+      border: 1px solid var(--border);
+      font-size: 34px; font-weight: 600; letter-spacing: -0.03em;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -0.02em; }
+    .hero .tagline { margin: 0 0 8px; font-size: 18px; color: var(--muted); }
+    .hero .location { margin: 0 0 28px; font-size: 14px; color: var(--muted); }
+    .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 16px; border-radius: 8px; font-size: 14px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn svg { width: 16px; height: 16px; fill: currentColor; }
+
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 22px; margin: 0 0 20px; letter-spacing: -0.01em; }
+    .about p { margin: 0 0 16px; color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .skill {
+      padding: 4px 12px; border-radius: 999px; font-size: 13px;
+      background: var(--accent-soft); color: var(--accent); border: 1px solid var(--border);
+    }
+
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 22px; box-shadow: var(--shadow);
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
+    .card .meta { font-size: 12px; color: var(--muted); }
+
+    footer { border-top: 1px solid var(--border); padding: 32px 0 48px; text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .hero { padding: 56px 0 48px; }
+      .hero h1 { font-size: 28px; }
+      .cards { grid-template-columns: 1fr; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">ql7lql</div>
+      <nav class="nav-links">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div class="avatar">QL</div>
+      <h1>你好，我是 ql7lql</h1>
+      <p class="tagline">写代码，做点有意思的东西。</p>
+      <p class="location">欢迎来到我的个人主页</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/ql7lql" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn" href="mailto:ql7lql@users.noreply.github.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 5.8L19.8 6H4.2Zm15.8 2-7.1 5.3a1 1 0 0 1-1.2 0L4.2 8v10.2c0 .17.13.3.3.3h15c.17 0 .3-.13.3-.3V8Z"/></svg>
+          发邮件
+        </a>
+      </div>
+    </div>
+
+    <section id="about" class="wrap about">
+      <h2>关于我</h2>
+      <!-- TODO: 把下面的介绍改成你自己的 -->
+      <p>这是我的 GitHub Pages 个人主页。你可以在这里放上自我介绍、正在学习的技术、写过的小项目，以及联系我的方式。</p>
+      <p>页面是纯 HTML + CSS 写的，没有依赖任何框架，直接修改本文件就能更新内容。</p>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Git</span>
+        <span class="skill">持续学习中</span>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>项目</h2>
+      <!-- TODO: 替换成你自己的项目，把 href="#" 改成仓库地址 -->
+      <div class="cards">
+        <article class="card">
+          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目一</a></h3>
+          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
+          <div class="meta">HTML · CSS · JavaScript</div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目二</a></h3>
+          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
+          <div class="meta">Python · 数据分析</div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">项目三</a></h3>
+          <p>用一两句话介绍这个项目解决了什么问题、用了什么技术。</p>
+          <div class="meta">进行中</div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/ql7lql" target="_blank" rel="noopener">更多作品</a></h3>
+          <p>都放在我的 GitHub 上，欢迎去看看，也欢迎 star。</p>
+          <div class="meta">github.com/ql7lql</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap">
+      <h2>联系我</h2>
+      <!-- TODO: 换成你常用邮箱 -->
+      <p style="color:var(--muted);margin:0">有想法或者想聊聊？发邮件给我：<a href="mailto:ql7lql@users.noreply.github.com">ql7lql@users.noreply.github.com</a>，也可以在 GitHub 上给我留言。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> ql7lql · Built with HTML &amp; GitHub Pages</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
