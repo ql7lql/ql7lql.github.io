@@ -46,11 +46,15 @@ UA = "Mozilla/5.0 (compatible; SubUpdater/1.0; +https://github.com/ql7lql/ql7lql
 
 
 def read_source_readme():
-    """通过 GitHub API 读取源仓库 README（返回 base64）。"""
-    req = urllib.request.Request(
-        SOURCE_README,
-        headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
-    )
+    """通过 GitHub API 读取源仓库 README（返回 base64）。
+
+    Actions 里用 GITHUB_TOKEN 认证，避免共享出口 IP 触发匿名限流（403）。
+    """
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(SOURCE_README, headers=headers)
     with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
         payload = json.load(resp)
     return base64.b64decode(payload["content"]).decode("utf-8", "replace")
