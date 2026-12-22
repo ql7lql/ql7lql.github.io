@@ -1,0 +1,8 @@
+# 敏感信息：GitHub 令牌等，绝不提交
+token.txt
+*.token
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
