@@ -32,12 +32,28 @@ MARKER = "———★Clash Meta订阅✶———"
 EXTRA_URLS = [
     "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
+    # 全网额外验证通过的 Clash/Meta yaml 订阅源（GitHub raw，可直接被采集脚本抓取并清洗）
+    "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
+    "https://raw.githubusercontent.com/290141937/mf-free-sub/main/mf-clash-smart.yaml",
+    "https://fastly.jsdelivr.net/gh/lanzm/MetaFetch@master/list.meta.yml",
+]
+
+# GitHub 代码搜索不可用或返回为空时的备用源，用于自动补齐采集源
+FALLBACK_URLS = [
+    "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml",
+    "https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/clashmeta.yaml",
+    "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml",
+    "https://raw.githubusercontent.com/chaoslex/free-proxy-sub/main/dist/clash.yaml",
 ]
 
 # 从 README 区块中排除的失效链接（源站长期拒绝访问 / 403，抓取必然失败）。
 # 按最终抓取 URL（含日期替换后）精确匹配；不想再采集时在此追加即可。
 EXCLUDE_URLS = [
     "https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d",
+    # clashgithub.com 的 WordPress rss/xxx.yml 长期不返回 Clash 节点内容，
+    # 连续多次抓取均失败，故永久排除，避免每次运行都重试浪费时间。
+    "https://clashgithub.com/wp-content/uploads/rss/20261216.yml",
+    "https://clashgithub.com/wp-content/uploads/rss/20261224.yml",
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,6 +66,15 @@ RETENTION_DAYS = 7
 FETCH_BUDGET = 20     # 单个源整体时间预算（秒）：连接+读取总时长超此值即跳过
 MAX_BYTES = 8 * 1024 * 1024  # 单文件上限 8MB，避免异常超大响应拖死任务
 UA = "Mozilla/5.0 (compatible; SubUpdater/1.0; +https://github.com/ql7lql/ql7lql.github.io)"
+
+# 持久化源状态：记录各采集源的连续失败次数，用于自动剔除长期失效源
+SOURCE_STATE_FILE = OUT_DIR / "sources_state.json"
+# 连续失败达到此阈值的源，自动加入排除名单，不再采集
+FAIL_THRESHOLD = 3
+# 目标保持的可用采集源数量；不足时自动到 GitHub 找新的 yaml/yml 源补齐
+TARGET_COUNT = 10
+# GitHub 代码搜索关键词：寻找带 Clash 节点定义的 yaml/yml 订阅文件
+GITHUB_SEARCH_QUERY = 'extension:yaml "proxies:" "server:" "port:" "type:"'
 
 
 def read_source_readme():
@@ -65,6 +90,23 @@ def read_source_readme():
     with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
         payload = json.load(resp)
     return base64.b64decode(payload["content"]).decode("utf-8", "replace")
+
+
+def load_source_state():
+    """读取持久化的源失败状态：{source_url: 连续失败次数}。"""
+    if SOURCE_STATE_FILE.exists():
+        try:
+            return json.loads(SOURCE_STATE_FILE.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001 - 状态文件损坏则从头开始
+            pass
+    return {}
+
+
+def save_source_state(state):
+    """把源失败状态写回磁盘，供下次运行续算连续失败计数。"""
+    SOURCE_STATE_FILE.write_text(
+        json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
 
 
 def extract_block(readme):
@@ -186,6 +228,42 @@ def fetch(url):
             if total > MAX_BYTES:
                 raise ValueError(f"响应超过 {MAX_BYTES} 字节，已跳过")
     return b"".join(parts), ctype
+
+
+def search_github_yaml_sources(token, needed):
+    """用 GitHub 代码搜索寻找新的 Clash yaml/yml 订阅源，返回 raw URL 列表。
+
+    搜索带 proxies/server/port/type 节点定义的 yaml 文件，拼出
+    raw.githubusercontent.com 直链供后续逐个验证采集。
+    """
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    url = (
+        "https://api.github.com/search/code?"
+        + urllib.parse.urlencode({"q": GITHUB_SEARCH_QUERY, "per_page": max(needed * 3, 10)})
+    )
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=FETCH_BUDGET) as resp:
+            data = json.load(resp)
+    except Exception:  # noqa: BLE001 - 代码搜索不可用时不中断整个采集
+        return []
+    results = []
+    for item in data.get("items", []):
+        repo = item.get("repository", {}) or {}
+        full_name = repo.get("full_name")
+        path = item.get("path")
+        branch = repo.get("default_branch") or "main"
+        if full_name and path:
+            results.append(f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}")
+    # 去重，保留顺序
+    seen, unique = set(), []
+    for u in results:
+        if u not in seen:
+            seen.add(u)
+            unique.append(u)
+    return unique[: needed * 3]
 
 
 def classify(data):
@@ -346,6 +424,38 @@ def count_nodes(data):
         except Exception:
             pass
     return sum(1 for line in text.splitlines() if "://" in line)
+
+
+def fetch_one(url, idx):
+    """抓取单个源并清洗节点，返回索引记录 dict；失败返回 None。
+
+    供主采集循环与自动补源复用，保证两处记录字段完全一致。
+    """
+    try:
+        data, ctype = fetch(url)
+        raw_bytes = len(data)
+        data = clean_yaml(data)
+        nodes = count_nodes(data)
+        if nodes == 0:
+            raise ValueError("响应中未解析到有效节点，已跳过")
+        name = safe_filename(url, idx)
+        (OUT_DIR / name).write_bytes(data)
+        return {
+            "index": idx,
+            "source_url": url,
+            "fetch_url": url,
+            "date_replaced": False,
+            "status": "ok",
+            "file": name,
+            "bytes": len(data),
+            "raw_bytes": raw_bytes,
+            "nodes": nodes,
+            "kind": classify(data),
+            "error": None,
+            "content_type": ctype,
+        }
+    except Exception:  # noqa: BLE001 - 单个源失败不影响其它源
+        return None
 
 
 def human_size(n):
@@ -719,46 +829,74 @@ def main():
     if not links:
         raise RuntimeError("未解析到任何订阅链接")
 
+    # 载入持久化失败状态，自动剔除连续失败达阈值的源
+    state = load_source_state()
+    excluded_source = {
+        u.rstrip("/") for u, fails in state.items() if fails >= FAIL_THRESHOLD
+    }
+    excluded_fetch = {u.rstrip("/") for u in EXCLUDE_URLS}
+    links = [
+        (raw, needs_date)
+        for raw, needs_date in links
+        if raw.rstrip("/") not in excluded_source
+        and (apply_today(raw) if needs_date else raw).rstrip("/") not in excluded_fetch
+    ]
+    if not links:
+        raise RuntimeError("所有采集源均已被标记失效，无可用源")
+
     records = []
     for idx, (raw_url, needs_date) in enumerate(links, start=1):
         url = apply_today(raw_url) if needs_date else raw_url
-        record = {
-            "index": idx,
-            "source_url": raw_url,
-            "fetch_url": url,
-            "date_replaced": needs_date,
-            "status": "failed",
-            "file": None,
-            "bytes": None,
-            "raw_bytes": None,
-            "nodes": None,
-            "kind": None,
-            "error": None,
-        }
-        try:
-            data, ctype = fetch(url)
-            raw_bytes = len(data)
-            data = clean_yaml(data)
-            nodes = count_nodes(data)
-            if nodes == 0:
-                raise ValueError("响应中未解析到有效节点，已跳过")
-            name = safe_filename(url, idx)
-            (OUT_DIR / name).write_bytes(data)
-            record.update(
-                status="ok",
-                file=name,
-                bytes=len(data),
-                raw_bytes=raw_bytes,
-                nodes=nodes,
-                kind=classify(data),
-                content_type=ctype,
-            )
-            print(f"[{idx:02d}] OK    {raw_bytes:>8} B -> {len(data):>8} B  "
-                  f"({nodes} 节点)  -> subs/{name}")
-        except Exception as exc:  # noqa: BLE001 - 单个源失败不影响其它源
-            record["error"] = f"{type(exc).__name__}: {exc}"
-            print(f"[{idx:02d}] FAIL  {url}  ({record['error']})")
+        record = fetch_one(url, idx)
+        if record is None:
+            record = {
+                "index": idx,
+                "source_url": raw_url,
+                "fetch_url": url,
+                "date_replaced": needs_date,
+                "status": "failed",
+                "file": None,
+                "bytes": None,
+                "raw_bytes": None,
+                "nodes": None,
+                "kind": None,
+                "error": "采集失败或未解析到有效节点",
+            }
+            state[raw_url] = state.get(raw_url, 0) + 1
+            print(f"[{idx:02d}] FAIL  {url}")
+        else:
+            state[raw_url] = 0
+            print(f"[{idx:02d}] OK    {record['raw_bytes']:>8} B -> {record['bytes']:>8} B  "
+                  f"({record['nodes']} 节点)  -> subs/{record['file']}")
         records.append(record)
+
+    # 持久化失败状态，供下次运行续算连续失败计数
+    save_source_state(state)
+
+    # 可用源不足 TARGET_COUNT 时，自动到 GitHub 找新的 yaml/yml 源补齐，始终保持 10 个源
+    ok_count = sum(1 for r in records if r["status"] == "ok")
+    if ok_count < TARGET_COUNT:
+        token = os.environ.get("GITHUB_TOKEN", "").strip()
+        candidates = search_github_yaml_sources(token, TARGET_COUNT - ok_count)
+        # 代码搜索不可用或返回为空时，回退到预定义备用源
+        if not candidates:
+            candidates = [u for u in FALLBACK_URLS
+                          if not any(r["source_url"].rstrip("/") == u.rstrip("/") for r in records)]
+        next_idx = len(records) + 1
+        for url in candidates:
+            if ok_count >= TARGET_COUNT:
+                break
+            if any(r["source_url"].rstrip("/") == url.rstrip("/") for r in records):
+                continue
+            rec = fetch_one(url, next_idx)
+            if rec is None:
+                continue
+            records.append(rec)
+            state[url] = 0
+            ok_count += 1
+            next_idx += 1
+            print(f"[{next_idx-1:02d}] AUTO-ADD {url}  ({rec['nodes']} 节点)  -> subs/{rec['file']}")
+        save_source_state(state)
 
     # 归档本次采集结果（复制到 history/YYYYMMDD_HHMM/）
     # 目录名带时间，使每天 07:00 与 17:00 两次运行各自独立、互不覆盖
@@ -771,8 +909,8 @@ def main():
     if removed:
         print(f"已清理过期归档：{', '.join(removed)}")
 
-    # 清理根目录里非本次的订阅文件（保留索引文件与 history 目录）
-    keep = {"README.md", "index.json", "index.html"}
+    # 清理根目录里非本次的订阅文件（保留索引文件、源状态与 history 目录）
+    keep = {"README.md", "index.json", "index.html", SOURCE_STATE_FILE.name}
     keep.update(r["file"] for r in records if r["file"])
     clean_previous_files(keep)
 
