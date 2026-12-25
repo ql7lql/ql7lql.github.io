@@ -1,0 +1,267 @@
+# 由 ql7lql 自动清洗：仅保留节点，已去除冗余分流规则
+# 节点数：28
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - name: TH - zhuhai.uk
+    type: socks5
+    server: 168.222.8.119
+    port: 42000
+    username: JPjarpW3
+    password: ao3W5ZML
+  - name: JP - zhuhai.uk
+    type: http
+    server: 64.176.51.83
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+  - name: CL - zhuhai.uk
+    type: http
+    server: 149.88.104.225
+    port: 9443
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk
+    type: http
+    server: 192.34.83.226
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 02
+    type: http
+    server: 154.47.25.78
+    port: 9443
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 03
+    type: http
+    server: 149.88.21.129
+    port: 443
+    tls: true
+    sni: 149.88.21.129
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 04
+    type: http
+    server: 198.44.159.27
+    port: 9443
+    tls: true
+    sni: 198.44.159.27
+    skip-cert-verify: true
+  - name: NL - zhuhai.uk
+    type: http
+    server: 84.17.47.147
+    port: 9002
+    username: 'null'
+    password: 'null'
+    tls: true
+    skip-cert-verify: true
+  - name: MD - zhuhai.uk
+    type: http
+    server: 178.175.142.7
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: SE - zhuhai.uk
+    type: http
+    server: 149.50.216.65
+    port: 443
+    tls: true
+    sni: 149.50.216.65
+    skip-cert-verify: true
+  - name: PL - zhuhai.uk
+    type: http
+    server: 146.70.85.162
+    port: 9443
+    tls: true
+    sni: 146.70.85.162
+    skip-cert-verify: true
+  - name: DE - zhuhai.uk
+    type: http
+    server: 176.94.74.21
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 05
+    type: http
+    server: 23.161.192.81
+    port: 9443
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 06
+    type: http
+    server: 199.217.104.226
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: NL - zhuhai.uk 02
+    type: http
+    server: 84.17.47.146
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+  - name: PL - zhuhai.uk 02
+    type: http
+    server: 37.120.156.18
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: GB - zhuhai.uk
+    type: http
+    server: 37.120.233.18
+    port: 443
+    tls: true
+    sni: 37.120.233.18
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 07
+    type: http
+    server: 198.44.137.35
+    port: 9443
+    tls: true
+    sni: 198.44.137.35
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 08
+    type: http
+    server: 198.44.138.27
+    port: 9443
+    tls: true
+    sni: 198.44.138.27
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 09
+    type: http
+    server: 162.243.146.243
+    port: 443
+    username: testuser1
+    password: e4b72b531a2d10900519
+    tls: true
+    sni: a2f392f3.acsnet.co
+  - name: JP - zhuhai.uk 02
+    type: http
+    server: fan.571589.xyz
+    port: 443
+    username: bnVsbDpudWxs
+    tls: true
+    skip-cert-verify: true
+  - name: US - zhuhai.uk 10
+    type: http
+    server: 138.199.35.213
+    port: 9002
+    username: 'null'
+    password: 'null'
+    tls: true
+    skip-cert-verify: true
+  - name: HK - zhuhai.uk
+    type: socks5
+    server: 2.26.204.46
+    port: 31003
+    username: socks
+    password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  - name: HK - zhuhai.uk 02
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: xx.jimobenpao.com
+  - name: SG - zhuhai.uk
+    type: socks5
+    server: 66.80.2.252
+    port: 62000
+    username: usereb7d
+    password: c0a34a
+  - name: SG - zhuhai.uk 02
+    type: http
+    server: 154.26.138.248
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: TW - zhuhai.uk
+    type: anytls
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    sni: px.ads.linkedin.com
+    skip-cert-verify: true
+  - name: DE - zhuhai.uk 02
+    type: ss
+    server: 18.170.86.246
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+proxy-groups:
+  - name: "♻️ 自动选择"
+    type: url-test
+    proxies:
+      - "TH - zhuhai.uk"
+      - "JP - zhuhai.uk"
+      - "CL - zhuhai.uk"
+      - "US - zhuhai.uk"
+      - "US - zhuhai.uk 02"
+      - "US - zhuhai.uk 03"
+      - "US - zhuhai.uk 04"
+      - "NL - zhuhai.uk"
+      - "MD - zhuhai.uk"
+      - "SE - zhuhai.uk"
+      - "PL - zhuhai.uk"
+      - "DE - zhuhai.uk"
+      - "US - zhuhai.uk 05"
+      - "US - zhuhai.uk 06"
+      - "NL - zhuhai.uk 02"
+      - "PL - zhuhai.uk 02"
+      - "GB - zhuhai.uk"
+      - "US - zhuhai.uk 07"
+      - "US - zhuhai.uk 08"
+      - "US - zhuhai.uk 09"
+      - "JP - zhuhai.uk 02"
+      - "US - zhuhai.uk 10"
+      - "HK - zhuhai.uk"
+      - "HK - zhuhai.uk 02"
+      - "SG - zhuhai.uk"
+      - "SG - zhuhai.uk 02"
+      - "TW - zhuhai.uk"
+      - "DE - zhuhai.uk 02"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: "🚀 手动选择"
+    type: select
+    proxies:
+      - "♻️ 自动选择"
+      - "TH - zhuhai.uk"
+      - "JP - zhuhai.uk"
+      - "CL - zhuhai.uk"
+      - "US - zhuhai.uk"
+      - "US - zhuhai.uk 02"
+      - "US - zhuhai.uk 03"
+      - "US - zhuhai.uk 04"
+      - "NL - zhuhai.uk"
+      - "MD - zhuhai.uk"
+      - "SE - zhuhai.uk"
+      - "PL - zhuhai.uk"
+      - "DE - zhuhai.uk"
+      - "US - zhuhai.uk 05"
+      - "US - zhuhai.uk 06"
+      - "NL - zhuhai.uk 02"
+      - "PL - zhuhai.uk 02"
+      - "GB - zhuhai.uk"
+      - "US - zhuhai.uk 07"
+      - "US - zhuhai.uk 08"
+      - "US - zhuhai.uk 09"
+      - "JP - zhuhai.uk 02"
+      - "US - zhuhai.uk 10"
+      - "HK - zhuhai.uk"
+      - "HK - zhuhai.uk 02"
+      - "SG - zhuhai.uk"
+      - "SG - zhuhai.uk 02"
+      - "TW - zhuhai.uk"
+      - "DE - zhuhai.uk 02"
+rules:
+  - "MATCH,🚀 手动选择"

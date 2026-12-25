@@ -1,0 +1,212 @@
+# 由 ql7lql 自动清洗：仅保留节点，已去除冗余分流规则
+# 节点数：64
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {name: 🇦🇹 奥地利 | AUT, server: 82.110.60.44, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇦🇹 奥地利 | AUT 2, server: 82.110.60.43, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇧🇪 比利时 | BEL, server: 217.217.212.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇧🇪 比利时 | BEL 2, server: 82.152.192.52, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA, server: 151.244.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 2, server: 151.244.213.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 3, server: 151.244.213.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 4, server: 151.244.213.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 5, server: 151.244.213.7, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 6, server: 151.244.213.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 7, server: 151.244.213.60, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 8, server: 151.244.213.42, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇧🇷 巴西 | BRA 9, server: 151.244.213.25, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇩🇪 德国 | DEU, server: 64.204.147.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇩🇪 德国 | DEU 2, server: c3c488t.de27.hopnode.icu, port: 443, type: vless, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, tls: true, packet-encoding: xudp, reality-opts: {public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg, short-id: "755b0495328ac861" }, servername: c3c488t.de27.hopnode.icu, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇩🇪 德国 | DEU 3, server: 64.204.147.161, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇩🇪 德国 | DEU 4, server: 83ba93671d.xorvia.ir, port: 2091, type: vless, uuid: 152a0c84-82e4-4013-87f0-9389077dcb70, tls: false, encryption: mlkem768x25519plus.native.0rtt.Eo1Ivu7F9ccWpcMaZHHcB0tD5jk9xATf51LoXF0ChlI, network: http, http-opts: {method: GET, path: [/], headers: {Host: ["tgju.org/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"]}}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 5, server: 178.208.186.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇩🇪 德国 | DEU 6, server: 18.199.166.160, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
+  - {name: 🇩🇪 德国 | DEU 7, server: 185.176.204.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇩🇪 德国 | DEU 8, server: r8.pythonmakemigreat.wiki, port: 443, type: vless, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, tls: true, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI}, servername: cdn.study.golangwikito.cfd, client-fingerprint: ios, network: xhttp, xhttp-opts: {path: /, host: cdn.study.golangwikito.cfd, mode: packet-up, x-padding-bytes: 100-500}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 9, server: c2a3fcg.de27.hopnode.icu, port: 443, type: vless, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, tls: true, packet-encoding: xudp, reality-opts: {public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s, short-id: "54a479e84023e8c0" }, servername: c2a3fcg.de27.hopnode.icu, client-fingerprint: firefox, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 7b9452553f64}, udp: true}
+  - {name: 🇩🇪 德国 | DEU 10, server: 18.203.126.22, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Q9yf68b1TUbH9WSJMrH6G1U7jupmmOG0RWUhsnzbTTI=, udp: true}
+  - {name: 🇩🇪 德国 | DEU 11, server: 64.204.147.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇩🇪 德国 | DEU 12, server: 18.170.86.246, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true}
+  - {name: 🇪🇪 爱沙尼亚 | EST, server: eaf8a1x.es18.fenwould.pics, port: 443, type: vless, uuid: 1b60a0a8-1e24-491e-9445-038a790721af, tls: true, reality-opts: {public-key: PVspFW4SjaB0dM4-hsPD3BIJ6_TZwQvfwnqvHGFRKhk, short-id: "d7b51d7faadd562d" }, servername: eaf8a1x.es18.fenwould.pics, client-fingerprint: firefox, network: xhttp, xhttp-opts: {path: /ff0b947f0b7a, host: eaf8a1x.es18.fenwould.pics, mode: auto}, udp: true}
+  - {name: 🇪🇸 西班牙 | ESP, server: 5889fet.es18.fenwould.pics, port: 443, type: vless, uuid: 1b60a0a8-1e24-491e-9445-038a790721af, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U, short-id: "39437118b75c6fdd" }, servername: 5889fet.es18.fenwould.pics, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇫🇷 法国 | FRA, server: ip5.934618.xyz, port: 45550, type: anytls, password: dongtaiwang.com, udp: true, sni: ip5.934618.xyz, skip-cert-verify: true}
+  - {name: 🇬🇧 英国 | GBR, server: 82.110.60.7, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇬🇧 英国 | GBR 2, server: 82.110.60.60, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com}
+  - {name: 🇭🇰 香港 | HKG, server: 5641sdds.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
+  - {name: 🇮🇩 印尼 | IDN, server: 87.229.48.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇮🇩 印尼 | IDN 2, server: 87.229.48.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇯🇵 日本 | JPN, server: 104.192.82.17, port: 443, type: vless, uuid: ecfe7644-e9df-4a4c-92cb-a8b6791a1bce, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M, short-id: "664f6c2dcbea3b3d" }, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇯🇵 日本 | JPN 2, server: 107.148.1.42, port: 443, type: vless, uuid: 19ad9a72-5308-4ee8-b9ba-cce260fd1595, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y, short-id: "8cba9f8699227340" }, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇱🇹 立陶宛 | LTU, server: 87.86.208.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇲🇽 墨西哥 | MEX, server: 178.93.231.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇲🇽 墨西哥 | MEX 2, server: 178.93.231.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇲🇽 墨西哥 | MEX 3, server: 178.93.231.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇳🇱 荷兰 | NLD, server: 172.239.237.61, port: 47751, type: hysteria2, password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU, auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU, sni: api.push.apple.com, skip-cert-verify: true, obfs: salamander, obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY}
+  - {name: 🇳🇴 挪威 | NOR, server: 84.75.165.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇵🇱 波兰 | POL, server: 185.138.90.170, port: 443, type: vless, uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e, tls: true, servername: pl1.efv.me, client-fingerprint: firefox, network: xhttp, xhttp-opts: {path: /api/v2/upload/498aee2dc35eba90cf437ae8, host: pl1.efv.me, mode: stream-one}, udp: true}
+  - {name: 🇷🇺 俄罗斯 | RUS, server: cdn.playremote.stream, port: 443, type: vless, uuid: 00000000-0000-0001-0000-000000000000, tls: true, alpn: [http/1.1], servername: cdn.playremote.stream, client-fingerprint: chrome, network: ws, ws-opts: {path: /session-ws, headers: {Host: cdn.playremote.stream}}, udp: true}
+  - {name: 🇸🇪 瑞典 | SWE, server: 45.159.13.7, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇸🇪 瑞典 | SWE 2, server: 200.165.230.156, port: 443, type: vless, uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q, short-id: "4fa44664f6a566d3" }, servername: nordway.superbuba.top, client-fingerprint: firefox, network: tcp, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP, server: 91.124.168.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP 2, server: 91.124.168.7, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP 3, server: 91.124.168.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP 4, server: 91.124.168.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇸🇬 新加坡 | SGP 5, server: 91.124.168.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇺🇸 美国 | USA, server: 45.43.192.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇺🇸 美国 | USA 2, server: 193.151.161.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇺🇸 美国 | USA 3, server: sdf65h46wr.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, udp: true, sni: images.ctfassets.net, skip-cert-verify: true}
+  - {name: 🇺🇸 美国 | USA 4, server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc, port: 41027, type: mieru, password: f90461e2-72e5-475c-8271-0b87d98697ae, username: f90461e2-72e5-475c-8271-0b87d98697ae, multiplexing: MULTIPLEXING_LOW, transport: TCP}
+  - {name: 🇺🇸 美国 | USA 5, server: 188.208.49.16, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
+  - {name: 🇺🇸 美国 | USA 6, server: 137.175.82.43, port: 20022, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 20, down: 20, protocol: none, sni: 137.175.82.43, skip-cert-verify: true, alpn: [h3], udp: true}
+  - {name: 🇺🇸 美国 | USA 7, server: 140.174.60.5, port: 443, type: vless, uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a, tls: true, reality-opts: {public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI, short-id: "203a26ad1f416a64" }, servername: www.cloudflare.com, client-fingerprint: chrome, network: tcp, udp: true}
+  - {name: 🇺🇸 美国 | USA 8, server: 38.91.100.216, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com}
+  - {name: 🇺🇸 美国 | USA 9, server: 137.175.82.41, port: 20022, type: hysteria, auth_str: dongtaiwang.com, auth-str: dongtaiwang.com, up: 11, down: 55, sni: bing.com, skip-cert-verify: true, alpn: [h3]}
+  - {name: 🇺🇸 美国 | USA 10, server: tls5.139611.xyz, port: 18001, type: vmess, uuid: fa81cc1e-334d-4c09-86bd-2107ebd1428d, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: tls.139611.xyz, network: ws, ws-opts: {path: /vm-ws, headers: {Host: tls.139611.xyz}}, udp: true}
+  - {name: 🇺🇸 美国 | USA 11, server: us1.relaysurf.icu, port: 8443, type: vless, uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9, tls: true, alpn: [h2, http/1.1], servername: us1.relaysurf.icu, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /connect, host: us1.relaysurf.icu, mode: packet-up}, udp: true}
+  - {name: 🇺🇸 美国 | USA 12, server: 66.163.114.246, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com}
+  - {name: 🇺🇸 美国 | USA 13, server: 188.208.48.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇺🇸 美国 | USA 14, server: 188.208.49.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+proxy-groups:
+  - name: "♻️ 自动选择"
+    type: url-test
+    proxies:
+      - "🇦🇹 奥地利 | AUT"
+      - "🇦🇹 奥地利 | AUT 2"
+      - "🇧🇪 比利时 | BEL"
+      - "🇧🇪 比利时 | BEL 2"
+      - "🇧🇷 巴西 | BRA"
+      - "🇧🇷 巴西 | BRA 2"
+      - "🇧🇷 巴西 | BRA 3"
+      - "🇧🇷 巴西 | BRA 4"
+      - "🇧🇷 巴西 | BRA 5"
+      - "🇧🇷 巴西 | BRA 6"
+      - "🇧🇷 巴西 | BRA 7"
+      - "🇧🇷 巴西 | BRA 8"
+      - "🇧🇷 巴西 | BRA 9"
+      - "🇩🇪 德国 | DEU"
+      - "🇩🇪 德国 | DEU 2"
+      - "🇩🇪 德国 | DEU 3"
+      - "🇩🇪 德国 | DEU 4"
+      - "🇩🇪 德国 | DEU 5"
+      - "🇩🇪 德国 | DEU 6"
+      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 8"
+      - "🇩🇪 德国 | DEU 9"
+      - "🇩🇪 德国 | DEU 10"
+      - "🇩🇪 德国 | DEU 11"
+      - "🇩🇪 德国 | DEU 12"
+      - "🇪🇪 爱沙尼亚 | EST"
+      - "🇪🇸 西班牙 | ESP"
+      - "🇫🇷 法国 | FRA"
+      - "🇬🇧 英国 | GBR"
+      - "🇬🇧 英国 | GBR 2"
+      - "🇭🇰 香港 | HKG"
+      - "🇮🇩 印尼 | IDN"
+      - "🇮🇩 印尼 | IDN 2"
+      - "🇯🇵 日本 | JPN"
+      - "🇯🇵 日本 | JPN 2"
+      - "🇱🇹 立陶宛 | LTU"
+      - "🇲🇽 墨西哥 | MEX"
+      - "🇲🇽 墨西哥 | MEX 2"
+      - "🇲🇽 墨西哥 | MEX 3"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇴 挪威 | NOR"
+      - "🇵🇱 波兰 | POL"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇸🇪 瑞典 | SWE"
+      - "🇸🇪 瑞典 | SWE 2"
+      - "🇸🇬 新加坡 | SGP"
+      - "🇸🇬 新加坡 | SGP 2"
+      - "🇸🇬 新加坡 | SGP 3"
+      - "🇸🇬 新加坡 | SGP 4"
+      - "🇸🇬 新加坡 | SGP 5"
+      - "🇺🇸 美国 | USA"
+      - "🇺🇸 美国 | USA 2"
+      - "🇺🇸 美国 | USA 3"
+      - "🇺🇸 美国 | USA 4"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 6"
+      - "🇺🇸 美国 | USA 7"
+      - "🇺🇸 美国 | USA 8"
+      - "🇺🇸 美国 | USA 9"
+      - "🇺🇸 美国 | USA 10"
+      - "🇺🇸 美国 | USA 11"
+      - "🇺🇸 美国 | USA 12"
+      - "🇺🇸 美国 | USA 13"
+      - "🇺🇸 美国 | USA 14"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: "🚀 手动选择"
+    type: select
+    proxies:
+      - "♻️ 自动选择"
+      - "🇦🇹 奥地利 | AUT"
+      - "🇦🇹 奥地利 | AUT 2"
+      - "🇧🇪 比利时 | BEL"
+      - "🇧🇪 比利时 | BEL 2"
+      - "🇧🇷 巴西 | BRA"
+      - "🇧🇷 巴西 | BRA 2"
+      - "🇧🇷 巴西 | BRA 3"
+      - "🇧🇷 巴西 | BRA 4"
+      - "🇧🇷 巴西 | BRA 5"
+      - "🇧🇷 巴西 | BRA 6"
+      - "🇧🇷 巴西 | BRA 7"
+      - "🇧🇷 巴西 | BRA 8"
+      - "🇧🇷 巴西 | BRA 9"
+      - "🇩🇪 德国 | DEU"
+      - "🇩🇪 德国 | DEU 2"
+      - "🇩🇪 德国 | DEU 3"
+      - "🇩🇪 德国 | DEU 4"
+      - "🇩🇪 德国 | DEU 5"
+      - "🇩🇪 德国 | DEU 6"
+      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 8"
+      - "🇩🇪 德国 | DEU 9"
+      - "🇩🇪 德国 | DEU 10"
+      - "🇩🇪 德国 | DEU 11"
+      - "🇩🇪 德国 | DEU 12"
+      - "🇪🇪 爱沙尼亚 | EST"
+      - "🇪🇸 西班牙 | ESP"
+      - "🇫🇷 法国 | FRA"
+      - "🇬🇧 英国 | GBR"
+      - "🇬🇧 英国 | GBR 2"
+      - "🇭🇰 香港 | HKG"
+      - "🇮🇩 印尼 | IDN"
+      - "🇮🇩 印尼 | IDN 2"
+      - "🇯🇵 日本 | JPN"
+      - "🇯🇵 日本 | JPN 2"
+      - "🇱🇹 立陶宛 | LTU"
+      - "🇲🇽 墨西哥 | MEX"
+      - "🇲🇽 墨西哥 | MEX 2"
+      - "🇲🇽 墨西哥 | MEX 3"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇴 挪威 | NOR"
+      - "🇵🇱 波兰 | POL"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇸🇪 瑞典 | SWE"
+      - "🇸🇪 瑞典 | SWE 2"
+      - "🇸🇬 新加坡 | SGP"
+      - "🇸🇬 新加坡 | SGP 2"
+      - "🇸🇬 新加坡 | SGP 3"
+      - "🇸🇬 新加坡 | SGP 4"
+      - "🇸🇬 新加坡 | SGP 5"
+      - "🇺🇸 美国 | USA"
+      - "🇺🇸 美国 | USA 2"
+      - "🇺🇸 美国 | USA 3"
+      - "🇺🇸 美国 | USA 4"
+      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 6"
+      - "🇺🇸 美国 | USA 7"
+      - "🇺🇸 美国 | USA 8"
+      - "🇺🇸 美国 | USA 9"
+      - "🇺🇸 美国 | USA 10"
+      - "🇺🇸 美国 | USA 11"
+      - "🇺🇸 美国 | USA 12"
+      - "🇺🇸 美国 | USA 13"
+      - "🇺🇸 美国 | USA 14"
+rules:
+  - "MATCH,🚀 手动选择"

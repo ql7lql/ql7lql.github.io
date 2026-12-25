@@ -1,15 +1,15 @@
 {
   "user": "ql7lql",
-  "updated": "2026-12-25 07:36:06",
+  "updated": "2026-12-25 17:39:28",
   "count": 1,
   "projects": [
     {
       "name": "ql7lql.github.io",
       "description": "",
-      "language": "HTML",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "url": "https://github.com/ql7lql/ql7lql.github.io"
     }
   ]
