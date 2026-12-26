@@ -22,7 +22,7 @@ dist/
 # 采集筛选的本地运行产物（节点订阅快照、临时输出）
 # 例外：merged.yaml 是合并后的 Clash 订阅，需提交到 GitHub 供 cui.lxi.be 引用
 !output/merged.yaml
-output/
+output/*
 node-filter/output/
 __pycache__/
 
