@@ -1,6 +1,6 @@
 # 由 ql7lql 自动合并生成
-# 生成时间：2026-12-27 07:27:37
-# 节点数：710
+# 生成时间：2026-12-27 07:47:57
+# 节点数：714
 # 数据源：ql7lql.github.io/subs（yaml/yml/txt 自动合并去重）
 mixed-port: 7890
 allow-lan: false
@@ -98,10 +98,12 @@ proxies:
     type: "vmess"
     uuid: "88888888-8888-8888-8888-888888888888"
   - name: "🇫🇷FR_2|1.1MB/s"
+    auth-str: "dongtaiwang.com"
     down: "55 Mbps"
     port: 33221
     protocol: "udp"
     server: "62.210.70.191"
+    skip-cert-verify: true
     sni: "bing.com"
     type: "hysteria"
     up: "11 Mbps"
@@ -109,6 +111,7 @@ proxies:
     password: "qQe1z5kU8kN6SlKnDt9Ru3Qp"
     port: 443
     server: "54.213.89.22"
+    skip-cert-verify: true
     sni: "vk.com"
     tls: false
     type: "hysteria2"
@@ -129,6 +132,7 @@ proxies:
     password: "2c366360-0333-4738-9423-6d5b378e3594"
     port: 443
     server: "108.181.9.242"
+    skip-cert-verify: true
     sni: "iosapps.itunes.apple.com"
     tls: false
     type: "hysteria2"
@@ -141,25 +145,31 @@ proxies:
     type: "hysteria2"
   - name: " ⚜️Join ->[Telegram:tik7net_vp..."
     obfs: "salamander"
+    obfs-password: "eqzkfwjlso4xl4dn"
     password: "55sr4jfcmwvaddh4"
     port: 27822
     server: "dl.shayanshopsoftnew.ir"
+    skip-cert-verify: false
     sni: "dl.shayanshopsoftnew.ir"
     tls: false
     type: "hysteria2"
   - name: "Telegram:@v2rayng3"
     obfs: "salamander"
+    obfs-password: "uw9b2qq5rx"
     password: "6aab8efdf13945829ae3699c342be406"
     port: 443
     server: "31.76.80.69"
+    skip-cert-verify: false
     sni: "fiproxy1.lockdwn.com"
     tls: false
     type: "hysteria2"
   - name: "@EXPRESSVPN_420"
     obfs: "salamander"
+    obfs-password: "ovhugc2itg9w5jyx"
     password: "71rv8razg7dylovi"
     port: 30000
     server: "128.140.7.223"
+    skip-cert-verify: false
     sni: "dash.mahdighofran.xyz"
     tls: false
     type: "hysteria2"
@@ -167,54 +177,67 @@ proxies:
     password: "AJ02ZEa6nTedX4HpVsdk"
     port: 8444
     server: "176.122.142.220"
+    skip-cert-verify: true
     sni: "www.lovelive-anime.jp"
     tls: false
     type: "hysteria2"
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     obfs: "salamander"
+    obfs-password: "KevinZakarian"
     password: "KevinZakarian"
     port: 8443
     server: "179.61.132.96"
+    skip-cert-verify: true
     sni: "179.61.132.96"
     tls: false
     type: "hysteria2"
   - name: "@prrofile_purple | ViP ⚡"
     obfs: "salamander"
+    obfs-password: "Telegram@vpnjey"
     password: "Telegram"
     port: 443
     server: "179.61.138.145"
+    skip-cert-verify: false
     sni: "de2.jey.cc.cd"
     tls: false
     type: "hysteria2"
   - name: "Telegram@vpnjey"
     obfs: "salamander"
+    obfs-password: "Telegram@vpnjey"
     password: "VpNJEy"
     port: 36264
     server: "179.61.138.145"
+    skip-cert-verify: true
     sni: "de2.jey.cc.cd"
     tls: false
     type: "hysteria2"
   - name: "Telegram@vpnjey #1"
     obfs: "salamander"
+    obfs-password: "Telegram@vpnjey"
     password: "VpNJEy"
     port: 5707
     server: "2a0f:5707:aaf1:11a6::1"
+    skip-cert-verify: true
     sni: "de2.jey.cc.cd"
     tls: false
     type: "hysteria2"
   - name: "@KAFING_2"
     obfs: "salamander"
+    obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
     password: "b4bd0613-ff7c-4f2f-954d-185915e6ddad"
     port: 35000
     server: "181.214.99.162"
+    skip-cert-verify: true
     sni: "api.kermanshahi.org"
     tls: false
     type: "hysteria2"
   - name: "@KAFING_2 #2"
     obfs: "salamander"
+    obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
     password: "b4bd0613-ff7c-4f2f-954d-185915e6ddad"
     port: 35000
     server: "5.175.249.174"
+    skip-cert-verify: true
     sni: "api.kermanshahi.org"
     tls: false
     type: "hysteria2"
@@ -241,9 +264,11 @@ proxies:
     type: "hysteria2"
   - name: "@confiig_hub #1"
     obfs: "salamander"
+    obfs-password: "rG07s3COMIEvdnQipRyWzx_H_2xygNC3"
     password: "p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR"
     port: 443
     server: "130.49.161.70"
+    skip-cert-verify: false
     sni: "hy2.aspidnet.xyz"
     tls: false
     type: "hysteria2"
@@ -348,6 +373,7 @@ proxies:
     type: "vless"
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
   - name: "🇮🇩[www.v2nodes.com] vless-ID-1..."
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "quasarzone.com"
@@ -385,6 +411,8 @@ proxies:
     type: "vless"
     uuid: "97e864de-1ea1-4b12-8196-f9c98c56d2b2"
   - name: "🇵🇱[www.v2nodes.com] vless-PL-1..."
+    client-fingerprint: "chrome"
+    grpc-service-name: "grpc"
     network: "grpc"
     port: 25012
     server: "daa92e0e9a3f276b529e6a07.excloud.fun"
@@ -393,6 +421,8 @@ proxies:
     type: "vless"
     uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
   - name: "🇸🇪[www.v2nodes.com] vless-SE-1..."
+    client-fingerprint: "firefox"
+    grpc-service-name: "138-124-86-230-sslip-io"
     network: "grpc"
     port: 48115
     server: "138.124.86.230"
@@ -401,6 +431,7 @@ proxies:
     type: "vless"
     uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1..."
+    client-fingerprint: "chrome"
     port: 443
     server: "specialforces.asia"
     servername: "m.zoom.us"
@@ -408,6 +439,7 @@ proxies:
     type: "vless"
     uuid: "ced310d4-b55a-484a-a048-7d5151347c55"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "cu.877774.xyz"
@@ -418,6 +450,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "172.64.150.17"
@@ -428,6 +461,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "172.66.0.172"
@@ -438,6 +472,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #4"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "icook.hk"
@@ -448,6 +483,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "104.18.37.154"
@@ -458,6 +494,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #6"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "www.garmin.com"
@@ -468,6 +505,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "www.hltv.org"
@@ -478,6 +516,7 @@ proxies:
     Host: "xx.jimobenpao.com"
     path: "/"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "162.159.153.209"
@@ -1490,6 +1529,7 @@ proxies:
     password: "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"
     port: 55619
     server: "152.175.12.244"
+    skip-cert-verify: true
     sni: "www.biliimg.com"
     type: "trojan"
   - name: "🇸🇬[www.v2nodes.com] trojan-SG-... #1"
@@ -1497,6 +1537,7 @@ proxies:
     password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
     port: 8443
     server: "www.wto.org"
+    skip-cert-verify: true
     sni: "jiangjc.pages.dev"
     type: "trojan"
     Host: "jiangjc.pages.dev"
@@ -1505,6 +1546,7 @@ proxies:
     password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
     port: 20003
     server: "sclass-c2.catcat321.com"
+    skip-cert-verify: true
     type: "trojan"
     udp: true
   - name: "🇫🇷[www.v2nodes.com] trojan-FR-... #3"
@@ -1512,6 +1554,7 @@ proxies:
     password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
     port: 2053
     server: "159.69.25.32"
+    skip-cert-verify: true
     sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
     type: "trojan"
     Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
@@ -1522,9 +1565,11 @@ proxies:
     server: "47.250.84.25"
     type: "trojan"
   - name: "🇹🇼 台湾2|@ripaojiedian"
+    client-fingerprint: "chrome"
     password: "0324fbc29561"
     port: 443
     server: "a54ge.df6h451rh.xin"
+    skip-cert-verify: true
     sni: "docs.microsoft.com"
     type: "anytls"
     udp: true
@@ -1532,13 +1577,16 @@ proxies:
     password: "2902c46c8493"
     port: 443
     server: "er8u54dh.df6h451rh.xin"
+    skip-cert-verify: true
     sni: "px.ads.linkedin.com"
     type: "anytls"
     udp: true
   - name: "🇹🇼 台湾|@ripaojiedian"
+    client-fingerprint: "chrome"
     password: "0324fbc29561"
     port: 443
     server: "mfjh645drfj1dr6j5.df6h451rh.xin"
+    skip-cert-verify: true
     sni: "px.ads.linkedin.com"
     type: "anytls"
     udp: true
@@ -1547,20 +1595,25 @@ proxies:
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     port: 443
     server: "zhilegelian444.bpca2026.top"
+    skip-cert-verify: true
     sni: "zhilegelian444.bpca2026.top"
     type: "trojan"
     udp: true
   - name: "🇭🇰 香港3|@ripaojiedian"
+    client-fingerprint: "chrome"
     password: "2902c46c8493"
     port: 443
     server: "ibsdsf.df6h451rh.xin"
+    skip-cert-verify: true
     sni: "docs.microsoft.com"
     type: "anytls"
     udp: true
   - name: "🇰🇷 韩国|@ripaojiedian"
+    client-fingerprint: "random"
     password: "47f74d8a-31f4-40fa-bea1-7a4643fd77ca"
     port: 36779
     server: "177.2.20.245"
+    skip-cert-verify: true
     sni: "www.lamer.com"
     type: "anytls"
     udp: true
@@ -1570,6 +1623,7 @@ proxies:
     port: 11371
     server: "91.124.168.6"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -1580,6 +1634,7 @@ proxies:
     port: 11371
     server: "188.208.49.15"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -1589,13 +1644,16 @@ proxies:
     password: "fa44af33-4a12-4967-838a-23cbf2c1b21f"
     port: 22301
     server: "38.106.19.247"
+    skip-cert-verify: true
     sni: "qwec35.sadmartini.com"
     type: "trojan"
     udp: true
   - name: "🇭🇰 香港2|@ripaojiedian"
+    client-fingerprint: "chrome"
     password: "f3153267-c42e-44fc-ae94-b625701af006"
     port: 35754
     server: "177.2.20.245"
+    skip-cert-verify: true
     sni: "www.lamer.com"
     type: "anytls"
     udp: true
@@ -1615,6 +1673,7 @@ proxies:
     port: 1270
     server: "151.244.213.53"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -1625,6 +1684,7 @@ proxies:
     port: 1270
     server: "64.204.147.251"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -1635,6 +1695,7 @@ proxies:
     port: 1270
     server: "64.204.147.53"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -1645,11 +1706,13 @@ proxies:
     port: 1270
     server: "64.204.147.89"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
   - name: "🇪🇪 爱沙尼亚 | EST #1"
+    client-fingerprint: "chrome"
     network: "xhttp"
     port: 8443
     server: "132.243.65.220"
@@ -1661,6 +1724,7 @@ proxies:
     mode: "packet-up"
     path: "/connect"
   - name: "🇪🇪 爱沙尼亚 | EST #2"
+    client-fingerprint: "firefox"
     network: "xhttp"
     port: 8443
     server: "132.243.65.76"
@@ -1672,20 +1736,24 @@ proxies:
     mode: "packet-up"
     path: "/connect"
   - name: "🇫🇷 法国 | FRA"
+    auth-str: "dongtaiwang.com"
     auth_str: "dongtaiwang.com"
     down: 55
     port: 36699
     protocol: "udp"
     server: "163.172.117.163"
+    skip-cert-verify: true
     sni: "bing.com"
     type: "hysteria"
     up: 11
+    x-toolall-mihomo: true
   - name: "🇺🇸 美国 | USA 5"
     alterId: 0
     cipher: "auto"
     port: 1270
     server: "38.86.135.39"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -1699,6 +1767,7 @@ proxies:
     uuid: "333f362a-d02f-4edb-b4da-0341666c6763"
     xudp: true
   - name: "🇩🇪DE_5|3.1MB/s"
+    client-fingerprint: "chrome"
     encryption: "mlkem768x25519plus.native.0rtt.A_psvzh6n6k3UZf8H4iv3sJF8Q5CY7HWxIqSyQy_akg"
     network: "xhttp"
     port: 443
@@ -1720,10 +1789,14 @@ proxies:
     type: "vless"
     udp: true
     uuid: "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
+    early-data-header-name: "Sec-WebSocket-Protocol"
     Host: "37.120.188.7"
+    User-Agent: "Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36"
+    max-early-data: 2560
     path: "/"
     xudp: true
   - name: "🇺🇸US_2|2.3MB/s"
+    client-fingerprint: "unsafe"
     encryption: "mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc"
     network: "xhttp"
     port: 443
@@ -1736,6 +1809,7 @@ proxies:
     host: "usir.vgs.net.tr"
     mode: "auto"
     path: "/requestdatasources"
+    x-padding-bytes: "100-1000"
     xudp: true
   - name: "🇧🇷 巴西 | BRA #13"
     alterId: 0
@@ -1744,6 +1818,7 @@ proxies:
     port: 1270
     server: "151.244.213.62"
     servername: "xmfhlpy.com"
+    skip-cert-verify: false
     tls: true
     type: "vmess"
     udp: true
@@ -1756,6 +1831,7 @@ proxies:
     port: 11371
     server: "151.244.213.60"
     servername: "xmfhlpy.com"
+    skip-cert-verify: false
     tls: true
     type: "vmess"
     udp: true
@@ -1768,6 +1844,7 @@ proxies:
     port: 1270
     server: "64.204.147.161"
     servername: "xmfhlpy.com"
+    skip-cert-verify: false
     tls: true
     type: "vmess"
     udp: true
@@ -1776,27 +1853,33 @@ proxies:
   - name: "US_speednode_0170"
     port: 443
     server: "172.64.69.89"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "🇺🇸US_4|1.2MB/s"
+    auth-str: "dongtaiwang.com"
     down: "20 Mbps"
     port: 35678
     protocol: "udp"
     server: "204.202.24.21"
+    skip-cert-verify: true
     sni: "www.bing.com"
     type: "hysteria"
     up: "20 Mbps"
+    x-toolall-mihomo: true
   - name: "DE_speednode_0006"
     password: "None"
     port: 443
     server: "193.233.75.115"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DK_speednode_0010"
     port: 9002
     server: "158.173.154.3"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1804,6 +1887,7 @@ proxies:
     password: "null"
     port: 443
     server: "103.97.88.154"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1812,30 +1896,35 @@ proxies:
     password: "None"
     port: 9002
     server: "84.17.47.149"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "NL_speednode_0056"
     port: 9002
     server: "84.17.47.123"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "NL_speednode_0065"
     port: 9002
     server: "84.17.47.146"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "NL_speednode_0067"
     port: 9002
     server: "84.17.47.147"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0076"
     port: 9002
     server: "193.176.84.26"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1843,18 +1932,21 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.36"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0139"
     port: 443
     server: "154.26.138.186"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0149"
     port: 443
     server: "154.26.138.216"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1862,6 +1954,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.201"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1869,12 +1962,14 @@ proxies:
   - name: "US_speednode_0191"
     port: 443
     server: "23.133.176.14"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0194"
     port: 9002
     server: "138.199.35.211"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1882,6 +1977,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.197"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1890,6 +1986,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.205"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1897,6 +1994,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.200"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1904,6 +2002,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.209"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1911,16 +2010,19 @@ proxies:
     password: "null"
     port: 9002
     server: "138.199.35.217"
+    skip-cert-verify: true
     sni: "138.199.35.217"
     sub_tag: "R002-260618"
     tls: true
     type: "http"
     udp: true
     username: "null"
+    x-toolall-mihomo: true
   - name: "US_speednode_0283"
     password: "None"
     port: 9002
     server: "138.199.35.206"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1929,6 +2031,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.199"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1936,6 +2039,7 @@ proxies:
     password: "null"
     port: 9002
     server: "138.199.35.220"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1943,12 +2047,14 @@ proxies:
   - name: "US_speednode_0231"
     port: 9002
     server: "138.199.35.214"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0241"
     port: 9002
     server: "138.199.35.215"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1956,6 +2062,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.204"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1963,6 +2070,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.213"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -1970,97 +2078,124 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.208"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0289"
     port: 443
     server: "3.224.225.34"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0298"
     port: 443
     server: "64.98.50.100"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "🇺🇸US_40|1.6MB/s"
+    auth-str: "dongtaiwang.com"
     down: "55 Mbps"
     port: 25673
     protocol: "udp"
     server: "137.175.82.44"
+    skip-cert-verify: true
     sni: "bing.com"
     type: "hysteria"
     up: "11 Mbps"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_26|1.5MB/s"
+    auth-str: "dongtaiwang.com"
     down: "55"
     password: "dongtaiwang.com"
     port: 25672
     server: "137.175.82.43"
     servername: "bing.com"
+    skip-cert-verify: true
     sni: "bing.com"
     tls: true
     type: "hysteria"
     up: "11"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_41|1.1MB/s"
+    auth-str: "dongtaiwang.com"
     down: "55 Mbps"
     port: 25672
     protocol: "udp"
     server: "137.175.82.41"
+    skip-cert-verify: true
     sni: "bing.com"
     type: "hysteria"
     up: "11 Mbps"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_28|1.4MB/s"
+    auth-str: "dongtaiwang.com"
     down: "20"
     password: "dongtaiwang.com"
     port: 25674
     server: "38.174.184.195"
     servername: "bing.com"
+    skip-cert-verify: true
     sni: "bing.com"
     tls: true
     type: "hysteria"
     up: "20"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_29|1.2MB/s"
+    auth-str: "dongtaiwang.com"
     down: "20"
     password: "dongtaiwang.com"
     port: 35678
     server: "204.202.24.22"
     servername: "www.bing.com"
+    skip-cert-verify: true
     sni: "www.bing.com"
     tls: true
     type: "hysteria"
     up: "20"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_31|1.2MB/s"
+    auth-str: "dongtaiwang.com"
     down: "100"
     password: "dongtaiwang.com"
     port: 35678
     server: "204.202.24.20"
     servername: "www.bing.com"
+    skip-cert-verify: true
     sni: "www.bing.com"
     tls: true
     type: "hysteria"
     up: "100"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_35|1.2MB/s"
+    auth-str: "dongtaiwang.com"
     down: "55"
     password: "dongtaiwang.com"
     port: 11008
     server: "38.6.222.131"
     servername: "bing.com"
+    skip-cert-verify: true
     sni: "bing.com"
     tls: true
     type: "hysteria"
     up: "11"
+    x-toolall-mihomo: true
   - name: "🇺🇸US_37|2.7MB/s"
     port: 9443
     server: "38.95.111.226"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
+    x-toolall-mihomo: true
   - name: "US_speednode_0254"
     password: "null"
     port: 9002
     server: "138.199.35.198"
+    skip-cert-verify: true
     sni: "138.199.35.198"
     tls: true
     type: "http"
@@ -2069,25 +2204,31 @@ proxies:
   - name: "🇵🇱PL_1|1.4MB/s"
     port: 443
     server: "37.120.156.18"
+    skip-cert-verify: true
     tls: true
     type: "http"
   - name: "🇧🇦BA_1|1.7MB/s|P002-260618"
     password: "None"
     port: 9443
     server: "185.164.35.16"
+    skip-cert-verify: true
     sub_tag: "P002-260618"
     tls: true
     type: "http"
     udp: true
+    x-toolall-mihomo: true
   - name: "🇪🇨EC_1|1.2MB/s"
     port: 9443
     server: "38.165.231.71"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
+    x-toolall-mihomo: true
   - name: "🇺🇸US_39|3.0MB/s"
     port: 443
     server: "149.34.248.65"
+    skip-cert-verify: true
     sni: "149.34.248.65"
     tls: true
     type: "http"
@@ -2095,10 +2236,12 @@ proxies:
     password: "KsPAxZGn"
     port: 42000
     server: "94.194.166.52"
+    skip-cert-verify: true
     sub_tag: "B007-260618"
     type: "socks5"
     udp: true
     username: "userLRgK"
+    x-toolall-mihomo: true
   - name: "🇸🇬SG_3|1.5MB/s"
     password: "c0a34a"
     port: 62000
@@ -2108,9 +2251,11 @@ proxies:
   - name: "🇸🇬SG_4|2.3MB/s"
     port: 9443
     server: "149.88.99.209"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
+    x-toolall-mihomo: true
   - name: "🇯🇵JP_1|2.6MB/s"
     password: "ZWCdC3C1"
     port: 42000
@@ -2133,6 +2278,7 @@ proxies:
     password: "VvUAFi2E"
     port: 62000
     server: "72.57.228.87"
+    skip-cert-verify: true
     type: "socks5"
     username: "UBXich0K"
   - name: "🇨🇳CN_1|2.0MB/s"
@@ -2140,6 +2286,8 @@ proxies:
     ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
     mtu: 1280
     port: 8742
+    private-key: "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     server: "8.6.112.207"
     type: "wireguard"
     udp: true
@@ -2148,6 +2296,8 @@ proxies:
     ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
     mtu: 1280
     port: 928
+    private-key: "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     server: "8.6.112.23"
     type: "wireguard"
     udp: true
@@ -2155,7 +2305,10 @@ proxies:
     ip: "172.16.0.2/32"
     keepalive: "5"
     mtu: 1280
+    persistent-keepalive: "5"
     port: 4500
+    private-key: "QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     server: "162.159.192.5"
     type: "wireguard"
     udp: true
@@ -2173,10 +2326,12 @@ proxies:
   - name: "🇨🇲CM_1|1.6MB/s"
     port: 8084
     server: "102.244.78.61"
+    skip-cert-verify: true
     type: "http"
   - name: "🇳🇱NL_6|1.2MB/s"
     port: 1007
     server: "57.128.231.218"
+    skip-cert-verify: true
     type: "socks5"
   - name: "🇧🇷BR_8|1.9MB/s"
     cipher: "aes-256-gcm"
@@ -2195,11 +2350,13 @@ proxies:
   - name: "🇳🇱NL_7|3.5MB/s"
     port: 443
     server: "51.15.24.45"
+    skip-cert-verify: true
     tls: true
     type: "http"
   - name: "🇺🇸US_42|2.2MB/s"
     port: 9443
     server: "152.233.50.145"
+    skip-cert-verify: true
     tls: true
     type: "http"
   - name: "🇦🇪 阿联酋 | ARE"
@@ -2208,6 +2365,7 @@ proxies:
     port: 11371
     server: "151.244.213.51"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2218,6 +2376,7 @@ proxies:
     port: 11371
     server: "151.244.213.33"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2228,6 +2387,7 @@ proxies:
     port: 11371
     server: "151.244.213.42"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2238,6 +2398,7 @@ proxies:
     port: 11371
     server: "64.204.147.69"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2248,15 +2409,18 @@ proxies:
     port: 1270
     server: "82.153.62.44"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
   - name: "🇫🇷 法国 | FRA 2"
+    auth-str: "github.com/Alvin9999-newpac/fanqiang"
     auth_str: "github.com/Alvin9999-newpac/fanqiang"
     down: 20
     port: 55668
     server: "195.154.44.227"
+    skip-cert-verify: true
     type: "hysteria"
     up: 20
   - name: "🇮🇹 意大利 | ITA"
@@ -2265,6 +2429,7 @@ proxies:
     port: 11371
     server: "202.50.253.69"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2275,6 +2440,7 @@ proxies:
     port: 1270
     server: "151.242.20.26"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -2282,9 +2448,11 @@ proxies:
   - name: "🇳🇱 荷兰 | NLD"
     auth: "kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU"
     obfs: "salamander"
+    obfs-password: "wyoOcudctAvHXATWFq6_2dNYgOD3htWY"
     password: "kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU"
     port: 47751
     server: "172.233.38.91"
+    skip-cert-verify: true
     sni: "api.push.apple.com"
     type: "hysteria2"
   - name: "🇺🇸 美国 | USA #2"
@@ -2300,18 +2468,21 @@ proxies:
   - name: "CA_speednode_0001"
     port: 443
     server: "142.44.210.129"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DE_speednode_0003"
     port: 443
     server: "159.69.94.125"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DE_speednode_0005"
     port: 443
     server: "213.109.163.119"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2319,6 +2490,7 @@ proxies:
     password: "e4b72b531a2d10900519"
     port: 443
     server: "167.172.172.190"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2326,48 +2498,56 @@ proxies:
   - name: "DE_speednode_0008"
     port: 443
     server: "176.94.74.21"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DK_speednode_0009"
     port: 9002
     server: "158.173.154.2"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DK_speednode_0011"
     port: 9002
     server: "158.173.154.1"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DK_speednode_0012"
     port: 9002
     server: "158.173.154.4"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "DK_speednode_0013"
     port: 9002
     server: "158.173.154.5"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "FR_speednode_0016"
     port: 23856
     server: "51.159.225.196"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "FR_speednode_0019"
     port: 19362
     server: "51.159.225.197"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "FR_speednode_0020"
     port: 443
     server: "82.66.235.221"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2390,6 +2570,7 @@ proxies:
   - name: "IR_speednode_0034"
     port: 443
     server: "fan.240104.xyz"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2397,6 +2578,7 @@ proxies:
     password: "null"
     port: 443
     server: "185.140.209.235"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2405,6 +2587,7 @@ proxies:
     password: "null"
     port: 9002
     server: "84.17.47.125"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2412,6 +2595,7 @@ proxies:
   - name: "NL_speednode_0052"
     port: 9002
     server: "84.17.47.124"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2419,6 +2603,7 @@ proxies:
     password: "null"
     port: 9002
     server: "84.17.47.148"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2426,18 +2611,21 @@ proxies:
   - name: "NL_speednode_0061"
     port: 9002
     server: "84.17.47.150"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "NL_speednode_0068"
     port: 9002
     server: "84.17.47.126"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0070"
     port: 9002
     server: "193.176.84.37"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2445,6 +2633,7 @@ proxies:
     password: "null"
     port: 9002
     server: "193.176.84.23"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2452,6 +2641,7 @@ proxies:
   - name: "RO_speednode_0073"
     port: 9002
     server: "193.176.84.16"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2459,6 +2649,7 @@ proxies:
     password: "null"
     port: 9002
     server: "193.176.84.27"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2466,12 +2657,14 @@ proxies:
   - name: "RO_speednode_0075"
     port: 9002
     server: "193.176.84.35"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0077"
     port: 9002
     server: "193.176.84.33"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2479,6 +2672,7 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.31"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2486,6 +2680,7 @@ proxies:
     password: "null"
     port: 9002
     server: "193.176.84.19"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2494,12 +2689,14 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.38"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0085"
     port: 9002
     server: "193.176.84.30"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2507,6 +2704,7 @@ proxies:
     password: "null"
     port: 9002
     server: "193.176.84.40"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2514,6 +2712,7 @@ proxies:
   - name: "RO_speednode_0090"
     port: 9002
     server: "193.176.84.32"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2521,6 +2720,7 @@ proxies:
     password: "null"
     port: 9002
     server: "193.176.84.34"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2528,12 +2728,14 @@ proxies:
   - name: "RO_speednode_0092"
     port: 9002
     server: "193.176.84.39"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0093"
     port: 9002
     server: "193.176.84.24"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2541,6 +2743,7 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.20"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2548,12 +2751,14 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.21"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0107"
     port: 9002
     server: "193.176.84.18"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2561,168 +2766,196 @@ proxies:
     password: "None"
     port: 9002
     server: "193.176.84.17"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0109"
     port: 9002
     server: "193.176.84.22"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "RO_speednode_0111"
     port: 9002
     server: "193.176.84.29"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SE_speednode_0124"
     port: 8443
     server: "77.221.136.60"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0125"
     port: 443
     server: "185.250.38.137"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0126"
     port: 443
     server: "154.26.139.29"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0127"
     port: 443
     server: "154.26.138.157"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0128"
     port: 443
     server: "154.26.138.241"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0129"
     port: 443
     server: "185.250.38.135"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0130"
     port: 443
     server: "154.26.139.24"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0131"
     port: 443
     server: "194.233.73.140"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0132"
     port: 443
     server: "154.26.138.248"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0133"
     port: 443
     server: "154.26.138.166"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0134"
     port: 443
     server: "154.26.138.253"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0135"
     port: 443
     server: "154.26.138.244"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0136"
     port: 443
     server: "154.26.139.14"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0137"
     port: 443
     server: "154.26.139.7"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0138"
     port: 443
     server: "154.26.138.236"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0140"
     port: 443
     server: "154.26.139.23"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0141"
     port: 443
     server: "154.26.138.240"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0142"
     port: 443
     server: "154.26.138.78"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0143"
     port: 443
     server: "154.26.138.246"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0144"
     port: 443
     server: "154.26.138.229"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0145"
     port: 443
     server: "154.26.139.27"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0146"
     port: 443
     server: "154.26.138.233"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "SG_speednode_0147"
     port: 443
     server: "154.26.138.249"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0179"
     port: 443
     server: "172.64.68.89"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0186"
     port: 9002
     server: "138.199.35.212"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2730,18 +2963,21 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.202"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0198"
     port: 9002
     server: "138.199.35.203"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0199"
     port: 443
     server: "137.175.22.96"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2749,6 +2985,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.207"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2756,6 +2993,7 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.216"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2764,6 +3002,7 @@ proxies:
     password: "null"
     port: 9002
     server: "138.199.35.210"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2771,6 +3010,7 @@ proxies:
   - name: "US_speednode_0232"
     port: 443
     server: "fan.365747.xyz"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2779,12 +3019,14 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.195"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0247"
     port: 9002
     server: "138.199.35.196"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2792,14 +3034,17 @@ proxies:
     password: "None"
     port: 9002
     server: "138.199.35.218"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0273"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     port: 443
     server: "prsv.space.done.s-keno.ru"
     servername: "prsv.space.done.s-keno.ru"
+    skip-cert-verify: false
     tls: true
     type: "vless"
     udp: true
@@ -2807,6 +3052,7 @@ proxies:
   - name: "US_speednode_0277"
     port: 443
     server: "137.175.22.52"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2814,6 +3060,7 @@ proxies:
     password: "e4b72b531a2d10900519"
     port: 443
     server: "162.243.146.243"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
@@ -2821,87 +3068,64 @@ proxies:
   - name: "US_speednode_0286"
     port: 443
     server: "38.28.193.188"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
   - name: "US_speednode_0290"
     port: 443
     server: "162.217.114.50"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
-  - name: "SE - zhuhai.uk"
-    type: "vless"
-    server: "196.196.148.227"
+  - name: "NL - zhuhai.uk"
+    type: "http"
+    server: "51.158.243.91"
     port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
     tls: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-  - name: "DE - zhuhai.uk 02"
-    type: "vless"
-    server: "196.196.148.187"
+    skip-cert-verify: true
+  - name: "AL - zhuhai.uk"
+    type: "http"
+    server: "87.120.103.226"
     port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    tls: true
+    sni: "87.120.103.226"
+    skip-cert-verify: true
+  - name: "MD - zhuhai.uk"
+    type: "vless"
+    server: "195.20.19.203"
+    port: 443
+    uuid: "0bffd813-8ab5-490d-8a75-681661ca5481"
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "33999at.de22.hopnode.icu"
-  - name: "PL - zhuhai.uk"
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    public-key: "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s"
+    short-id: "5b98ad2859b5669b"
+  - name: "NL - zhuhai.uk 02"
     type: "http"
-    server: "151.115.54.133"
+    server: "82.196.9.7"
     port: 443
-    username: "null"
-    password: "null"
+    username: "testuser1"
+    password: "e4b72b531a2d10900519"
     tls: true
-  - name: "IL - zhuhai.uk"
+    sni: "52c40907.acsnet.co"
+  - name: "CN - zhuhai.uk"
+    type: "vmess"
+    server: "120.48.133.162"
+    port: 10086
+    uuid: "44e4b174-fc3d-44da-94c5-4ef12ddedd33"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    path: "/"
+  - name: "TW - zhuhai.uk"
     type: "http"
-    server: "62.90.77.30"
+    server: "tw4-cdn-route.couldflare-cdn.com"
     port: 443
-    tls: true
-    sni: "62.90.77.30"
-  - name: "FR - zhuhai.uk"
-    type: "http"
-    server: "141.94.16.4"
-    port: 443
-    tls: true
-  - name: "GB - zhuhai.uk"
-    type: "http"
-    server: "203.25.108.72"
-    port: 443
-    tls: true
-  - name: "FR - zhuhai.uk 02"
-    type: "http"
-    server: "217.181.201.254"
-    port: 8090
-    tls: true
-  - name: "TH - zhuhai.uk"
-    type: "socks5"
-    server: "45.201.36.125"
-    port: 62000
-    username: "y2stTQnf"
-    password: "wj2sNvDu"
-  - name: "US - zhuhai.uk 02"
-    type: "anytls"
-    server: "us014.fjolskylduoryggisverndar.com"
-    port: 443
-    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
-    udp: true
-    sni: "us014.fjolskylduoryggisverndar.com"
-  - name: "DE - zhuhai.uk 03"
-    type: "http"
-    server: "217.92.132.233"
-    port: 443
-    tls: true
-    sni: "217.92.132.233"
-  - name: "TH - zhuhai.uk 02"
-    type: "socks5"
-    server: "102.129.139.97"
-    port: 42000
-    username: "6ymFhLgB"
-    password: "wJEDdr08"
-  - name: "CY - zhuhai.uk"
-    type: "http"
-    server: "213.207.132.2"
-    port: 9443
+    username: "mrwdfNTD8M79LCukCieldrqZWqs="
+    password: "exaxgqkKkd0TAMrCxeonWg=="
     tls: true
   - name: "HK - zhuhai.uk"
     type: "socks5"
@@ -2909,12 +3133,71 @@ proxies:
     port: 8899
     username: "admin"
     password: "admin"
-  - name: "HK - zhuhai.uk 02"
+  - name: "TH - zhuhai.uk"
     type: "socks5"
-    server: "47.243.225.10"
-    port: 8888
-    username: "123"
-    password: "123"
+    server: "168.222.8.119"
+    port: 42000
+    username: "JPjarpW3"
+    password: "ao3W5ZML"
+  - name: "TW - zhuhai.uk 02"
+    type: "http"
+    server: "twmoon1-cdn-route.couldflare-cdn.com"
+    port: 1443
+    username: "mrwdfNTD8M79LCukCieldrqZWqs="
+    password: "exaxgqkKkd0TAMrCxeonWg=="
+    tls: true
+  - name: "LV - zhuhai.uk"
+    type: "vless"
+    server: "46.28.64.160"
+    port: 443
+    uuid: "351955cd-fcd8-437a-85fa-1e8f223aa662"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    public-key: "UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg"
+    short-id: "532e18d89700dc9b"
+  - name: "NG - zhuhai.uk"
+    type: "vless"
+    server: "199.19.77.70"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "da1c91t.es2.hopnode.icu"
+    client-fingerprint: "chrome"
+    public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+    short-id: "495b02e4ce9bacd3"
+  - name: "BR - zhuhai.uk"
+    type: "http"
+    server: "134.65.17.77"
+    port: 443
+    tls: true
+    sni: "134.65.17.77"
+    skip-cert-verify: true
+  - name: "DE - zhuhai.uk"
+    type: "http"
+    server: "64.31.39.228"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: "VN - zhuhai.uk"
+    type: "socks5"
+    server: "103.184.113.190"
+    port: 62000
+    username: "qT46DZLv"
+    password: "jHsK2gqs"
+  - name: "DE - zhuhai.uk 02"
+    type: "vless"
+    server: "151.242.31.160"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "JP - zhuhai.uk"
     type: "http"
     server: "fan.571589.xyz"
@@ -2926,15 +3209,26 @@ proxies:
     port: 443
     tls: true
   - name: "KR - zhuhai.uk"
+    type: "socks5"
+    server: "183.106.215.208"
+    port: 1080
+  - name: "KR - zhuhai.uk 02"
     type: "vless"
     server: "2606:4700:83ba::61ca:b5b4"
     port: 443
     uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     tls: true
     servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
+  - name: "DE - zhuhai.uk 03"
+    type: "ss"
+    server: "185.184.128.1"
+    port: 22
+    cipher: "chacha20-ietf-poly1305"
+    password: "YxcLKKJQXxQYojaF"
   - name: "BR - zhuhai.uk 01"
     type: "vless"
     server: "151.244.213.7"
@@ -2945,6 +3239,9 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "cloudflare.com"
+    client-fingerprint: "random"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇧🇷 巴西 | BRA 5"
     server: "151.244.213.25"
     port: 52014
@@ -2952,10 +3249,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
     udp: true
   - name: "🇧🇷 巴西 | BRA 6"
@@ -2965,10 +3262,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
     udp: true
   - name: "🇧🇷 巴西 | BRA 7"
@@ -2978,10 +3275,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
     udp: true
   - name: "🇨🇭 瑞士 | CHE"
@@ -2991,10 +3288,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
   - name: "🇩🇪 德国 | DEU 2"
     server: "64.204.147.25"
@@ -3003,10 +3300,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
     udp: true
   - name: "🇬🇧 英国 | GBR"
@@ -3016,10 +3313,10 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     flow: "xtls-rprx-vision"
-    opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    id: "d4b7e8c1a9f2b3e5"
+    reality-opts: "{public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     servername: "cloudflare.com"
-    fingerprint: "random"
+    client-fingerprint: "random"
     network: "tcp"
     udp: true
   - name: "🇰🇷 韩国 | KOR"
@@ -3028,11 +3325,12 @@ proxies:
     type: "vless"
     uuid: "8bb9eb74-b75c-42a5-8679-eec47e8169ec"
     tls: true
-    opts: "{path: /b8781628721c"
-    id: "466cbc3ae8aac71c"
+    reality-opts: "{public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM"
+    short-id: "466cbc3ae8aac71c"
     servername: "19636dx.pl15.hollins.pics"
-    fingerprint: "chrome"
+    client-fingerprint: "chrome"
     network: "xhttp"
+    xhttp-opts: "{path: /b8781628721c"
     host: "19636dx.pl15.hollins.pics"
     mode: "auto"
     udp: true
@@ -3042,11 +3340,12 @@ proxies:
     type: "vless"
     uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     tls: true
-    opts: "{path: /1812842934d4"
-    id: "9acff4d98e2fbcc6"
+    reality-opts: "{public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI"
+    short-id: "9acff4d98e2fbcc6"
     servername: "35295cx.us8.h1clayd.click"
-    fingerprint: "firefox"
+    client-fingerprint: "firefox"
     network: "xhttp"
+    xhttp-opts: "{path: /1812842934d4"
     host: "35295cx.us8.h1clayd.click"
     udp: true
   - name: "🇦🇲_AM_亚美尼亚"
@@ -3057,8 +3356,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇹🇼_TW_中国台湾"
     type: "vmess"
@@ -3068,6 +3369,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: true
     network: "ws"
     udp: true
   - name: "🇪🇸_ES_西班牙"
@@ -3078,8 +3380,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国"
     type: "vless"
@@ -3088,6 +3392,7 @@ proxies:
     uuid: "9edfe008-51a5-48ee-ae99-945971227100"
     network: "ws"
     tls: false
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国_1"
     type: "vless"
@@ -3097,8 +3402,10 @@ proxies:
     network: "ws"
     servername: "cdn-us.skyvora.app"
     tls: true
+    client-fingerprint: "chrome"
     path: "/0i027asku"
     Host: "cdn-us.skyvora.app"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪_DE_德国"
     type: "vless"
@@ -3107,6 +3414,7 @@ proxies:
     uuid: "44e1105d-b46e-402f-933b-eaa136fcbb24"
     tls: true
     flow: "xtls-rprx-vision"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪_DE_德国_1"
     type: "vless"
@@ -3116,6 +3424,10 @@ proxies:
     servername: "gesmankos.sadiepinki.com"
     tls: true
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+    short-id: "4fa44664f6a566d3"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪_DE_德国_2"
     type: "vless"
@@ -3125,6 +3437,9 @@ proxies:
     servername: "rich-falcon.cdn.cachefleet.com"
     tls: true
     flow: "xtls-rprx-vision"
+    client-fingerprint: "qq"
+    public-key: "1sSmdw90uTiGuitDvp_q8zcXTcHXKQS3IVjA7T1UNiY"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国_2"
     type: "vless"
@@ -3134,6 +3449,10 @@ proxies:
     servername: "deepl.com"
     tls: true
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    public-key: "Uvj5H9pDJP0HX2bN7NN7sCQwVCrC5N2NbKf-yuy1ikE"
+    short-id: "ee33"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国->🇫🇮_FI_芬兰"
     type: "vless"
@@ -3143,8 +3462,10 @@ proxies:
     network: "ws"
     servername: "ssl.fastly.com"
     tls: true
+    client-fingerprint: "firefox"
     path: "/"
     Host: "c12.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪_DE_德国_3"
     type: "vless"
@@ -3154,6 +3475,10 @@ proxies:
     servername: "gesmankos.sadiepinki.com"
     tls: true
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+    short-id: "4fa44664f6a566d3"
+    skip-cert-verify: true
     udp: true
   - name: "🇵🇱_PL_波兰"
     type: "vless"
@@ -3163,8 +3488,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国_3"
     type: "vless"
@@ -3173,6 +3500,7 @@ proxies:
     uuid: "55333b48-43d2-40f5-99ef-982046bdf437"
     network: "ws"
     tls: false
+    skip-cert-verify: true
     udp: true
   - name: "🇭🇰_HK_中国香港->🇸🇬_SG_新加坡"
     type: "vless"
@@ -3182,8 +3510,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇦🇺_AU_澳大利亚->🇫🇮_FI_芬兰"
     type: "vless"
@@ -3193,8 +3523,10 @@ proxies:
     network: "ws"
     servername: "f.yoptybla.ru"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "f.yoptybla.ru"
+    skip-cert-verify: true
     udp: true
   - name: "🇯🇵_JP_日本"
     type: "vless"
@@ -3204,8 +3536,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇹🇷_TR_土耳其->🇳🇱_NL_荷兰"
     type: "vless"
@@ -3215,8 +3549,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸_US_美国_4"
     type: "vless"
@@ -3226,8 +3562,10 @@ proxies:
     network: "ws"
     servername: "6-m17.KUWaiT.kdNs.fR"
     tls: true
+    client-fingerprint: "chrome"
     path: "/fVs1qv0xm8dxmnwuaPwokxgY4XlP"
     Host: "6-M17.kuwAit.kDns.Fr"
+    skip-cert-verify: true
     udp: true
   - name: "🇨🇳_CN_中国"
     type: "vmess"
@@ -3237,6 +3575,7 @@ proxies:
     alterId: 64
     cipher: "auto"
     tls: false
+    skip-cert-verify: true
     udp: true
   - name: "🇭🇰_HK_中国香港"
     type: "vless"
@@ -3246,8 +3585,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇲🇩_MD_摩尔多瓦"
     type: "vless"
@@ -3257,8 +3598,10 @@ proxies:
     network: "ws"
     servername: "shuma.ccwu.cc"
     tls: true
+    client-fingerprint: "chrome"
     path: "/"
     Host: "shuma.ccwu.cc"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪_DE_德国_IPV4"
     type: "ss"
@@ -3267,6 +3610,7 @@ proxies:
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     cipher: "2022-blake3-chacha20-poly1305"
     tls: false
+    skip-cert-verify: false
   - name: "🇫🇷_FR_法国_IPV6"
     type: "hysteria2"
     server: "2001:bc8:32d7:17b::6"
@@ -3275,6 +3619,7 @@ proxies:
     tls: true
     servername: "www.microsoft.com"
     sni: "www.microsoft.com"
+    skip-cert-verify: true
   - name: "🇫🇷_FR_法国_IPV6 (2)"
     type: "hysteria2"
     server: "2001:bc8:32d7:17b::5"
@@ -3283,6 +3628,7 @@ proxies:
     tls: true
     servername: "www.microsoft.com"
     sni: "www.microsoft.com"
+    skip-cert-verify: true
   - name: "🇫🇷_FR_法国_IPV6 (3)"
     type: "hysteria2"
     server: "2001:bc8:32d7:17b::13"
@@ -3291,6 +3637,7 @@ proxies:
     tls: true
     servername: "www.microsoft.com"
     sni: "www.microsoft.com"
+    skip-cert-verify: true
   - name: "🇫🇷_FR_法国_IPV6 (4)"
     type: "hysteria2"
     server: "2001:bc8:32d7:17b::11"
@@ -3299,6 +3646,7 @@ proxies:
     tls: true
     servername: "www.microsoft.com"
     sni: "www.microsoft.com"
+    skip-cert-verify: true
   - name: "🇺🇸_US_美国_IPV4"
     type: "vless"
     server: "172.235.32.253"
@@ -3307,6 +3655,10 @@ proxies:
     tls: true
     servername: "itunes.apple.com"
     sni: "itunes.apple.com"
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    public-key: "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA"
+    short-id: "ac184496"
     network: "ws"
     path: "/ws"
     Host: "itunes.apple.com"
@@ -3318,8 +3670,10 @@ proxies:
     tls: true
     servername: "bing.com"
     sni: "bing.com"
+    skip-cert-verify: true
     up: "20"
     down: "20"
+    auth-str: "dongtaiwang.com"
   - name: "🇭🇰_HK_香港_IPV4"
     type: "anytls"
     server: "5641sdds.df6h451rh.xin"
@@ -3328,6 +3682,8 @@ proxies:
     tls: true
     servername: "images.ctfassets.net"
     sni: "images.ctfassets.net"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
   - name: "🇹🇼_TW_台湾_IPV4 (2)"
     type: "anytls"
     server: "rtifgjdr.df6h451rh.xin"
@@ -3336,6 +3692,7 @@ proxies:
     tls: true
     servername: "docs.microsoft.com"
     sni: "docs.microsoft.com"
+    skip-cert-verify: true
   - name: "🇺🇸_US_美国_IPV4 (3)"
     type: "hysteria"
     server: "137.175.82.41"
@@ -3344,8 +3701,10 @@ proxies:
     tls: true
     servername: "bing.com"
     sni: "bing.com"
+    skip-cert-verify: true
     up: "11"
     down: "55"
+    auth-str: "dongtaiwang.com"
   - name: "🇺🇸_US_美国_IPV4 (4)"
     type: "hysteria"
     server: "38.6.222.132"
@@ -3354,8 +3713,10 @@ proxies:
     tls: true
     servername: "bing.com"
     sni: "bing.com"
+    skip-cert-verify: true
     up: "11"
     down: "55"
+    auth-str: "dongtaiwang.com"
   - name: "🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
     type: "vmess"
     server: "www.shopify.com"
@@ -3377,8 +3738,10 @@ proxies:
     tls: true
     servername: "bing.com"
     sni: "bing.com"
+    skip-cert-verify: true
     up: "11"
     down: "55"
+    auth-str: "dongtaiwang.com"
   - name: "🇺🇸_US_美国_IPV4 (6)"
     type: "vless"
     server: "172.236.241.130"
@@ -3387,6 +3750,10 @@ proxies:
     tls: true
     servername: "itunes.apple.com"
     sni: "itunes.apple.com"
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    public-key: "ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs"
+    short-id: "51ecfe9e"
     network: "ws"
     path: "/ws"
     Host: "itunes.apple.com"
@@ -3400,6 +3767,7 @@ proxies:
     tls: true
     servername: "guanwang.awsno.com"
     sni: "guanwang.awsno.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/hls/cctv5phd.m3u8"
     Host: "guanwang.awsno.com"
@@ -3413,6 +3781,7 @@ proxies:
     tls: true
     servername: "guanwang.awsno.com"
     sni: "guanwang.awsno.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/hls/cctv5phd.m3u8"
     Host: "guanwang.awsno.com"
@@ -3439,6 +3808,7 @@ proxies:
     tls: true
     servername: "guanwang.awsno.com"
     sni: "guanwang.awsno.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/hls/cctv5phd.m3u8"
     Host: "guanwang.awsno.com"
@@ -3450,6 +3820,7 @@ proxies:
     tls: true
     servername: "images.ctfassets.net"
     sni: "images.ctfassets.net"
+    skip-cert-verify: true
   - name: "🇮🇹_IT_意大利_IPV4"
     type: "ss"
     server: "202.50.253.27"
@@ -3457,6 +3828,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇮🇹_IT_意大利_IPV4 (2)"
     type: "ss"
     server: "202.50.253.36"
@@ -3464,6 +3836,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇮🇹_IT_意大利_IPV4 (4)"
     type: "ss"
     server: "202.50.253.54"
@@ -3471,6 +3844,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇮🇹_IT_意大利_IPV4 (5)"
     type: "ss"
     server: "202.50.253.45"
@@ -3478,6 +3852,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇮🇹_IT_意大利_IPV4 (6)"
     type: "ss"
     server: "202.50.253.99"
@@ -3485,6 +3860,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇮🇹_IT_意大利_IPV4 (8)"
     type: "ss"
     server: "202.50.253.72"
@@ -3492,12 +3868,14 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     tls: false
+    skip-cert-verify: false
   - name: "🇸🇬 新加坡 | SGP #5"
     auth: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     fingerprint: "C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2"
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     port: 443
     server: "54.251.208.165"
+    skip-cert-verify: true
     sni: "www.bing.com"
     tls: false
     type: "hysteria2"
@@ -3505,18 +3883,23 @@ proxies:
     password: "b652305a-0c63-4527-8cb3-0ea582076124"
     port: 2443
     server: "209.50.228.248"
+    skip-cert-verify: false
     sni: "ma2.freeguard.org"
     tls: false
     type: "hysteria2"
   - name: "@V2rayNPVTConfig"
     obfs: "salamander"
+    obfs-password: "6geq0safp8dq46zn"
     password: "fyxh5a8xc6d1myq5"
     port: 34966
     server: "135.126.121.90"
+    skip-cert-verify: false
     sni: "www.cloudwave.solutions"
     tls: false
     type: "hysteria2"
   - name: "🇨🇿[www.v2nodes.com] vless-CZ-1..."
+    client-fingerprint: "chrome"
+    grpc-service-name: "r7Kp4mN9tQ2v"
     network: "grpc"
     port: 443
     server: "189.74.118.19"
@@ -3585,6 +3968,7 @@ proxies:
     server: "108.181.122.170"
     type: "ss"
   - name: "🇦🇹 奥地利 | AUT #1"
+    client-fingerprint: "firefox"
     network: "xhttp"
     port: 8443
     server: "austria3.tofreedom.ru"
@@ -3599,14 +3983,17 @@ proxies:
   - name: "🇯🇵JP_1|4.3MB/s"
     port: 443
     server: "18.182.134.122"
+    skip-cert-verify: true
     tls: true
     type: "http"
   - name: "🇧🇪BE_1|1.7MB/s"
     port: 443
     server: "146.70.123.98"
+    skip-cert-verify: true
     tls: true
     type: "http"
     udp: true
+    x-toolall-mihomo: true
   - name: "🇺🇸US_3|1.1MB/s"
     network: "ws"
     port: 80
@@ -3615,6 +4002,7 @@ proxies:
     udp: true
     uuid: "42c5efc2-9479-49c3-8f4a-88855427cb0c"
     Host: "worker3.cipek2755.workers.dev"
+    User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,"
     path: "/"
     xudp: true
   - name: "🇨🇳CN_1|1.0MB/s"
@@ -3622,6 +4010,8 @@ proxies:
     ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
     mtu: 1280
     port: 908
+    private-key: "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     server: "8.6.112.58"
     type: "wireguard"
     udp: true
@@ -3631,6 +4021,7 @@ proxies:
     port: 11371
     server: "151.244.213.24"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -3641,6 +4032,7 @@ proxies:
     port: 1270
     server: "151.244.213.26"
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
     tls: true
     type: "vmess"
     udp: true
@@ -3666,6 +4058,9 @@ proxies:
     Host: "152.53.33.156"
     path: "/"
   - name: "🇩🇪 德国 | DEU 6"
+    client-fingerprint: "qq"
+    grpc-mode: "gun"
+    grpc-service-name: "15e506a251cb5002"
     network: "grpc"
     port: 443
     server: "135.126.85.18"
@@ -3692,6 +4087,7 @@ proxies:
     udp: true
     uuid: "152a0c84-82e4-4013-87f0-9389077dcb70"
   - name: "🇪🇪 爱沙尼亚 | EST #1"
+    client-fingerprint: "chrome"
     network: "xhttp"
     port: 8443
     server: "132.243.65.36"
@@ -3703,6 +4099,7 @@ proxies:
     mode: "packet-up"
     path: "/connect"
   - name: "🇪🇸 西班牙 | ESP #1"
+    client-fingerprint: "chrome"
     network: "xhttp"
     port: 443
     server: "es1.efv.me"
@@ -3715,6 +4112,7 @@ proxies:
     mode: "stream-one"
     path: "/api/v2/upload/3fbb8f8682ada65ff65a0ae3"
   - name: "🇫🇷 法国 | FRA #1"
+    client-fingerprint: "chrome"
     network: "xhttp"
     port: 443
     server: "193.148.253.228"
@@ -3726,7 +4124,9 @@ proxies:
     host: "mama7a.baklajann.ru"
     mode: "auto"
     path: "/"
+    sc-max-each-post-bytes: 524288
   - name: "🇮🇹 意大利 | ITA #2"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 7443
     server: "201.24.113.15"
@@ -3792,6 +4192,7 @@ proxies:
     Host: "192.9.228.125"
     path: "/"
   - name: "🇺🇸 美国 | USA #2"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "104.18.99.69"
@@ -3827,15 +4228,18 @@ proxies:
     cipher: "auto"
     port: 55590
     server: "hs.tkgcloud.cn"
+    skip-cert-verify: true
     tls: false
     type: "vmess"
     udp: true
     uuid: "0ce793cc-4078-4518-960a-892130488fd0"
   - name: "🇺🇸 美国 | USA 8"
+    auth-str: "github.com/Alvin9999-newpac/fanqiang"
     auth_str: "github.com/Alvin9999-newpac/fanqiang"
     down: 55
     port: 22335
     server: "198.200.57.142"
+    skip-cert-verify: true
     sni: "bing.com"
     type: "hysteria"
     up: 11
@@ -3850,6 +4254,7 @@ proxies:
     Host: "45.61.188.158"
     path: "/"
   - name: "🇺🇸 美国 | USA #9"
+    client-fingerprint: "chrome"
     network: "ws"
     port: 443
     server: "172.67.67.89"
@@ -3866,7 +4271,11 @@ proxies:
     type: "vless"
     uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
     tls: true
+    packet-encoding: "xudp"
+    public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+    short-id: "5d790b096b251cd7"
     servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
     network: "tcp"
     udp: true
   - name: "🇹🇷 土耳其 | TUR"
@@ -3875,8 +4284,12 @@ proxies:
     type: "vless"
     uuid: "45e66283-51ea-4184-8104-bef27b73b989"
     tls: true
+    packet-encoding: "xudp"
     flow: "xtls-rprx-vision"
+    public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+    short-id: "35743ad235e9b7aa"
     servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "firefox"
     network: "tcp"
     udp: true
   - name: "🇬🇧GB-38.114.120.97-03"
@@ -3886,11 +4299,11 @@ proxies:
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "tcp"
-    path: "/"
+    ws-path: "/"
     tls: true
-    headers: "{Host: 38.114.120.97"
+    ws-headers: "{Host: 38.114.120.97"
   - name: "🇺🇸US-172.245.106.236-14"
     server: "172.245.106.236"
     port: 52080
@@ -3898,11 +4311,11 @@ proxies:
     uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "http"
-    path: "/x"
+    ws-path: "/x"
     tls: false
-    headers: "{Host: down-cdn.dingtalk.com"
+    ws-headers: "{Host: down-cdn.dingtalk.com"
   - name: "🇺🇸US-172.245.106.236-15"
     server: "172.245.106.236"
     port: 23567
@@ -3910,11 +4323,11 @@ proxies:
     uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "http"
-    path: "/x"
+    ws-path: "/x"
     tls: false
-    headers: "{Host: down-cdn.dingtalk.com"
+    ws-headers: "{Host: down-cdn.dingtalk.com"
   - name: "🇺🇸US-107.172.18.132-16"
     server: "107.172.18.132"
     port: 52080
@@ -3922,25 +4335,25 @@ proxies:
     uuid: "2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "http"
-    path: "/3x"
+    ws-path: "/3x"
     tls: false
-    headers: "{Host: 107.172.18.132"
+    ws-headers: "{Host: 107.172.18.132"
   - name: "🇹🇼TW-61.224.88.58-17"
     server: "zhilegelian444.bpca2026.top"
     port: 443/
     type: "trojan"
     password: "订阅内容解析错误订阅内容解析错误918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     sni: "zhilegelian444.bpca2026.top"
-    verify: true
+    skip-cert-verify: true
   - name: "🇺🇸US-38.106.19.247-18"
     server: "38.106.19.247"
     port: 22301/
     type: "trojan"
     password: "fa44af33-4a12-4967-838a-23cbf2c1b21f"
     sni: "qwec35.sadmartini.com"
-    verify: true
+    skip-cert-verify: true
   - name: "🏁RELAY-188.114.97.6-21"
     server: "188.114.97.6"
     port: 8443
@@ -3948,11 +4361,11 @@ proxies:
     uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "ws"
-    path: "/lMnsZUN4/"
+    ws-path: "/lMnsZUN4/"
     tls: true
-    headers: "{Host: v2ray1.dozapp.xyz"
+    ws-headers: "{Host: v2ray1.dozapp.xyz"
   - name: "🇦🇶NOWHERE-0.0.0.0-22"
     server: "scanned-besides-minute-automation.trycloudflare.com"
     port: 443
@@ -3960,11 +4373,11 @@ proxies:
     uuid: "430a785b-5eaf-42a8-83c0-7f08aa42639a"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "ws"
-    path: "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm"
+    ws-path: "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm"
     tls: true
-    headers: "{Host: scanned-besides-minute-automation.trycloudflare.com"
+    ws-headers: "{Host: scanned-besides-minute-automation.trycloudflare.com"
   - name: "🇦🇪AE-151.244.213.35-47"
     server: "151.244.213.35"
     port: 1270
@@ -3972,11 +4385,11 @@ proxies:
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "tcp"
-    path: "/"
+    ws-path: "/"
     tls: true
-    headers: "{Host: 151.244.213.35"
+    ws-headers: "{Host: 151.244.213.35"
   - name: "🇦🇪AE-151.244.213.6-56"
     server: "151.244.213.6"
     port: 11371
@@ -3984,11 +4397,11 @@ proxies:
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "tcp"
-    path: "/"
+    ws-path: "/"
     tls: true
-    headers: "{Host: 151.244.213.6"
+    ws-headers: "{Host: 151.244.213.6"
   - name: "🏁RELAY-192.0.2.1-80"
     server: "192.0.2.1"
     port: 1
@@ -3996,30 +4409,42 @@ proxies:
     uuid: "6c6a0625-ac3f-4bd8-9cc8-0545e4e11409"
     alterId: 0
     cipher: "auto"
-    verify: true
+    skip-cert-verify: true
     network: "tcp"
-    path: "/"
+    ws-path: "/"
     tls: false
-    headers: "{Host: 192.0.2.1"
+    ws-headers: "{Host: 192.0.2.1"
   - name: "ZH-006-US - zhuhai.uk 06"
     type: "http"
     server: "23.189.168.162"
     port: 443
     tls: true
+    skip-cert-verify: true
+  - name: "ZH-022-US - zhuhai.uk 09"
+    type: "anytls"
+    server: "us014.fjolskylduoryggisverndar.com"
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    udp: true
+    skip-cert-verify: true
   - name: "ZH-002-US - zhuhai.uk 02"
     type: "http"
     server: "24.225.10.211"
     port: 443
     tls: true
     sni: "24.225.10.211"
+    skip-cert-verify: true
   - name: "RS-008-美国2|@ripaojiedian"
     type: "vless"
     server: "172.235.50.209"
     port: 443
     uuid: "1d53bb9d-5c26-4706-b067-a09df0d22578"
     udp: true
+    skip-cert-verify: true
     tls: true
     servername: "itunes.apple.com"
+    public-key: "eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU"
+    short-id: "0c2ca327"
     network: "ws"
     path: "/ws"
     Host: "itunes.apple.com"
@@ -4030,10 +4455,15 @@ proxies:
     uuid: "3c17ead6-201a-4fba-8246-6327b911a1be"
     tls: true
     tfo: false
+    skip-cert-verify: true
+    public-key: "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8"
+    short-id: "4bf84b30"
     servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/ws"
     Host: "itunes.apple.com"
+    v2ray-http-upgrade: false
     udp: true
   - name: "RS-021-美国6|@ripaojiedian"
     type: "vless"
@@ -4041,8 +4471,11 @@ proxies:
     port: 443
     uuid: "b21ad2f4-9e4e-4258-80de-5c862cd612c5"
     udp: true
+    skip-cert-verify: true
     tls: true
     servername: "www.apple.com"
+    public-key: "-qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU"
+    short-id: "757dc37bbfc27a79"
     flow: "xtls-rprx-vision"
   - name: "RP-002-🇺🇸 美国1|@ripaojiedian"
     server: "172.233.129.172"
@@ -4051,25 +4484,27 @@ proxies:
     uuid: "40a4b915-5e6f-4316-9bb1-e899f30608e3"
     tls: true
     tfo: false
+    skip-cert-verify: true
+    public-key: "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4"
+    short-id: "5818adc3"
     servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/ws"
     Host: "itunes.apple.com"
+    v2ray-http-upgrade: false
     udp: true
-  - name: "ZH-011-NL - zhuhai.uk 02"
-    type: "http"
-    server: "51.158.243.91"
-    port: 443
-    tls: true
-    sni: "51.158.243.91"
   - name: "RS-009-德国|@ripaojiedian"
     type: "vless"
     server: "46.28.69.209"
     port: 443
     uuid: "f129b529-b45c-4c42-887f-9c311e157b5d"
     udp: true
+    skip-cert-verify: true
     tls: true
     servername: "www.ubuntu.com"
+    public-key: "u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs"
+    short-id: "4258ff6011769b10"
     flow: "xtls-rprx-vision"
   - name: "ZH-031-FR - zhuhai.uk 03"
     type: "vless"
@@ -4081,16 +4516,21 @@ proxies:
     flow: "xtls-rprx-vision"
     tls: true
     servername: "apple.com"
+    client-fingerprint: "edge"
+    public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    short-id: "6ba85179e30d4fc2"
   - name: "ZH-018-FR - zhuhai.uk"
     type: "http"
     server: "213.139.9.129"
     port: 9443
     tls: true
+    skip-cert-verify: true
   - name: "ZH-004-US - zhuhai.uk 04"
     type: "http"
     server: "38.28.193.39"
     port: 443
     tls: true
+    skip-cert-verify: true
   - name: "⚠️ 本组仅作展示·请勿选择"
     type: "ss"
     server: "127.0.0.1"
@@ -4112,6 +4552,7 @@ proxies:
     alterId: 1
     cipher: "auto"
     tls: true
+    skip-cert-verify: true
     servername: "mk33hz8-g01.jp03-j7-vm0.entry.fr0528.art"
     udp: true
     sni: "mk33hz8-g01.jp03-j7-vm0.entry.fr0528.art"
@@ -4121,6 +4562,7 @@ proxies:
     type: "trojan"
     password: "bb611501dbb9aea577fd803fe11e945d"
     sni: "tyy129.magiclampcloud.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪 09"
     server: "ja262.magiclampcloud.cn"
@@ -4128,6 +4570,7 @@ proxies:
     type: "trojan"
     password: "43deb843e3f5da502d0b394995fc42d2"
     sni: "ja262.magiclampcloud.cn"
+    skip-cert-verify: true
     udp: true
   - name: "🇩🇪 12"
     server: "118.253.167.243"
@@ -4135,6 +4578,7 @@ proxies:
     type: "trojan"
     password: "14bac0e43c849123ccb0fd0690f24316"
     sni: "tyy129.magiclampcloud.com"
+    skip-cert-verify: true
     udp: true
   - name: "🇺🇸 21"
     server: "185.158.133.107"
@@ -4142,6 +4586,7 @@ proxies:
     type: "trojan"
     password: "pH[]S[Bh:_:D6T4k"
     sni: "AZaDneT-692.PagEs.DEv"
+    skip-cert-verify: false
     network: "ws"
     path: "/trsVu9Ualb1DOfGjpw"
     Host: "AZaDneT-692.PagEs.DEv"
@@ -4552,6 +4997,19 @@ proxies:
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
+  - name: "🇪🇪 爱沙尼亚+V2CROSS.COM"
+    server: "196.196.148.227"
+    port: 443
+    type: "vless"
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    tls: true
+    udp: true
+    sni: "6d0d3ct.se5.h1clayd.shop"
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    network: "tcp"
+    public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+    short-id: "5d790b096b251cd7"
   - name: "🇺🇸 美国+罗德岛州普罗维登斯市布朗大学"
     server: "138.16.185.27"
     port: 443
@@ -4562,7 +5020,9 @@ proxies:
     sni: "ya.ru"
     servername: "ya.ru"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI"
   - name: "NL 🇳🇱 | @Raydikalx | E6DED9"
     type: "ss"
     server: "82.38.31.35"
@@ -4617,7 +5077,10 @@ proxies:
     udp: true
     sni: "76574ct.nl8.h1clayd.click"
     servername: "76574ct.nl8.h1clayd.click"
+    client-fingerprint: "safari"
     network: "tcp"
+    public-key: "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc"
+    short-id: "2ca59bdc5121f921"
   - name: "DE 🇩🇪 | @Raydikalx | F0E898"
     server: "zibanabz.jonsonvip.ir"
     port: 3939
@@ -4628,8 +5091,11 @@ proxies:
     sni: "ai.android"
     servername: "ai.android"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
     path: "/@zibanabz"
+    public-key: "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA"
+    short-id: "d9a2600fdecd7be2"
   - name: "AT 🇦🇹 | @Raydikalx | CB67C6"
     type: "ss"
     server: "154.47.19.45"
@@ -4646,6 +5112,7 @@ proxies:
     udp: true
     sni: "austria3.tofreedom.ru"
     servername: "austria3.tofreedom.ru"
+    client-fingerprint: "firefox"
     network: "xhttp"
   - name: "PL 🇵🇱 | @Raydikalx | 29075D"
     server: "c739cet.pl6.hopnode.icu"
@@ -4657,7 +5124,11 @@ proxies:
     sni: "c739cet.pl6.hopnode.icu"
     servername: "c739cet.pl6.hopnode.icu"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI"
+    short-id: "4fe1be6dc5eb3a59"
   - name: "DK 🇩🇰 | @Raydikalx | E64210"
     server: "109.176.202.7"
     port: 443
@@ -4668,8 +5139,11 @@ proxies:
     sni: "id-nl-01.mintrocket.org"
     servername: "id-nl-01.mintrocket.org"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
     path: "/"
+    public-key: "XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q"
+    short-id: "fee1f986a72444db"
   - name: "US 🇺🇸 | @Raydikalx | 553E63"
     server: "usir.vgs.net.tr"
     port: 443
@@ -4679,6 +5153,7 @@ proxies:
     udp: true
     sni: "digikala.vgs.net.tr"
     servername: "digikala.vgs.net.tr"
+    client-fingerprint: "firefox"
     network: "xhttp"
     path: "/requestdatasources"
     Host: "usir.vgs.net.tr"
@@ -4692,7 +5167,11 @@ proxies:
     sni: "www.ubuntu.com"
     servername: "www.ubuntu.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE"
+    short-id: "fac2b6838ebd77f9"
   - name: "🇨🇦 US 🇺🇸 | @Raydikalx | 034CA4"
     server: "38.86.135.168"
     port: 52014
@@ -4703,7 +5182,11 @@ proxies:
     sni: "cloudflare.com"
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "DE 🇩🇪 | @Raydikalx | IR➜DE F9EF90"
     server: "inexall.cloudvipgamefall.ir"
     port: 8080
@@ -4713,6 +5196,7 @@ proxies:
     udp: true
     sni: "newnexip1.nexvpnfun.com"
     servername: "newnexip1.nexvpnfun.com"
+    client-fingerprint: "chrome"
     network: "tcp"
   - name: "DE 🇩🇪 | @Raydikalx | CC59F8"
     server: "bugfreenet.outlineishere.cv"
@@ -4723,7 +5207,10 @@ proxies:
     udp: true
     sni: "www.sony.sk"
     servername: "www.sony.sk"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08"
+    short-id: "933ce0"
   - name: "DE 🇩🇪 | @Raydikalx | 536206"
     server: "188.114.97.6"
     port: 2083
@@ -4733,6 +5220,7 @@ proxies:
     udp: true
     sni: "site.check-looks.space"
     servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
     network: "ws"
     Host: "site.check-looks.space"
   - name: "NL 🇳🇱 | @Raydikalx | B394B4"
@@ -4746,6 +5234,8 @@ proxies:
     servername: "www.ubuntu.com"
     flow: "xtls-rprx-vision"
     network: "raw"
+    public-key: "J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU"
+    short-id: "f40f9a1f47ea4429"
   - name: "EE 🇪🇪 | @Raydikalx | 64BE01"
     server: "652d3et.ee5.h1clayd.shop"
     port: 443
@@ -4756,7 +5246,10 @@ proxies:
     sni: "652d3et.ee5.h1clayd.shop"
     servername: "652d3et.ee5.h1clayd.shop"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "raw"
+    public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
+    short-id: "4d74686c4207cc92"
   - name: "GB 🇬🇧 | @Raydikalx | EA7629"
     server: "130.12.242.106"
     port: 443
@@ -4767,7 +5260,10 @@ proxies:
     sni: "deepl.com"
     servername: "deepl.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8"
+    short-id: "15affa0af66dfc79"
   - name: "PL 🇵🇱 | @Raydikalx | D68B82"
     server: "82.41.162.98"
     port: 443
@@ -4777,9 +5273,13 @@ proxies:
     udp: true
     sni: "19636dx.pl15.hollins.pics"
     servername: "19636dx.pl15.hollins.pics"
+    client-fingerprint: "chrome"
     network: "xhttp"
+    packet-encoding: "xudp"
     path: "/b8781628721c"
     Host: "19636dx.pl15.hollins.pics"
+    public-key: "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM"
+    short-id: "466cbc3ae8aac71c"
   - name: "US 🇺🇸 | @Raydikalx | 8A84F4"
     server: "185.95.231.156"
     port: 443
@@ -4790,7 +5290,10 @@ proxies:
     sni: "www.apple.com"
     servername: "www.apple.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
+    short-id: "a3a578ab"
   - name: "US 🇺🇸 | @Raydikalx | 47E914"
     server: "15.204.97.216"
     port: 23576
@@ -4801,7 +5304,9 @@ proxies:
     sni: "fuck.rkn"
     servername: "fuck.rkn"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
   - name: "DE 🇩🇪 | @Raydikalx | 489305"
     server: "57.129.41.216"
     port: 80
@@ -4821,6 +5326,7 @@ proxies:
     udp: true
     sni: "freenettunneling.sahanwickraramasinghe.tech"
     servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "360"
     network: "ws"
     Host: "freenettunneling.sahanwickraramasinghe.tech"
   - name: "KW 🇰🇼 | @Raydikalx | EAF110"
@@ -4832,7 +5338,10 @@ proxies:
     udp: true
     sni: "www.google.com"
     servername: "www.google.com"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU"
+    short-id: "e38d74e1"
   - name: "JP 🇯🇵 | @Raydikalx | 7B4ED8"
     server: "172.111.146.64"
     port: 80
@@ -4855,6 +5364,7 @@ proxies:
     udp: true
     sni: "cdn.dobrotogether.fun"
     servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/session-ws"
     Host: "cdn.dobrotogether.fun"
@@ -4867,7 +5377,10 @@ proxies:
     udp: true
     sni: "blackprotocols.space"
     servername: "blackprotocols.space"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "2ziOpjr6zc1WQ3ERdrpKHd2VQDjp6nGF8rIa-p3s5wY"
+    short-id: "1bd99700d2148084"
   - name: "KR 🇰🇷 | @Raydikalx | 07A735"
     server: "89.19.49.175"
     port: 443
@@ -4878,7 +5391,11 @@ proxies:
     sni: "www.ubuntu.com"
     servername: "www.ubuntu.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE"
+    short-id: "f0b83ca39040cf62"
   - name: "DE 🇩🇪 | @Raydikalx | RU➜DE 68DCD9"
     server: "45.91.8.183"
     port: 55553
@@ -4889,6 +5406,9 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "🇪🇪 PL 🇵🇱 | @Raydikalx | 5EE46A"
     server: "82.118.22.161"
     port: 443
@@ -4900,6 +5420,8 @@ proxies:
     servername: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
     network: "tcp"
+    public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+    short-id: "fa3ea655619a3e78"
   - name: "US 🇺🇸 | @Raydikalx | B1D04F"
     server: "18.160.218.56"
     port: 443
@@ -4909,7 +5431,9 @@ proxies:
     udp: true
     sni: "d76eob7wpy03j.cloudfront.net"
     servername: "d76eob7wpy03j.cloudfront.net"
+    client-fingerprint: "chrome"
     network: "ws"
+    packet-encoding: "xudp"
     path: "/vless"
     Host: "d76eob7wpy03j.cloudfront.net"
   - name: "US 🇺🇸 | @Raydikalx | EFC7C0"
@@ -4922,7 +5446,9 @@ proxies:
     sni: "www.cloudflare.com"
     servername: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
   - name: "US 🇺🇸 | @Raydikalx | 2CDE8F"
     server: "159.89.87.21"
     port: 28190
@@ -4933,7 +5459,9 @@ proxies:
     sni: "aws.amazon.com"
     servername: "aws.amazon.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
   - name: "NL 🇳🇱 | @Raydikalx | RU➜NL 80314A"
     server: "83.141.92.243"
     port: 17443
@@ -4955,7 +5483,11 @@ proxies:
     sni: "www.ubuntu.com"
     servername: "www.ubuntu.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI"
+    short-id: "13f0524036c12fc7"
   - name: "US 🇺🇸 | @Raydikalx | 516E52"
     server: "195.211.98.43"
     port: 443
@@ -4966,7 +5498,10 @@ proxies:
     sni: "www.cloudflare.com"
     servername: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
+    short-id: "9c56fddf237e8eaf"
   - name: "🇷🇺 LU 🇱🇺 | @Raydikalx | RU➜LU C118AA"
     server: "191.44.46.177"
     port: 25565
@@ -4977,7 +5512,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "raw"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "US 🇺🇸 | @Raydikalx | 55CFC7"
     server: "www.upwork.com"
     port: 443
@@ -4987,6 +5525,8 @@ proxies:
     udp: true
     sni: "xx.jimobenpao.com"
     servername: "xx.jimobenpao.com"
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
@@ -4999,6 +5539,7 @@ proxies:
     udp: true
     sni: "hk5-cdn.xyn.lgbt"
     servername: "hk5-cdn.xyn.lgbt"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/0e188904-0919-4ce7-b017-a83dfd14f308"
     Host: "hk5-cdn.xyn.lgbt"
@@ -5012,6 +5553,7 @@ proxies:
     sni: "jp3.yohototo.top"
     servername: "jp3.yohototo.top"
     network: "ws"
+    packet-encoding: "xudp"
     path: "/tyxyws"
     Host: "jp3.yohototo.top"
   - name: "DE 🇩🇪 | @Raydikalx | C7A03D"
@@ -5024,7 +5566,10 @@ proxies:
     sni: "tgju.org"
     servername: "tgju.org"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc"
+    short-id: "eb11f7630faaaf60"
   - name: "US 🇺🇸 | @Raydikalx | 0F101D"
     server: "84.17.41.2"
     port: 18000
@@ -5052,7 +5597,11 @@ proxies:
     udp: true
     sni: "15b171g.nl7.h1clayd.click"
     servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
     network: "grpc"
+    grpc-service-name: "5b79e8a94241"
+    public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+    short-id: "50a749f0eccb628c"
   - name: "AT 🇦🇹 | @Raydikalx | 3EFF1D"
     type: "ss"
     server: "154.47.19.38"
@@ -5069,6 +5618,8 @@ proxies:
     udp: true
     sni: "site.check-looks.space"
     servername: "site.check-looks.space"
+    skip-cert-verify: false
+    client-fingerprint: "qq"
     network: "ws"
     Host: "site.check-looks.space"
   - name: "EE 🇪🇪 | @Raydikalx | 458846"
@@ -5081,7 +5632,10 @@ proxies:
     sni: "652d3et.ee5.h1clayd.shop"
     servername: "652d3et.ee5.h1clayd.shop"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk"
+    short-id: "4d74686c4207cc92"
   - name: "US 🇺🇸 | @Raydikalx | E2EDF3"
     type: "ss"
     server: "173.244.56.9"
@@ -5098,9 +5652,12 @@ proxies:
     udp: true
     sni: "19636dx.pl15.hollins.pics"
     servername: "19636dx.pl15.hollins.pics"
+    client-fingerprint: "chrome"
     network: "xhttp"
     path: "/b8781628721c"
     Host: "19636dx.pl15.hollins.pics"
+    public-key: "ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM"
+    short-id: "466cbc3ae8aac71c"
   - name: "PL 🇵🇱 | @Raydikalx | 6F7558"
     server: "82.41.188.145"
     port: 443
@@ -5113,6 +5670,8 @@ proxies:
     network: "xhttp"
     path: "/6f05d6ead046"
     Host: "5852aax.pl7.fernpath.top"
+    public-key: "H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8"
+    short-id: "c03a3603d7c73b68"
   - name: "🇪🇪 NL 🇳🇱 | @Raydikalx | 2A97EE"
     server: "51.158.206.34"
     port: 23576
@@ -5124,6 +5683,8 @@ proxies:
     servername: "fuck.rkn"
     flow: "xtls-rprx-vision"
     network: "tcp"
+    public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+    short-id: "01"
   - name: "PL 🇵🇱 | @Raydikalx | 4B5611"
     server: "109.66.98.207"
     port: 443
@@ -5134,6 +5695,9 @@ proxies:
     sni: "c739cet.pl6.hopnode.icu"
     servername: "c739cet.pl6.hopnode.icu"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+    public-key: "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI"
+    short-id: "4fe1be6dc5eb3a59"
   - name: "SG 🇸🇬 | @Raydikalx | 4B3A31"
     server: "172.66.40.229"
     port: 2096
@@ -5143,6 +5707,7 @@ proxies:
     udp: true
     sni: "freenettunneling.sahanwickraramasinghe.tech"
     servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "freenettunneling.sahanwickraramasinghe.tech"
@@ -5156,7 +5721,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "raw"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "FI 🇫🇮 | @Raydikalx | D01626"
     server: "cdn.playremote.stream"
     port: 443
@@ -5166,6 +5734,7 @@ proxies:
     udp: true
     sni: "cdn.playremote.stream"
     servername: "cdn.playremote.stream"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/session-ws"
     Host: "cdn.playremote.stream"
@@ -5178,6 +5747,7 @@ proxies:
     udp: true
     sni: "xx.jimobenpao.com"
     servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
@@ -5209,7 +5779,11 @@ proxies:
     sni: "cloudflare.com"
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "CH 🇨🇭 | @Raydikalx | 193B34"
     server: "149.50.214.5"
     port: 52014
@@ -5220,7 +5794,11 @@ proxies:
     sni: "cloudflare.com"
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    packet-encoding: "xudp"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "CH 🇨🇭 | @Raydikalx | 0B5D7C"
     type: "ss"
     server: "149.50.214.5"
@@ -5239,6 +5817,8 @@ proxies:
     servername: "fuck.rkn"
     flow: "xtls-rprx-vision"
     network: "tcp"
+    public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+    short-id: "01"
   - name: "PL 🇵🇱 | @Raydikalx | 09FA5F"
     server: "82.41.162.158"
     port: 443
@@ -5248,9 +5828,12 @@ proxies:
     udp: true
     sni: "5852aax.pl7.fernpath.top"
     servername: "5852aax.pl7.fernpath.top"
+    client-fingerprint: "firefox"
     network: "xhttp"
     path: "/6f05d6ead046"
     Host: "5852aax.pl7.fernpath.top"
+    public-key: "H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8"
+    short-id: "c03a3603d7c73b68"
   - name: "NL 🇳🇱 | @Raydikalx | 3C9F74"
     server: "13.141.37.239"
     port: 443
@@ -5260,7 +5843,11 @@ proxies:
     udp: true
     sni: "717252g.nl8.h1clayd.click"
     servername: "717252g.nl8.h1clayd.click"
+    client-fingerprint: "ios"
     network: "grpc"
+    grpc-service-name: "204adda7e3da"
+    public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+    short-id: "d3bd772514c87d28"
   - name: "PL 🇵🇱 | @Raydikalx | 4D1F3D"
     server: "109.66.98.175"
     port: 443
@@ -5270,9 +5857,13 @@ proxies:
     udp: true
     sni: "5852aax.pl7.fernpath.top"
     servername: "5852aax.pl7.fernpath.top"
+    client-fingerprint: "firefox"
     network: "xhttp"
+    packet-encoding: "xudp"
     path: "/6f05d6ead046"
     Host: "5852aax.pl7.fernpath.top"
+    public-key: "H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8"
+    short-id: "c03a3603d7c73b68"
   - name: "SG 🇸🇬 | @Raydikalx | 81BEEC"
     server: "188.114.99.137"
     port: 2096
@@ -5282,6 +5873,7 @@ proxies:
     udp: true
     sni: "freenettunneling.sahanwickraramasinghe.tech"
     servername: "freenettunneling.sahanwickraramasinghe.tech"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "freenettunneling.sahanwickraramasinghe.tech"
@@ -5294,7 +5886,9 @@ proxies:
     udp: true
     sni: "sync.2ml.bid"
     servername: "sync.2ml.bid"
+    client-fingerprint: "unsafe"
     network: "grpc"
+    grpc-service-name: "v3-direct"
   - name: "🇷🇺 AZ 🇦🇿 | @Raydikalx | RU➜AZ 0C30BA"
     server: "191.44.49.144"
     port: 25565
@@ -5305,7 +5899,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "DE 🇩🇪 | @Raydikalx | 34D751"
     server: "104.17.72.165"
     port: 443
@@ -5315,6 +5912,7 @@ proxies:
     udp: true
     sni: "xx.jimobenpao.com"
     servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
@@ -5353,7 +5951,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "US 🇺🇸 | @Raydikalx | 4A6559"
     server: "172.67.161.104"
     port: 443
@@ -5363,6 +5964,7 @@ proxies:
     udp: true
     sni: "xx.jimobenpao.com"
     servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
@@ -5401,7 +6003,10 @@ proxies:
     sni: "fuck.rkn"
     servername: "fuck.rkn"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
     network: "tcp"
+    public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+    short-id: "01"
   - name: "🇷🇺 AZ 🇦🇿 | @Raydikalx | RU➜AZ 59558A"
     server: "191.44.46.38"
     port: 25565
@@ -5412,7 +6017,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "raw"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "US 🇺🇸 | @Raydikalx | 428533"
     server: "time.is"
     port: 443
@@ -5422,6 +6030,7 @@ proxies:
     udp: true
     sni: "xx.jimobenpao.com"
     servername: "xx.jimobenpao.com"
+    client-fingerprint: "chrome"
     network: "ws"
     path: "/"
     Host: "xx.jimobenpao.com"
@@ -5460,7 +6069,10 @@ proxies:
     sni: "cloudflare.com"
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
     network: "tcp"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
   - name: "DE 🇩🇪 | @Raydikalx | RU➜DE 92BBD5"
     server: "129.101.108.180"
     port: 25566
@@ -5471,7 +6083,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "tcp"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "NL 🇳🇱 | @Raydikalx | F40693"
     type: "ss"
     server: "82.38.31.206"
@@ -5507,7 +6122,10 @@ proxies:
     sni: "kookas.fi"
     servername: "kookas.fi"
     flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
     network: "raw"
+    public-key: "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA"
+    short-id: "43dcff53849b81e6"
   - name: "NL 🇳🇱 | @Raydikalx | FC89A8"
     type: "ss"
     server: "82.38.31.179"
@@ -5522,9 +6140,11 @@ proxies:
     server: "202.50.253.18"
     type: "ss"
   - name: "xx|14f5|puddincat07@Telegram"
+    client-fingerprint: "chrome"
     password: "d7563108-615c-4338-a7bd-77f359869a4a"
     port: 20028
     server: "sclass-b1.catcat321.com"
+    skip-cert-verify: true
     sni: "hk.catxstar.com"
     type: "trojan"
     udp: true
@@ -5536,6 +6156,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5547,6 +6168,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5558,6 +6180,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5569,6 +6192,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5580,6 +6204,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5591,6 +6216,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5601,7 +6227,11 @@ proxies:
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     flow: "xtls-rprx-vision"
     tls: true
+    skip-cert-verify: false
+    client-fingerprint: "random"
     servername: "cloudflare.com"
+    public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    short-id: "d4b7e8c1a9f2b3e5"
     network: "tcp"
     udp: true
     sni: "cloudflare.com"
@@ -5613,6 +6243,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5629,7 +6260,11 @@ proxies:
     type: "vless"
     uuid: "64f1b1f0-6544-41c0-9ebf-c57997383b63"
     tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
     servername: "www.cloudflare.com"
+    public-key: "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A"
+    short-id: "a6d88500078b6e0e"
     network: "tcp"
     udp: true
     sni: "www.cloudflare.com"
@@ -5641,6 +6276,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5652,6 +6288,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5663,6 +6300,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5681,6 +6319,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5692,6 +6331,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5703,6 +6343,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5712,7 +6353,11 @@ proxies:
     type: "vless"
     uuid: "1fc77a9a-def5-4dd1-8700-d588f630190a"
     tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
     servername: "www.cloudflare.com"
+    public-key: "yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI"
+    short-id: "203a26ad1f416a64"
     network: "tcp"
     udp: true
     sni: "www.cloudflare.com"
@@ -5722,7 +6367,11 @@ proxies:
     type: "vless"
     uuid: "0c537c79-8bf2-450b-a713-6cbe938df91c"
     tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
     servername: "www.cloudflare.com"
+    public-key: "grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg"
+    short-id: "f31e089fd01a4285"
     network: "tcp"
     udp: true
     sni: "www.cloudflare.com"
@@ -5734,6 +6383,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5745,6 +6395,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5756,6 +6407,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5767,6 +6419,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5778,6 +6431,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5789,6 +6443,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -5800,6 +6455,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+    skip-cert-verify: false
     servername: "xmfhlpy.com"
     udp: true
     sni: "xmfhlpy.com"
@@ -6212,23 +6868,26 @@ proxy-groups:
       - "US_speednode_0279"
       - "US_speednode_0286"
       - "US_speednode_0290"
-      - "SE - zhuhai.uk"
-      - "DE - zhuhai.uk 02"
-      - "PL - zhuhai.uk"
-      - "IL - zhuhai.uk"
-      - "FR - zhuhai.uk"
-      - "GB - zhuhai.uk"
-      - "FR - zhuhai.uk 02"
-      - "TH - zhuhai.uk"
-      - "US - zhuhai.uk 02"
-      - "DE - zhuhai.uk 03"
-      - "TH - zhuhai.uk 02"
-      - "CY - zhuhai.uk"
+      - "NL - zhuhai.uk"
+      - "AL - zhuhai.uk"
+      - "MD - zhuhai.uk"
+      - "NL - zhuhai.uk 02"
+      - "CN - zhuhai.uk"
+      - "TW - zhuhai.uk"
       - "HK - zhuhai.uk"
-      - "HK - zhuhai.uk 02"
+      - "TH - zhuhai.uk"
+      - "TW - zhuhai.uk 02"
+      - "LV - zhuhai.uk"
+      - "NG - zhuhai.uk"
+      - "BR - zhuhai.uk"
+      - "DE - zhuhai.uk"
+      - "VN - zhuhai.uk"
+      - "DE - zhuhai.uk 02"
       - "JP - zhuhai.uk"
       - "JP - zhuhai.uk 02"
       - "KR - zhuhai.uk"
+      - "KR - zhuhai.uk 02"
+      - "DE - zhuhai.uk 03"
       - "BR - zhuhai.uk 01"
       - "🇧🇷 巴西 | BRA 5"
       - "🇧🇷 巴西 | BRA 6"
@@ -6341,12 +7000,12 @@ proxy-groups:
       - "🇦🇪AE-151.244.213.6-56"
       - "🏁RELAY-192.0.2.1-80"
       - "ZH-006-US - zhuhai.uk 06"
+      - "ZH-022-US - zhuhai.uk 09"
       - "ZH-002-US - zhuhai.uk 02"
       - "RS-008-美国2|@ripaojiedian"
       - "RP-009-🇺🇸 美国|@ripaojiedian"
       - "RS-021-美国6|@ripaojiedian"
       - "RP-002-🇺🇸 美国1|@ripaojiedian"
-      - "ZH-011-NL - zhuhai.uk 02"
       - "RS-009-德国|@ripaojiedian"
       - "ZH-031-FR - zhuhai.uk 03"
       - "ZH-018-FR - zhuhai.uk"
@@ -6396,6 +7055,7 @@ proxy-groups:
       - "🇬🇧 544"
       - "🇬🇧 545"
       - "🇺🇸 546"
+      - "🇪🇪 爱沙尼亚+V2CROSS.COM"
       - "🇺🇸 美国+罗德岛州普罗维登斯市布朗大学"
       - "NL 🇳🇱 | @Raydikalx | E6DED9"
       - "CA 🇨🇦 | @Raydikalx | DF544C"
@@ -6929,23 +7589,26 @@ proxy-groups:
       - "US_speednode_0279"
       - "US_speednode_0286"
       - "US_speednode_0290"
-      - "SE - zhuhai.uk"
-      - "DE - zhuhai.uk 02"
-      - "PL - zhuhai.uk"
-      - "IL - zhuhai.uk"
-      - "FR - zhuhai.uk"
-      - "GB - zhuhai.uk"
-      - "FR - zhuhai.uk 02"
-      - "TH - zhuhai.uk"
-      - "US - zhuhai.uk 02"
-      - "DE - zhuhai.uk 03"
-      - "TH - zhuhai.uk 02"
-      - "CY - zhuhai.uk"
+      - "NL - zhuhai.uk"
+      - "AL - zhuhai.uk"
+      - "MD - zhuhai.uk"
+      - "NL - zhuhai.uk 02"
+      - "CN - zhuhai.uk"
+      - "TW - zhuhai.uk"
       - "HK - zhuhai.uk"
-      - "HK - zhuhai.uk 02"
+      - "TH - zhuhai.uk"
+      - "TW - zhuhai.uk 02"
+      - "LV - zhuhai.uk"
+      - "NG - zhuhai.uk"
+      - "BR - zhuhai.uk"
+      - "DE - zhuhai.uk"
+      - "VN - zhuhai.uk"
+      - "DE - zhuhai.uk 02"
       - "JP - zhuhai.uk"
       - "JP - zhuhai.uk 02"
       - "KR - zhuhai.uk"
+      - "KR - zhuhai.uk 02"
+      - "DE - zhuhai.uk 03"
       - "BR - zhuhai.uk 01"
       - "🇧🇷 巴西 | BRA 5"
       - "🇧🇷 巴西 | BRA 6"
@@ -7058,12 +7721,12 @@ proxy-groups:
       - "🇦🇪AE-151.244.213.6-56"
       - "🏁RELAY-192.0.2.1-80"
       - "ZH-006-US - zhuhai.uk 06"
+      - "ZH-022-US - zhuhai.uk 09"
       - "ZH-002-US - zhuhai.uk 02"
       - "RS-008-美国2|@ripaojiedian"
       - "RP-009-🇺🇸 美国|@ripaojiedian"
       - "RS-021-美国6|@ripaojiedian"
       - "RP-002-🇺🇸 美国1|@ripaojiedian"
-      - "ZH-011-NL - zhuhai.uk 02"
       - "RS-009-德国|@ripaojiedian"
       - "ZH-031-FR - zhuhai.uk 03"
       - "ZH-018-FR - zhuhai.uk"
@@ -7113,6 +7776,7 @@ proxy-groups:
       - "🇬🇧 544"
       - "🇬🇧 545"
       - "🇺🇸 546"
+      - "🇪🇪 爱沙尼亚+V2CROSS.COM"
       - "🇺🇸 美国+罗德岛州普罗维登斯市布朗大学"
       - "NL 🇳🇱 | @Raydikalx | E6DED9"
       - "CA 🇨🇦 | @Raydikalx | DF544C"

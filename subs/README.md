@@ -1,13 +1,13 @@
 # 订阅抓取索引
 
-- 最后更新：2026-12-27 07:27:36
+- 最后更新：2026-12-27 07:47:57
 - 数据源：https://github.com/free18/v2ray （Clash Meta订阅区块）
 - 成功：11/12
 
 | # | 文件 | 类型 | 大小 | 状态 | 原始链接 |
 |---|------|------|------|------|----------|
 | 1 | `subs/01_list.meta.yml` | clash-yaml | 112969 B（405 节点） | ok | https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml |
-| 2 | `subs/02_clash_config.yaml` | clash-yaml | 6480 B（27 节点） | ok | https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml |
+| 2 | `subs/02_clash_config.yaml` | clash-yaml | 7325 B（29 节点） | ok | https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml |
 | 3 | `subs/03_clash-meta-2.yaml` | clash-yaml | 12672 B（38 节点） | ok | https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml |
 | 4 | `subs/04_clash` | clash-yaml | 11311 B（26 节点） | ok | https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash |
 | 5 | `subs/05_sub` | base64-subscription | 9004 B（19 节点） | ok | https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub |
