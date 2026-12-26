@@ -40,7 +40,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add subs/ projects.json output/merged.yaml
+          git add subs/ projects.json
+          git add -f output/merged.yaml
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
