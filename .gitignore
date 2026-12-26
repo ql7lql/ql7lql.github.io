@@ -11,3 +11,22 @@ __pycache__/
 .DS_Store
 Thumbs.db
 runlog.zip
+
+# PyInstaller 构建产物（不提交可执行文件与临时构建目录）
+build/
+dist/
+*.exe
+*.spec
+
+# 采集筛选的本地运行产物（节点订阅快照、临时输出）
+output/
+node-filter/output/
+__pycache__/
+
+# 本地开发/运维工具与文档：仓库只保留采集站点与定时任务数据，这些不进 GitHub
+node-filter/
+ui/
+VERSION
+README.md
+CHANGELOG.md
+HANDOFF.md
