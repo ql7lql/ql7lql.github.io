@@ -106,7 +106,7 @@ def parse_inline_proxy(line):
     proxy = {}
     # 按逗号切分 key: value 对（注意 value 里可能含逗号，如 base64 密码）
     # 用正则匹配 key: value，value 到下一个 key 或结尾
-    for km in re.finditer(r"(\w+):\s*([^,}]+(?:\{[^}]*\})?)", content):
+    for km in re.finditer(r"([\w-]+):\s*([^,}]+(?:\{[^}]*\})?)", content):
         key = km.group(1)
         val = km.group(2).strip().strip("'\"")
         # 尝试转数字/布尔
@@ -136,7 +136,7 @@ def parse_yaml_proxy_item(text):
         if m:
             line = m.group(1).strip()
         # 提取 key: value
-        m = re.match(r"^(\w+):\s*(.+)$", line)
+        m = re.match(r"^([\w-]+):\s*(.+)$", line)
         if m:
             key = m.group(1)
             val = m.group(2).strip()
@@ -294,7 +294,7 @@ def parse_hysteria2_uri(line):
         "password": password,
         "tls": True,
     }
-    # 从原始 URI 提取 sni 等参数
+    # 从原始 URI 提取 sni / obfs / obfs-password 等参数
     if "?" in rest:
         query = rest.rsplit("?", 1)[1]
         params = parse_qs(query)
@@ -302,6 +302,11 @@ def parse_hysteria2_uri(line):
             proxy["sni"] = params["sni"][0]
         if "insecure" in params:
             proxy["skip-cert-verify"] = params["insecure"][0] != "0"
+        # hysteria2 的 salamander 混淆需要 obfs + obfs-password 配对
+        if "obfs" in params:
+            proxy["obfs"] = params["obfs"][0]
+        if "obfs-password" in params:
+            proxy["obfs-password"] = params["obfs-password"][0]
     return proxy
 
 
@@ -367,6 +372,9 @@ def merge_all():
 
         new_count = 0
         for p in proxies:
+            # 安全检查：有 obfs 但缺 obfs-password 的节点会导致 Clash 校验失败，直接丢弃
+            if p.get("obfs") and not p.get("obfs-password"):
+                continue
             key = (p.get("server", "").lower(), p.get("port", 0), p.get("type", ""))
             if key in seen:
                 continue
