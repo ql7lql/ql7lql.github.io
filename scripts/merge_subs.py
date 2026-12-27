@@ -96,45 +96,77 @@ def extract_proxies_from_yaml(text):
     return proxies
 
 
-def parse_inline_proxy(line):
-    """解析内联格式 - {name: xxx, server: xxx, port: xxx, ...}。"""
-    # 提取花括号内容
-    m = re.search(r"\{(.+)\}", line)
-    if not m:
+def parse_inline_dict(s):
+    """解析内联 dict 字符串 {key: val, key: val, ...}，支持嵌套花括号。"""
+    s = s.strip()
+    if not (s.startswith("{") and s.endswith("}")):
         return None
-    content = m.group(1)
-    proxy = {}
-    # 按逗号切分 key: value 对（注意 value 里可能含逗号，如 base64 密码）
-    # 用正则匹配 key: value，value 到下一个 key 或结尾
-    for km in re.finditer(r"([\w-]+):\s*(\{[^}]*\}|[^,}]+)", content):
-        key = km.group(1)
-        val = km.group(2).strip().strip("'\"")
-        # 值以 { 开头：解析为 dict（如 reality-opts: {public-key: xxx, short-id: yyy}）
+    content = s[1:-1]
+    result = {}
+    i = 0
+    while i < len(content):
+        while i < len(content) and content[i] in " ,\t":
+            i += 1
+        if i >= len(content):
+            break
+        key_start = i
+        while i < len(content) and content[i] not in ":,":
+            i += 1
+        key = content[key_start:i].strip()
+        if i >= len(content) or content[i] != ":":
+            break
+        i += 1
+        val_start = i
+        depth = 0
+        while i < len(content):
+            if content[i] == "{":
+                depth += 1
+            elif content[i] == "}":
+                depth -= 1
+            elif content[i] == "," and depth == 0:
+                break
+            i += 1
+        val = content[val_start:i].strip()
         if val.startswith("{") and val.endswith("}"):
-            inner = val[1:-1]
-            sub_dict = {}
-            # 按逗号切分内联 dict 的 key: value 对
-            for pair in inner.split(","):
-                pair = pair.strip()
-                if ":" not in pair:
-                    continue
-                sk, sv = pair.split(":", 1)
-                sub_dict[sk.strip()] = sv.strip().strip("'\"")
-            val = sub_dict
+            sub = parse_inline_dict(val)
+            if sub is not None:
+                result[key] = sub
         else:
-            # 尝试转数字/布尔
             try:
-                val = int(val)
+                result[key] = int(val)
             except ValueError:
                 try:
-                    val = float(val)
+                    result[key] = float(val)
                 except ValueError:
                     if val.lower() == "true":
-                        val = True
+                        result[key] = True
                     elif val.lower() == "false":
-                        val = False
-        proxy[key] = val
-    if not proxy.get("server") or not proxy.get("port"):
+                        result[key] = False
+                    else:
+                        result[key] = val.strip("'\"")
+    return result
+
+
+def parse_inline_proxy(line):
+    """解析内联格式 - {name: xxx, server: xxx, port: xxx, ...}。"""
+    start = line.find("{")
+    if start < 0:
+        return None
+    depth = 0
+    end = -1
+    for i in range(start, len(line)):
+        if line[i] == "{":
+            depth += 1
+        elif line[i] == "}":
+            depth -= 1
+            if depth == 0:
+                end = i
+                break
+    if end < 0:
+        return None
+    content = line[start + 1:end]
+    proxy = parse_inline_dict("{" + content + "}")
+    if not proxy or not proxy.get("server") or not proxy.get("port"):
         return None
     return proxy
 
@@ -438,15 +470,15 @@ def write_merged(proxies):
                 lines.append(f"    {key}:")
                 for dk, dv in val.items():
                     lines.append(f"      {dk}: {dv}")
-            elif isinstance(val, str) and val.startswith("{") and ":" in val:
-                # 兜底：字符串值以 { 开头且含 :，解析为 dict 输出（如 reality-opts）
-                inner = val.strip("{}")
-                sub_dict = {}
-                for sm in re.finditer(r"([\w-]+):\s*([^,}]+)", inner):
-                    sub_dict[sm.group(1)] = sm.group(2).strip().strip("'\"")
-                lines.append(f"    {key}:")
-                for dk, dv in sub_dict.items():
-                    lines.append(f"      {dk}: {dv}")
+            elif isinstance(val, str) and val.startswith("{") and val.endswith("}"):
+                # 兜底：字符串值是完整内联 dict，解析为 dict 输出（如 reality-opts）
+                sub_dict = parse_inline_dict(val)
+                if sub_dict:
+                    lines.append(f"    {key}:")
+                    for dk, dv in sub_dict.items():
+                        lines.append(f"      {dk}: {dv}")
+                else:
+                    lines.append(f"    {key}: {json.dumps(val, ensure_ascii=False)}")
             else:
                 lines.append(f"    {key}: {json.dumps(str(val), ensure_ascii=False)}")
 

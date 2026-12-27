@@ -1,5 +1,5 @@
 # 由 ql7lql 自动合并生成
-# 生成时间：2026-12-27 08:30:02
+# 生成时间：2026-12-27 08:35:26
 # 节点数：799
 # 数据源：ql7lql.github.io/subs（yaml/yml/txt 自动合并去重）
 mixed-port: 7890
@@ -3305,10 +3305,6 @@ proxies:
     uuid: "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9"
     tls: true
     alpn: "[h2"
-    servername: "bg.guildharbor.net"
-    client-fingerprint: "firefox"
-    network: "tcp"
-    udp: true
   - name: "🇧🇷 巴西 | BRA"
     server: "151.244.213.34"
     port: 52014
@@ -3451,11 +3447,6 @@ proxies:
     uuid: "06a3a1e6-5ab7-425c-8e25-15a7845dc59a"
     tls: true
     alpn: "[h2"
-    flow: "xtls-rprx-vision"
-    servername: "de9.hagrid-connected.com"
-    client-fingerprint: "firefox"
-    network: "tcp"
-    udp: true
   - name: "🇩🇪 德国 | DEU 11"
     server: "r7.pythonmakemigreat.wiki"
     port: 8443
@@ -3498,13 +3489,6 @@ proxies:
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     tls: true
     alpn: "[h2"
-    servername: "ee1.relayhub.icu"
-    client-fingerprint: "firefox"
-    network: "xhttp"
-    xhttp-opts:
-      path: /connect
-      mode: packet-up
-    udp: true
   - name: "🇪🇸 西班牙 | ESP"
     server: "d5mxdhc3e.szf-797q4z0thq1j-node.552213.xyz"
     port: 18105
@@ -3613,7 +3597,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: /
-      headers: {Host: 168.110.215.172
+      headers: {'Host': '168.110.215.172'}
     udp: true
   - name: "🇮🇱 以色列 | ISR"
     server: "14l4y4cde.szf-797q4z0thq1j-node.552213.xyz"
@@ -3757,7 +3741,7 @@ proxies:
     http-opts:
       method: GET
       path: [/]
-      headers: {Host: [www.cloudflare.com]
+      headers: {'Host': '[www.cloudflare.com]'}
     udp: true
   - name: "🇳🇱 荷兰 | NLD 3"
     server: "167.17.33.127"
@@ -3774,7 +3758,7 @@ proxies:
     http-opts:
       method: GET
       path: [/]
-      headers: {Host: [www.cloudflare.com]
+      headers: {'Host': '[www.cloudflare.com]'}
     udp: true
   - name: "🇳🇱 荷兰 | NLD 4"
     server: "195.123.217.226"
@@ -3872,7 +3856,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: /
-      headers: {Host: 217.142.185.237
+      headers: {'Host': '217.142.185.237'}
     udp: true
   - name: "🇸🇬 新加坡 | SGP 2"
     server: "213.35.126.38"
@@ -3883,7 +3867,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: /
-      headers: {Host: 213.35.126.38
+      headers: {'Host': '213.35.126.38'}
     udp: true
   - name: "🇹🇷 土耳其 | TUR"
     server: "6eceedt.tr2.safetunn.shop"
@@ -3925,7 +3909,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: /ws
-      headers: {Host: piracy-android.video-streams.org
+      headers: {'Host': 'piracy-android.video-streams.org'}
     udp: true
   - name: "🇺🇸 美国 | USA 2"
     server: "2.27.197.1"
@@ -3961,10 +3945,6 @@ proxies:
     uuid: "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9"
     tls: true
     alpn: "[h2"
-    servername: "pl.edgyeft.uk"
-    client-fingerprint: "unsafe"
-    network: "tcp"
-    udp: true
   - name: "🇺🇸 美国 | USA 5"
     server: "9.247.54.226"
     port: 443
