@@ -97,7 +97,7 @@ def extract_proxies_from_yaml(text):
 
 
 def parse_inline_dict(s):
-    """解析内联 dict 字符串 {key: val, key: val, ...}，支持嵌套花括号。"""
+    """解析内联 dict 字符串 {key: val, key: val, ...}，支持嵌套花括号和方括号。"""
     s = s.strip()
     if not (s.startswith("{") and s.endswith("}")):
         return None
@@ -119,10 +119,10 @@ def parse_inline_dict(s):
         val_start = i
         depth = 0
         while i < len(content):
-            if content[i] == "{":
+            if content[i] in "{[":
                 depth += 1
-            elif content[i] == "}":
-                depth -= 1
+            elif content[i] in "}]":
+                    depth -= 1
             elif content[i] == "," and depth == 0:
                 break
             i += 1
@@ -131,6 +131,11 @@ def parse_inline_dict(s):
             sub = parse_inline_dict(val)
             if sub is not None:
                 result[key] = sub
+        elif val.startswith("[") and val.endswith("]"):
+            # 内联列表：[h2, http/1.1]
+            inner = val[1:-1]
+            items = [x.strip().strip("'\"") for x in inner.split(",") if x.strip()]
+            result[key] = items
         else:
             try:
                 result[key] = int(val)
@@ -155,9 +160,9 @@ def parse_inline_proxy(line):
     depth = 0
     end = -1
     for i in range(start, len(line)):
-        if line[i] == "{":
+        if line[i] in "{[":
             depth += 1
-        elif line[i] == "}":
+        elif line[i] in "}]":
             depth -= 1
             if depth == 0:
                 end = i
@@ -188,6 +193,11 @@ def parse_yaml_proxy_item(text):
             # 去掉引号
             if (val.startswith("'") and val.endswith("'")) or (val.startswith('"') and val.endswith('"')):
                 val = val[1:-1]
+            # 内联列表：[h2, http/1.1]
+            if val.startswith("[") and val.endswith("]"):
+                inner = val[1:-1]
+                proxy[key] = [x.strip().strip("'\"") for x in inner.split(",") if x.strip()]
+                continue
             else:
                 # 尝试转数字
                 try:
@@ -470,6 +480,10 @@ def write_merged(proxies):
                 lines.append(f"    {key}:")
                 for dk, dv in val.items():
                     lines.append(f"      {dk}: {dv}")
+            elif isinstance(val, list):
+                lines.append(f"    {key}:")
+                for item in val:
+                    lines.append(f"      - {item}")
             elif isinstance(val, str) and val.startswith("{") and val.endswith("}"):
                 # 兜底：字符串值是完整内联 dict，解析为 dict 输出（如 reality-opts）
                 sub_dict = parse_inline_dict(val)
