@@ -1,0 +1,317 @@
+# 由 ql7lql 自动清洗：仅保留节点，已去除冗余分流规则
+# 节点数：99
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - {name: 🇮🇹IT-202.50.253.69-000, server: 202.50.253.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.69}}
+  - {name: 🇦🇪AE-151.244.213.33-001, server: 151.244.213.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+  - {name: 🇦🇪AE-151.244.213.26-002, server: 151.244.213.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.26}}
+  - {name: 🇦🇪AE-151.244.213.51-003, server: 151.244.213.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.51}}
+  - {name: 🇩🇪DE-64.204.147.251-004, server: 64.204.147.251, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+  - {name: 🇦🇪AE-151.244.213.62-006, server: 151.244.213.62, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+  - {name: 🇩🇪DE-64.204.147.89-007, server: 64.204.147.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 64.204.147.89}}
+  - {name: 🇦🇪AE-151.244.213.45-008, server: 151.244.213.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇦🇪AE-151.244.213.27-009, server: 151.244.213.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇩🇪DE-64.204.147.161-012, server: 64.204.147.161, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 64.204.147.161}}
+  - {name: 🇩🇪DE-64.204.147.69-013, server: 64.204.147.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 64.204.147.69}}
+  - {name: 🇺🇸US-172.245.106.236-014, server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+  - {name: 🇺🇸US-172.245.106.236-015, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /x, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+  - {name: 🇺🇸US-107.172.18.132-016, server: 107.172.18.132, port: 52080, type: vmess, uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59, alterId: 0, cipher: auto, skip-cert-verify: true, network: http, ws-path: /3x, tls: false, ws-headers: {Host: 107.172.18.132}}
+  - {name: 🇹🇼TW-122.118.140.213-017, server: zhilegelian444.bpca2026.top, port: 443, type: trojan, password: 订阅内容解析错误订阅内容解析错误918cca0d-641f-4160-b3d2-1e48c15d1dd0, sni: zhilegelian444.bpca2026.top, skip-cert-verify: true}
+  - {name: 🇺🇸US-38.106.19.247-018, server: 38.106.19.247, port: 22301, type: trojan, password: fa44af33-4a12-4967-838a-23cbf2c1b21f, sni: qwec35.sadmartini.com, skip-cert-verify: true}
+  - {name: 🇺🇸US-188.208.49.6-019, server: 188.208.49.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 188.208.49.6}}
+  - {name: 🇺🇸US-188.208.49.18-020, server: 188.208.49.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇺🇸US-31.77.143.194-022, server: 31.77.143.194, port: "41697?", type: ss, cipher: chacha20-ietf-poly1305, password: wVLeGJNfDXwqQflLCSryq2}
+  - {name: 🏁RELAY-104.18.152.152-024, server: 104.18.152.152, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.50-025, server: 104.18.152.50, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.77-026, server: 104.18.152.77, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.108-027, server: 104.18.152.108, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.16.174.22-028, server: 104.16.174.22, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.16.174.6-029, server: 104.16.174.6, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🇺🇸US-147.90.234.133-030, server: tinkered-pennies-puppies.freesocks.work, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: hbGrpfvNrJsUmKmPbR3iY2}
+  - {name: 🏁RELAY-104.18.22.63-031, server: www.ignitelimit.com, port: 443, type: trojan, password: humanity, skip-cert-verify: true}
+  - {name: 🇦🇶NOWHERE-0.0.0.0-032, server: chengbai02.ascwt179.com, port: "13223?", type: ss, cipher: aes-128-gcm, password: JVrsLLN1tkN8oXZO}
+  - {name: 🇬🇧GB-82.38.31.35-033, server: 82.38.31.35, port: "443?", type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A}
+  - {name: 🇰🇷KR-20.249.140.117-034, server: cindy52.ceoiii.com, port: 36803, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+  - {name: 🇸🇬SG-43.160.201.32-035, server: cindy50.ceoiii.com, port: 36801, type: vmess, uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /hls/cctv5phd.m3u8, tls: false, ws-headers: {Host: ajax.microsoft.com}}
+  - {name: 🇷🇺RU-176.32.35.51-037, server: 176.32.35.51, port: "10910?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+  - {name: 🇷🇺RU-176.32.35.51-038, server: 176.32.35.51, port: "10916?", type: ss, cipher: aes-256-gcm, password: 895b4b796a357570}
+  - {name: 🇷🇺RU-195.133.5.207-039, server: 195.133.5.207, port: "20188?", type: ss, cipher: aes-256-gcm, password: bdb313adf74c2ede}
+  - {name: 🏁RELAY-104.16.174.36-040, server: 104.16.174.36, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.225-041, server: 104.18.152.225, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.219-042, server: 104.18.152.219, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-86.38.214.205-043, server: 86.38.214.205, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.140-045, server: 104.18.152.140, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.16.174.44-046, server: 104.16.174.44, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.204-047, server: 104.18.152.204, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.16.174.117-048, server: 104.16.174.117, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-172.67.74.2-049, server: www.speedtest.org, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.26.15.137-050, server: 104.26.15.137, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.229-051, server: 104.18.152.229, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.187-052, server: 104.18.152.187, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🇺🇸US-216.24.57.7-053, server: 216.24.57.7, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🇮🇷IR-2.144.21.112-054, server: 2.144.21.112, port: 40443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🇦🇶CLOUDFRONT-3.173.35.97-055, server: www.true.th, port: 80, type: vmess, uuid: a150d554-e962-4632-829f-ee583ada3f95, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /htun, tls: false, ws-headers: {Host: d7pu5mzr9c4b0.cloudfront.net}}
+  - {name: 🇮🇹IT-202.50.253.72-056, server: 202.50.253.72, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.27-057, server: 202.50.253.27, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.54-058, server: 202.50.253.54, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.36-059, server: 202.50.253.36, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.81-061, server: 202.50.253.81, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.45-062, server: 202.50.253.45, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.18-067, server: 202.50.253.18, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.63-073, server: 202.50.253.63, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.90-074, server: 202.50.253.90, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇮🇹IT-202.50.253.99-077, server: 202.50.253.99, port: "19999?", type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇭🇰HK-212.192.13.91-098, server: 212.192.13.91, port: "30129?", type: ss, cipher: aes-256-gcm, password: 7e1dd4c55bf85da5}
+  - {name: "🇫🇷FR-"2001:bc8:32d7:225::3"-099", server: "2001:bc8:32d7:225::3", port: 55009, type: vmess, uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /0zNW56sF, tls: false, ws-headers: {Host: "2001:bc8:32d7:225::3"}}
+  - {name: 🇦🇶NOWHERE-0.0.0.0-100, server: blackshadow.dpdns.org, port: 443, type: trojan, password: 2bcfbfba-b446-4ad5-93ad-72af9e008f61, sni: blackshadow.dpdns.org, skip-cert-verify: true}
+  - {name: 🇮🇷IR-94.182.88.61-101, server: 94.182.88.61, port: 2078, type: vmess, uuid: 8c207682-e007-4a0d-88a3-68b8638b3d10, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 94.182.88.61}}
+  - {name: 🏁RELAY-104.18.152.208-102, server: 104.18.152.208, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.18.152.133-103, server: 104.18.152.133, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: true}
+  - {name: 🏁RELAY-104.21.83.68-104, server: hk2.998998.best, port: 443, type: vmess, uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /asivewritten, tls: true, ws-headers: {Host: server15.9966338.xyz}}
+  - {name: 🇩🇪DE-23.165.200.150-110, server: 23.165.200.150, port: 52080, type: vmess, uuid: 672cdade-bb05-4c86-b578-e5d09b79524a, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /QQqun-737805443, tls: false, ws-headers: {Host: down-cdn.dingtalk.com}}
+  - {name: 🇰🇷KR-3.39.242.181-120, server: dp8yk.xiaoyan.io, port: 16616, type: vmess, uuid: 904f0569-8695-466f-97cf-0de2face1b46, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /, tls: false, ws-headers: {Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com}}
+  - {name: 🇩🇪DE-47.254.128.109-121, server: 47.254.128.109, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇭🇰HK-18.166.176.184-123, server: sclass-00.catcat321.com, port: 20103, type: trojan, password: d9064589-74af-432a-9390-5d8a9da281bf, sni: hk.catxstar.com, skip-cert-verify: true}
+  - {name: 🇯🇵JP-47.91.15.175-138, server: 47.91.15.175, port: "5555?", type: ss, cipher: aes-256-gcm, password: 123456}
+  - {name: 🇦🇪AE-151.247.78.15-147, server: 151.247.78.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.247.78.15}}
+  - {name: 🇺🇸US-158.173.4.208-148, server: 158.173.4.208, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 158.173.4.208}}
+  - {name: 🇺🇸US-158.173.6.208-149, server: 158.173.6.208, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 158.173.6.208}}
+  - {name: 🇺🇸US-76.9.109.15-150, server: 76.9.109.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+  - {name: 🇨🇦CA-178.93.212.8-152, server: 178.93.212.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 178.93.212.8}}
+  - {name: 🇮🇹IT-202.50.253.141-153, server: 202.50.253.141, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.141}}
+  - {name: 🇮🇹IT-202.50.253.96-154, server: 202.50.253.96, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 202.50.253.96}}
+  - {name: 🇮🇷IR-37.32.43.250-155, server: 37.32.43.250, port: 2020, type: vmess, uuid: 4566938d-e1cd-4d6c-b363-d42b698dba44, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM", tls: false, ws-headers: {Host: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"}}
+  - {name: 🇫🇷FR-57.131.151.126-156, server: 57.131.151.126, port: 4443, type: vmess, uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 57.131.151.126}}
+  - {name: 🇷🇺RU-31.57.98.15-157, server: 31.57.98.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: xmfhlpy.com}}
+  - {name: 🇩🇪DE-47.254.141.39-158, server: 47.254.141.39, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇩🇪DE-18.196.46.76-159, server: 18.196.46.76, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
+  - {name: 🇮🇪IE-54.195.132.67-160, server: 54.195.132.67, port: "443?", type: ss, cipher: 2022-blake3-chacha20-poly1305, password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=}
+  - {name: 🏁RELAY-188.114.97.6-161, server: 188.114.97.6, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /lMnsZUN4/, tls: true, ws-headers: {Host: v2ray1.dozapp.xyz}}
+  - {name: 🇦🇶NOWHERE-0.0.0.0-162, server: scanned-besides-minute-automation.trycloudflare.com, port: 443, type: vmess, uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a, alterId: 0, cipher: auto, skip-cert-verify: true, network: ws, ws-path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm, tls: true, ws-headers: {Host: scanned-besides-minute-automation.trycloudflare.com}}
+  - {name: 🇦🇪AE-151.242.20.26-166, server: 151.242.20.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.242.20.26}}
+  - {name: 🇬🇧GB-82.153.62.145-167, server: 82.153.62.145, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇬🇧GB-82.153.62.44-169, server: 82.153.62.44, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 82.153.62.44}}
+  - {name: 🇩🇪DE-64.204.147.53-176, server: 64.204.147.53, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 64.204.147.53}}
+  - {name: 🇦🇪AE-151.244.213.35-187, server: 151.244.213.35, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.35}}
+  - {name: 🇦🇪AE-151.244.213.53-188, server: 151.244.213.53, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.53}}
+  - {name: 🇦🇪AE-151.244.213.42-189, server: 151.244.213.42, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.42}}
+  - {name: 🇦🇪AE-151.244.213.60-194, server: 151.244.213.60, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.60}}
+  - {name: 🇦🇪AE-151.244.213.24-195, server: 151.244.213.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.24}}
+  - {name: 🇦🇪AE-151.244.213.6-196, server: 151.244.213.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: true, ws-headers: {Host: 151.244.213.6}}
+  - {name: 🇦🇪AE-151.244.213.9-199, server: 151.244.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🇦🇪AE-151.244.213.54-202, server: 151.244.213.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: 🏁RELAY-192.0.2.1-220, server: 192.0.2.1, port: 1, type: vmess, uuid: 6c6a0625-ac3f-4bd8-9cc8-0545e4e11409, alterId: 0, cipher: auto, skip-cert-verify: true, network: tcp, ws-path: /, tls: false, ws-headers: {Host: 192.0.2.1}}
+proxy-groups:
+  - name: "♻️ 自动选择"
+    type: url-test
+    proxies:
+      - "🇮🇹IT-202.50.253.69-000"
+      - "🇦🇪AE-151.244.213.33-001"
+      - "🇦🇪AE-151.244.213.26-002"
+      - "🇦🇪AE-151.244.213.51-003"
+      - "🇩🇪DE-64.204.147.251-004"
+      - "🇦🇪AE-151.244.213.62-006"
+      - "🇩🇪DE-64.204.147.89-007"
+      - "🇦🇪AE-151.244.213.45-008"
+      - "🇦🇪AE-151.244.213.27-009"
+      - "🇩🇪DE-64.204.147.161-012"
+      - "🇩🇪DE-64.204.147.69-013"
+      - "🇺🇸US-172.245.106.236-014"
+      - "🇺🇸US-172.245.106.236-015"
+      - "🇺🇸US-107.172.18.132-016"
+      - "🇹🇼TW-122.118.140.213-017"
+      - "🇺🇸US-38.106.19.247-018"
+      - "🇺🇸US-188.208.49.6-019"
+      - "🇺🇸US-188.208.49.18-020"
+      - "🇺🇸US-31.77.143.194-022"
+      - "🏁RELAY-104.18.152.152-024"
+      - "🏁RELAY-104.18.152.50-025"
+      - "🏁RELAY-104.18.152.77-026"
+      - "🏁RELAY-104.18.152.108-027"
+      - "🏁RELAY-104.16.174.22-028"
+      - "🏁RELAY-104.16.174.6-029"
+      - "🇺🇸US-147.90.234.133-030"
+      - "🏁RELAY-104.18.22.63-031"
+      - "🇦🇶NOWHERE-0.0.0.0-032"
+      - "🇬🇧GB-82.38.31.35-033"
+      - "🇰🇷KR-20.249.140.117-034"
+      - "🇸🇬SG-43.160.201.32-035"
+      - "🇷🇺RU-176.32.35.51-037"
+      - "🇷🇺RU-176.32.35.51-038"
+      - "🇷🇺RU-195.133.5.207-039"
+      - "🏁RELAY-104.16.174.36-040"
+      - "🏁RELAY-104.18.152.225-041"
+      - "🏁RELAY-104.18.152.219-042"
+      - "🏁RELAY-86.38.214.205-043"
+      - "🏁RELAY-104.18.152.140-045"
+      - "🏁RELAY-104.16.174.44-046"
+      - "🏁RELAY-104.18.152.204-047"
+      - "🏁RELAY-104.16.174.117-048"
+      - "🏁RELAY-172.67.74.2-049"
+      - "🏁RELAY-104.26.15.137-050"
+      - "🏁RELAY-104.18.152.229-051"
+      - "🏁RELAY-104.18.152.187-052"
+      - "🇺🇸US-216.24.57.7-053"
+      - "🇮🇷IR-2.144.21.112-054"
+      - "🇦🇶CLOUDFRONT-3.173.35.97-055"
+      - "🇮🇹IT-202.50.253.72-056"
+      - "🇮🇹IT-202.50.253.27-057"
+      - "🇮🇹IT-202.50.253.54-058"
+      - "🇮🇹IT-202.50.253.36-059"
+      - "🇮🇹IT-202.50.253.81-061"
+      - "🇮🇹IT-202.50.253.45-062"
+      - "🇮🇹IT-202.50.253.18-067"
+      - "🇮🇹IT-202.50.253.63-073"
+      - "🇮🇹IT-202.50.253.90-074"
+      - "🇮🇹IT-202.50.253.99-077"
+      - "🇭🇰HK-212.192.13.91-098"
+      - "🇫🇷FR-"
+      - "🇦🇶NOWHERE-0.0.0.0-100"
+      - "🇮🇷IR-94.182.88.61-101"
+      - "🏁RELAY-104.18.152.208-102"
+      - "🏁RELAY-104.18.152.133-103"
+      - "🏁RELAY-104.21.83.68-104"
+      - "🇩🇪DE-23.165.200.150-110"
+      - "🇰🇷KR-3.39.242.181-120"
+      - "🇩🇪DE-47.254.128.109-121"
+      - "🇭🇰HK-18.166.176.184-123"
+      - "🇯🇵JP-47.91.15.175-138"
+      - "🇦🇪AE-151.247.78.15-147"
+      - "🇺🇸US-158.173.4.208-148"
+      - "🇺🇸US-158.173.6.208-149"
+      - "🇺🇸US-76.9.109.15-150"
+      - "🇨🇦CA-178.93.212.8-152"
+      - "🇮🇹IT-202.50.253.141-153"
+      - "🇮🇹IT-202.50.253.96-154"
+      - "🇮🇷IR-37.32.43.250-155"
+      - "🇫🇷FR-57.131.151.126-156"
+      - "🇷🇺RU-31.57.98.15-157"
+      - "🇩🇪DE-47.254.141.39-158"
+      - "🇩🇪DE-18.196.46.76-159"
+      - "🇮🇪IE-54.195.132.67-160"
+      - "🏁RELAY-188.114.97.6-161"
+      - "🇦🇶NOWHERE-0.0.0.0-162"
+      - "🇦🇪AE-151.242.20.26-166"
+      - "🇬🇧GB-82.153.62.145-167"
+      - "🇬🇧GB-82.153.62.44-169"
+      - "🇩🇪DE-64.204.147.53-176"
+      - "🇦🇪AE-151.244.213.35-187"
+      - "🇦🇪AE-151.244.213.53-188"
+      - "🇦🇪AE-151.244.213.42-189"
+      - "🇦🇪AE-151.244.213.60-194"
+      - "🇦🇪AE-151.244.213.24-195"
+      - "🇦🇪AE-151.244.213.6-196"
+      - "🇦🇪AE-151.244.213.9-199"
+      - "🇦🇪AE-151.244.213.54-202"
+      - "🏁RELAY-192.0.2.1-220"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: "🚀 手动选择"
+    type: select
+    proxies:
+      - "♻️ 自动选择"
+      - "🇮🇹IT-202.50.253.69-000"
+      - "🇦🇪AE-151.244.213.33-001"
+      - "🇦🇪AE-151.244.213.26-002"
+      - "🇦🇪AE-151.244.213.51-003"
+      - "🇩🇪DE-64.204.147.251-004"
+      - "🇦🇪AE-151.244.213.62-006"
+      - "🇩🇪DE-64.204.147.89-007"
+      - "🇦🇪AE-151.244.213.45-008"
+      - "🇦🇪AE-151.244.213.27-009"
+      - "🇩🇪DE-64.204.147.161-012"
+      - "🇩🇪DE-64.204.147.69-013"
+      - "🇺🇸US-172.245.106.236-014"
+      - "🇺🇸US-172.245.106.236-015"
+      - "🇺🇸US-107.172.18.132-016"
+      - "🇹🇼TW-122.118.140.213-017"
+      - "🇺🇸US-38.106.19.247-018"
+      - "🇺🇸US-188.208.49.6-019"
+      - "🇺🇸US-188.208.49.18-020"
+      - "🇺🇸US-31.77.143.194-022"
+      - "🏁RELAY-104.18.152.152-024"
+      - "🏁RELAY-104.18.152.50-025"
+      - "🏁RELAY-104.18.152.77-026"
+      - "🏁RELAY-104.18.152.108-027"
+      - "🏁RELAY-104.16.174.22-028"
+      - "🏁RELAY-104.16.174.6-029"
+      - "🇺🇸US-147.90.234.133-030"
+      - "🏁RELAY-104.18.22.63-031"
+      - "🇦🇶NOWHERE-0.0.0.0-032"
+      - "🇬🇧GB-82.38.31.35-033"
+      - "🇰🇷KR-20.249.140.117-034"
+      - "🇸🇬SG-43.160.201.32-035"
+      - "🇷🇺RU-176.32.35.51-037"
+      - "🇷🇺RU-176.32.35.51-038"
+      - "🇷🇺RU-195.133.5.207-039"
+      - "🏁RELAY-104.16.174.36-040"
+      - "🏁RELAY-104.18.152.225-041"
+      - "🏁RELAY-104.18.152.219-042"
+      - "🏁RELAY-86.38.214.205-043"
+      - "🏁RELAY-104.18.152.140-045"
+      - "🏁RELAY-104.16.174.44-046"
+      - "🏁RELAY-104.18.152.204-047"
+      - "🏁RELAY-104.16.174.117-048"
+      - "🏁RELAY-172.67.74.2-049"
+      - "🏁RELAY-104.26.15.137-050"
+      - "🏁RELAY-104.18.152.229-051"
+      - "🏁RELAY-104.18.152.187-052"
+      - "🇺🇸US-216.24.57.7-053"
+      - "🇮🇷IR-2.144.21.112-054"
+      - "🇦🇶CLOUDFRONT-3.173.35.97-055"
+      - "🇮🇹IT-202.50.253.72-056"
+      - "🇮🇹IT-202.50.253.27-057"
+      - "🇮🇹IT-202.50.253.54-058"
+      - "🇮🇹IT-202.50.253.36-059"
+      - "🇮🇹IT-202.50.253.81-061"
+      - "🇮🇹IT-202.50.253.45-062"
+      - "🇮🇹IT-202.50.253.18-067"
+      - "🇮🇹IT-202.50.253.63-073"
+      - "🇮🇹IT-202.50.253.90-074"
+      - "🇮🇹IT-202.50.253.99-077"
+      - "🇭🇰HK-212.192.13.91-098"
+      - "🇫🇷FR-"
+      - "🇦🇶NOWHERE-0.0.0.0-100"
+      - "🇮🇷IR-94.182.88.61-101"
+      - "🏁RELAY-104.18.152.208-102"
+      - "🏁RELAY-104.18.152.133-103"
+      - "🏁RELAY-104.21.83.68-104"
+      - "🇩🇪DE-23.165.200.150-110"
+      - "🇰🇷KR-3.39.242.181-120"
+      - "🇩🇪DE-47.254.128.109-121"
+      - "🇭🇰HK-18.166.176.184-123"
+      - "🇯🇵JP-47.91.15.175-138"
+      - "🇦🇪AE-151.247.78.15-147"
+      - "🇺🇸US-158.173.4.208-148"
+      - "🇺🇸US-158.173.6.208-149"
+      - "🇺🇸US-76.9.109.15-150"
+      - "🇨🇦CA-178.93.212.8-152"
+      - "🇮🇹IT-202.50.253.141-153"
+      - "🇮🇹IT-202.50.253.96-154"
+      - "🇮🇷IR-37.32.43.250-155"
+      - "🇫🇷FR-57.131.151.126-156"
+      - "🇷🇺RU-31.57.98.15-157"
+      - "🇩🇪DE-47.254.141.39-158"
+      - "🇩🇪DE-18.196.46.76-159"
+      - "🇮🇪IE-54.195.132.67-160"
+      - "🏁RELAY-188.114.97.6-161"
+      - "🇦🇶NOWHERE-0.0.0.0-162"
+      - "🇦🇪AE-151.242.20.26-166"
+      - "🇬🇧GB-82.153.62.145-167"
+      - "🇬🇧GB-82.153.62.44-169"
+      - "🇩🇪DE-64.204.147.53-176"
+      - "🇦🇪AE-151.244.213.35-187"
+      - "🇦🇪AE-151.244.213.53-188"
+      - "🇦🇪AE-151.244.213.42-189"
+      - "🇦🇪AE-151.244.213.60-194"
+      - "🇦🇪AE-151.244.213.24-195"
+      - "🇦🇪AE-151.244.213.6-196"
+      - "🇦🇪AE-151.244.213.9-199"
+      - "🇦🇪AE-151.244.213.54-202"
+      - "🏁RELAY-192.0.2.1-220"
+rules:
+  - "MATCH,🚀 手动选择"
