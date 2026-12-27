@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-27 08:36:54",
+  "updated": "2026-12-27 09:12:39",
   "source": "https://github.com/free18/v2ray",
   "total": 11,
   "ok": 11,
   "retention_days": 7,
   "history": [
+    {
+      "date": "20261227_0912",
+      "label": "2026-12-27 09:12",
+      "count": 11
+    },
     {
       "date": "20261227_0836",
       "label": "2026-12-27 08:36",
@@ -150,9 +155,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "05_sub",
-      "bytes": 9008,
-      "raw_bytes": 9008,
-      "nodes": 18,
+      "bytes": 8052,
+      "raw_bytes": 8052,
+      "nodes": 20,
       "kind": "base64-subscription",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
