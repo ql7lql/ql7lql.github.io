@@ -1,6 +1,6 @@
 # 由 ql7lql 自动合并生成
-# 生成时间：2026-12-27 08:46:22
-# 节点数：799
+# 生成时间：2026-12-27 08:54:41
+# 节点数：788
 # 数据源：ql7lql.github.io/subs（yaml/yml/txt 自动合并去重）
 mixed-port: 7890
 allow-lan: false
@@ -3411,21 +3411,21 @@ proxies:
     client-fingerprint: "firefox"
     network: "tcp"
     udp: true
-  - name: "🇩🇪 德国 | DEU 4"
+  - name: "🇩🇪 德国 | DEU 4 (2)"
     server: "8.211.31.20"
     port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     udp: true
-  - name: "🇩🇪 德国 | DEU 5"
+  - name: "🇩🇪 德国 | DEU 5 (2)"
     server: "47.245.170.82"
     port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     udp: true
-  - name: "🇩🇪 德国 | DEU 7"
+  - name: "🇩🇪 德国 | DEU 7 (2)"
     server: "46.28.65.25"
     port: 443
     type: "vless"
@@ -3550,14 +3550,14 @@ proxies:
     client-fingerprint: "chrome"
     network: "tcp"
     udp: true
-  - name: "🇫🇷 法国 | FRA"
+  - name: "🇫🇷 法国 | FRA (2)"
     server: "54.36.209.221"
     port: 22
     type: "ss"
     cipher: "chacha20-ietf-poly1305"
     password: "rvwD6ST56X0IqCVxinkkz7"
     udp: true
-  - name: "🇫🇷 法国 | FRA 2"
+  - name: "🇫🇷 法国 | FRA 2 (2)"
     server: "z02io5i0e.szf-797q4z0thq1j-node.552213.xyz"
     port: 11105
     type: "vless"
@@ -3732,7 +3732,7 @@ proxies:
     client-fingerprint: "chrome"
     network: "tcp"
     udp: true
-  - name: "🇳🇱 荷兰 | NLD"
+  - name: "🇳🇱 荷兰 | NLD (2)"
     server: "164.37.224.249"
     port: 443
     type: "vless"
@@ -3975,7 +3975,7 @@ proxies:
     client-fingerprint: "unsafe"
     network: "tcp"
     udp: true
-  - name: "🇺🇸 美国 | USA 5"
+  - name: "🇺🇸 美国 | USA 5 (2)"
     server: "9.247.54.226"
     port: 443
     type: "vless"
@@ -4587,7 +4587,7 @@ proxies:
       Host: 107.172.18.132
   - name: "🇺🇸US-31.77.143.194-022"
     server: "31.77.143.194"
-    port: 41697?
+    port: 41697
     type: "ss"
     cipher: "chacha20-ietf-poly1305"
     password: "wVLeGJNfDXwqQflLCSryq2"
@@ -4635,7 +4635,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇺🇸US-147.90.234.133-030"
     server: "tinkered-pennies-puppies.freesocks.work"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "chacha20-ietf-poly1305"
     password: "hbGrpfvNrJsUmKmPbR3iY2"
@@ -4647,13 +4647,13 @@ proxies:
     skip-cert-verify: true
   - name: "🇦🇶NOWHERE-0.0.0.0-032"
     server: "chengbai02.ascwt179.com"
-    port: 13223?
+    port: 13223
     type: "ss"
     cipher: "aes-128-gcm"
     password: "JVrsLLN1tkN8oXZO"
   - name: "🇬🇧GB-82.38.31.35-033"
     server: "82.38.31.35"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
@@ -4685,19 +4685,19 @@ proxies:
       Host: ajax.microsoft.com
   - name: "🇷🇺RU-176.32.35.51-037"
     server: "176.32.35.51"
-    port: 10910?
+    port: 10910
     type: "ss"
     cipher: "aes-256-gcm"
     password: "895b4b796a357570"
   - name: "🇷🇺RU-176.32.35.51-038"
     server: "176.32.35.51"
-    port: 10916?
+    port: 10916
     type: "ss"
     cipher: "aes-256-gcm"
     password: "895b4b796a357570"
   - name: "🇷🇺RU-195.133.5.207-039"
     server: "195.133.5.207"
-    port: 20188?
+    port: 20188
     type: "ss"
     cipher: "aes-256-gcm"
     password: "bdb313adf74c2ede"
@@ -4812,69 +4812,15 @@ proxies:
     tls: false
     ws-headers:
       Host: d7pu5mzr9c4b0.cloudfront.net
-  - name: "🇮🇹IT-202.50.253.72-056"
-    server: "202.50.253.72"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.27-057"
-    server: "202.50.253.27"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.54-058"
-    server: "202.50.253.54"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.36-059"
-    server: "202.50.253.36"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.81-061"
-    server: "202.50.253.81"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.45-062"
-    server: "202.50.253.45"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇮🇹IT-202.50.253.18-067"
     server: "202.50.253.18"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.63-073"
-    server: "202.50.253.63"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.90-074"
-    server: "202.50.253.90"
-    port: 19999?
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹IT-202.50.253.99-077"
-    server: "202.50.253.99"
-    port: 19999?
+    port: 19999
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇭🇰HK-212.192.13.91-098"
     server: "212.192.13.91"
-    port: 30129?
+    port: 30129
     type: "ss"
     cipher: "aes-256-gcm"
     password: "7e1dd4c55bf85da5"
@@ -4966,7 +4912,7 @@ proxies:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
   - name: "🇩🇪DE-47.254.128.109-121"
     server: "47.254.128.109"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -4979,7 +4925,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵JP-47.91.15.175-138"
     server: "47.91.15.175"
-    port: 5555?
+    port: 5555
     type: "ss"
     cipher: "aes-256-gcm"
     password: 123456
@@ -5115,19 +5061,19 @@ proxies:
       Host: xmfhlpy.com
   - name: "🇩🇪DE-47.254.141.39-158"
     server: "47.254.141.39"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   - name: "🇩🇪DE-18.196.46.76-159"
     server: "18.196.46.76"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
   - name: "🇮🇪IE-54.195.132.67-160"
     server: "54.195.132.67"
-    port: 443?
+    port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y="
@@ -5457,13 +5403,6 @@ proxies:
     type: "ss"
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-    udp: true
-  - name: "🇬🇧 246"
-    server: "31.77.143.194"
-    port: 41697
-    type: "ss"
-    cipher: "chacha20-ietf-poly1305"
-    password: "wVLeGJNfDXwqQflLCSryq2"
     udp: true
   - name: "🇮🇳 249"
     server: "hs.tkgcloud.cn"
@@ -7046,12 +6985,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "🇳🇱 nl|6a01|puddincat07@Telegram"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "202.50.253.18"
-    type: "ss"
   - name: "xx|14f5|puddincat07@Telegram"
     client-fingerprint: "chrome"
     password: "d7563108-615c-4338-a7bd-77f359869a4a"
@@ -7814,9 +7747,9 @@ proxy-groups:
       - "🇩🇪 德国 | DEU"
       - "🇩🇪 德国 | DEU 2"
       - "🇩🇪 德国 | DEU 3"
-      - "🇩🇪 德国 | DEU 4"
-      - "🇩🇪 德国 | DEU 5"
-      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 4 (2)"
+      - "🇩🇪 德国 | DEU 5 (2)"
+      - "🇩🇪 德国 | DEU 7 (2)"
       - "🇩🇪 德国 | DEU 9"
       - "🇩🇪 德国 | DEU 10"
       - "🇩🇪 德国 | DEU 11"
@@ -7825,8 +7758,8 @@ proxy-groups:
       - "🇪🇸 西班牙 | ESP"
       - "🇪🇸 西班牙 | ESP 2"
       - "🇪🇸 西班牙 | ESP 3"
-      - "🇫🇷 法国 | FRA"
-      - "🇫🇷 法国 | FRA 2"
+      - "🇫🇷 法国 | FRA (2)"
+      - "🇫🇷 法国 | FRA 2 (2)"
       - "🇭🇰 香港 | HKG"
       - "🇭🇰 香港 | HKG 2"
       - "🇭🇰 香港 | HKG 3"
@@ -7840,7 +7773,7 @@ proxy-groups:
       - "🇰🇷 韩国 | KOR 4"
       - "🇲🇰 北马其顿 | MKD"
       - "🇳🇬 尼日利亚 | NGA"
-      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱 荷兰 | NLD (2)"
       - "🇳🇱 荷兰 | NLD 2"
       - "🇳🇱 荷兰 | NLD 3"
       - "🇳🇱 荷兰 | NLD 4"
@@ -7857,7 +7790,7 @@ proxy-groups:
       - "🇺🇸 美国 | USA 2"
       - "🇺🇸 美国 | USA 3"
       - "🇺🇸 美国 | USA 4"
-      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 5 (2)"
       - "🇺🇸 美国 | USA 6"
       - "🇿🇦 南非 | ZAF"
       - "🇦🇲_AM_亚美尼亚"
@@ -7941,16 +7874,7 @@ proxy-groups:
       - "🇺🇸US-216.24.57.7-053"
       - "🇮🇷IR-2.144.21.112-054"
       - "🇦🇶CLOUDFRONT-3.173.35.97-055"
-      - "🇮🇹IT-202.50.253.72-056"
-      - "🇮🇹IT-202.50.253.27-057"
-      - "🇮🇹IT-202.50.253.54-058"
-      - "🇮🇹IT-202.50.253.36-059"
-      - "🇮🇹IT-202.50.253.81-061"
-      - "🇮🇹IT-202.50.253.45-062"
       - "🇮🇹IT-202.50.253.18-067"
-      - "🇮🇹IT-202.50.253.63-073"
-      - "🇮🇹IT-202.50.253.90-074"
-      - "🇮🇹IT-202.50.253.99-077"
       - "🇭🇰HK-212.192.13.91-098"
       - "🇫🇷FR-\"2001:bc8:32d7:225::3\"-099"
       - "🇦🇶NOWHERE-0.0.0.0-100"
@@ -8010,7 +7934,6 @@ proxy-groups:
       - "🇬🇧 181"
       - 182
       - "🇬🇧 183"
-      - "🇬🇧 246"
       - "🇮🇳 249"
       - "🇰🇷 262"
       - 489
@@ -8147,7 +8070,6 @@ proxy-groups:
       - "SG 🇸🇬 | @Raydikalx | FF69D9"
       - "AU 🇦🇺 | @Raydikalx | RU➜AU 897BD2"
       - "NL 🇳🇱 | @Raydikalx | FC89A8"
-      - "🇳🇱 nl|6a01|puddincat07@Telegram"
       - "xx|14f5|puddincat07@Telegram"
       - "🇨🇭 CH_speednode_0002"
       - "🇪🇸 ES_speednode_0015"
@@ -8620,9 +8542,9 @@ proxy-groups:
       - "🇩🇪 德国 | DEU"
       - "🇩🇪 德国 | DEU 2"
       - "🇩🇪 德国 | DEU 3"
-      - "🇩🇪 德国 | DEU 4"
-      - "🇩🇪 德国 | DEU 5"
-      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 4 (2)"
+      - "🇩🇪 德国 | DEU 5 (2)"
+      - "🇩🇪 德国 | DEU 7 (2)"
       - "🇩🇪 德国 | DEU 9"
       - "🇩🇪 德国 | DEU 10"
       - "🇩🇪 德国 | DEU 11"
@@ -8631,8 +8553,8 @@ proxy-groups:
       - "🇪🇸 西班牙 | ESP"
       - "🇪🇸 西班牙 | ESP 2"
       - "🇪🇸 西班牙 | ESP 3"
-      - "🇫🇷 法国 | FRA"
-      - "🇫🇷 法国 | FRA 2"
+      - "🇫🇷 法国 | FRA (2)"
+      - "🇫🇷 法国 | FRA 2 (2)"
       - "🇭🇰 香港 | HKG"
       - "🇭🇰 香港 | HKG 2"
       - "🇭🇰 香港 | HKG 3"
@@ -8646,7 +8568,7 @@ proxy-groups:
       - "🇰🇷 韩国 | KOR 4"
       - "🇲🇰 北马其顿 | MKD"
       - "🇳🇬 尼日利亚 | NGA"
-      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱 荷兰 | NLD (2)"
       - "🇳🇱 荷兰 | NLD 2"
       - "🇳🇱 荷兰 | NLD 3"
       - "🇳🇱 荷兰 | NLD 4"
@@ -8663,7 +8585,7 @@ proxy-groups:
       - "🇺🇸 美国 | USA 2"
       - "🇺🇸 美国 | USA 3"
       - "🇺🇸 美国 | USA 4"
-      - "🇺🇸 美国 | USA 5"
+      - "🇺🇸 美国 | USA 5 (2)"
       - "🇺🇸 美国 | USA 6"
       - "🇿🇦 南非 | ZAF"
       - "🇦🇲_AM_亚美尼亚"
@@ -8747,16 +8669,7 @@ proxy-groups:
       - "🇺🇸US-216.24.57.7-053"
       - "🇮🇷IR-2.144.21.112-054"
       - "🇦🇶CLOUDFRONT-3.173.35.97-055"
-      - "🇮🇹IT-202.50.253.72-056"
-      - "🇮🇹IT-202.50.253.27-057"
-      - "🇮🇹IT-202.50.253.54-058"
-      - "🇮🇹IT-202.50.253.36-059"
-      - "🇮🇹IT-202.50.253.81-061"
-      - "🇮🇹IT-202.50.253.45-062"
       - "🇮🇹IT-202.50.253.18-067"
-      - "🇮🇹IT-202.50.253.63-073"
-      - "🇮🇹IT-202.50.253.90-074"
-      - "🇮🇹IT-202.50.253.99-077"
       - "🇭🇰HK-212.192.13.91-098"
       - "🇫🇷FR-\"2001:bc8:32d7:225::3\"-099"
       - "🇦🇶NOWHERE-0.0.0.0-100"
@@ -8816,7 +8729,6 @@ proxy-groups:
       - "🇬🇧 181"
       - 182
       - "🇬🇧 183"
-      - "🇬🇧 246"
       - "🇮🇳 249"
       - "🇰🇷 262"
       - 489
@@ -8953,7 +8865,6 @@ proxy-groups:
       - "SG 🇸🇬 | @Raydikalx | FF69D9"
       - "AU 🇦🇺 | @Raydikalx | RU➜AU 897BD2"
       - "NL 🇳🇱 | @Raydikalx | FC89A8"
-      - "🇳🇱 nl|6a01|puddincat07@Telegram"
       - "xx|14f5|puddincat07@Telegram"
       - "🇨🇭 CH_speednode_0002"
       - "🇪🇸 ES_speednode_0015"

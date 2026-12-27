@@ -431,6 +431,13 @@ def merge_all():
             # 安全检查：有 obfs 但缺 obfs-password 的节点会导致 Clash 校验失败，直接丢弃
             if p.get("obfs") and not p.get("obfs-password"):
                 continue
+            # 清洗 port：去掉尾部 ? 等非数字字符（源文件里 port: 41697? 这类）
+            raw_port = str(p.get("port", 0))
+            cleaned_port = re.match(r"\d+", raw_port)
+            if cleaned_port:
+                p["port"] = int(cleaned_port.group(0))
+            else:
+                continue  # port 无法解析为数字，丢弃该节点
             key = (p.get("server", "").lower(), p.get("port", 0), p.get("type", ""))
             if key in seen:
                 continue
