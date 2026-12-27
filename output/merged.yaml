@@ -1,6 +1,6 @@
 # 由 ql7lql 自动合并生成
-# 生成时间：2026-12-27 08:57:49
-# 节点数：711
+# 生成时间：2026-12-27 09:11:50
+# 节点数：707
 # 数据源：ql7lql.github.io/subs（yaml/yml/txt 自动合并去重）
 mixed-port: 7890
 allow-lan: false
@@ -339,17 +339,6 @@ proxies:
     uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     Host: xx.jimobenpao.com
     path: /
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-4..."
-    encryption: none
-    network: ws
-    port: 8080
-    server: 104.21.70.21
-    servername: xstack.mahanfixe.workers.dev
-    tls: false
-    type: vless
-    uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-    Host: xstack.mahanfixe.workers.dev
-    path: /xiron
   - name: "🇹🇭[www.v2nodes.com] vless-TH-1..."
     network: ws
     port: 80
@@ -465,63 +454,6 @@ proxies:
     sni: qwec35.sadmartini.com
     type: trojan
     udp: true
-  - name: "🇩🇪DE_4|2.4MB/s"
-    encryption: mlkem768x25519plus.native.0rtt.dIlH-v3d-enHj-08NhFX4933gydT5aJel7JfzEnXhXM
-    network: http
-    port: 80
-    server: vroute.noafra.ir
-    type: vless
-    udp: true
-    uuid: 333f362a-d02f-4edb-b4da-0341666c6763
-    xudp: true
-  - name: "US_speednode_0290"
-    network: ws
-    port: 443
-    server: 162.217.114.50
-    type: http
-    udp: true
-    uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
-    xudp: true
-    client-fingerprint: firefox
-    encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
-    servername: prsv.space.done.s-keno.ru
-    tls: true
-    host: usir.vgs.net.tr
-    mode: auto
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    Host: 146.235.213.231
-    User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
-    max-early-data: 2560
-    x-padding-bytes: 100-1000
-    alterId: 0
-    cipher: auto
-    skip-cert-verify: true
-    auth-str: github.com/Alvin9999-newpac/fanqiang
-    down: 20
-    protocol: udp
-    sni: api.push.apple.com
-    up: 20
-    x-toolall-mihomo: true
-    password: e4b72b531a2d10900519
-    username: testuser1
-    sub_tag: B007-260618
-    ip: 172.16.0.2/32
-    ipv6: "2606:4700:110:8e4e:939b:b987:39aa:c46c/128"
-    mtu: 1280
-    private-key: QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    keepalive: 5
-    persistent-keepalive: 5
-    wnoise: quic
-    wnoisecount: 5
-    wnoisedelay: 5
-    wpayloadsize: 40-90
-    auth_str: github.com/Alvin9999-newpac/fanqiang
-    auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-    obfs: salamander
-    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-    flow: xtls-rprx-vision
   - name: "US_speednode_0170"
     port: 443
     server: 172.64.69.89
@@ -1519,6 +1451,13 @@ proxies:
     tls: true
     type: http
     udp: true
+  - name: "US_speednode_0290"
+    port: 443
+    server: 162.217.114.50
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
   - name: "NL - zhuhai.uk"
     type: http
     server: 51.158.243.91
@@ -1930,24 +1869,6 @@ proxies:
     client-fingerprint: chrome
     network: tcp
     udp: true
-  - name: "🇩🇪 德国 | DEU 8 (2)"
-    server: 510c2143.wetaeach.ir
-    port: 443
-    type: vless
-    uuid: 53594aba-9128-4b89-b7c8-43f04dda950b
-    tls: true
-    alpn:
-      - h2
-      - http/1.1
-    encryption: mlkem768x25519plus.native.0rtt.A_psvzh6n6k3UZf8H4iv3sJF8Q5CY7HWxIqSyQy_akg
-    servername: up.arvanpc.site
-    client-fingerprint: chrome
-    network: xhttp
-    xhttp-opts:
-      path: /test-xhttp
-      host: up.arvanpc.site
-      mode: packet-up
-    udp: true
   - name: "🇩🇪 德国 | DEU 9"
     server: 3.79.185.165
     port: 443
@@ -2032,15 +1953,6 @@ proxies:
       short-id: c6c33208
     servername: makona.is
     client-fingerprint: chrome
-    network: tcp
-    udp: true
-  - name: "🇪🇸 西班牙 | ESP 2"
-    server: 79.175.149.106
-    port: 54466
-    type: vless
-    uuid: 92364232-aa98-4cde-847f-b6b2ee911ef3
-    tls: false
-    encryption: mlkem768x25519plus.native.0rtt.sk0dYRX8Og3xQ9iU710YYNKrfsOwmc8e6SnPmxvNqGI
     network: tcp
     udp: true
   - name: "🇪🇸 西班牙 | ESP 3"
@@ -6840,7 +6752,6 @@ proxy-groups:
       - "🇰🇿[www.v2nodes.com] vless-KZ-1..."
       - "🇸🇪[www.v2nodes.com] vless-SE-1..."
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #6"
-      - "🇸🇬[www.v2nodes.com] vless-SG-4..."
       - "🇹🇭[www.v2nodes.com] vless-TH-1..."
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸[www.v2nodes.com] vless-US-1... #1"
@@ -6856,8 +6767,6 @@ proxy-groups:
       - "台湾1|@ripaojiedian"
       - "🇰🇷 韩国|@ripaojiedian"
       - "美国5|@ripaojiedian"
-      - "🇩🇪DE_4|2.4MB/s"
-      - "US_speednode_0290"
       - "US_speednode_0170"
       - "DE_speednode_0006"
       - "DK_speednode_0010"
@@ -6989,6 +6898,7 @@ proxy-groups:
       - "US_speednode_0277"
       - "US_speednode_0279"
       - "US_speednode_0286"
+      - "US_speednode_0290"
       - "NL - zhuhai.uk"
       - "AL - zhuhai.uk"
       - "MD - zhuhai.uk"
@@ -7030,14 +6940,12 @@ proxy-groups:
       - "🇩🇪 德国 | DEU 5"
       - "🇩🇪 德国 | DEU 6"
       - "🇩🇪 德国 | DEU 7"
-      - "🇩🇪 德国 | DEU 8 (2)"
       - "🇩🇪 德国 | DEU 9"
       - "🇩🇪 德国 | DEU 10"
       - "🇩🇪 德国 | DEU 11"
       - "🇩🇪 德国 | DEU 12"
       - "🇪🇪 爱沙尼亚 | EST"
       - "🇪🇸 西班牙 | ESP"
-      - "🇪🇸 西班牙 | ESP 2"
       - "🇪🇸 西班牙 | ESP 3"
       - "🇫🇷 法国 | FRA"
       - "🇫🇷 法国 | FRA 2"
@@ -7558,7 +7466,6 @@ proxy-groups:
       - "🇰🇿[www.v2nodes.com] vless-KZ-1..."
       - "🇸🇪[www.v2nodes.com] vless-SE-1..."
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #6"
-      - "🇸🇬[www.v2nodes.com] vless-SG-4..."
       - "🇹🇭[www.v2nodes.com] vless-TH-1..."
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸[www.v2nodes.com] vless-US-1... #1"
@@ -7574,8 +7481,6 @@ proxy-groups:
       - "台湾1|@ripaojiedian"
       - "🇰🇷 韩国|@ripaojiedian"
       - "美国5|@ripaojiedian"
-      - "🇩🇪DE_4|2.4MB/s"
-      - "US_speednode_0290"
       - "US_speednode_0170"
       - "DE_speednode_0006"
       - "DK_speednode_0010"
@@ -7707,6 +7612,7 @@ proxy-groups:
       - "US_speednode_0277"
       - "US_speednode_0279"
       - "US_speednode_0286"
+      - "US_speednode_0290"
       - "NL - zhuhai.uk"
       - "AL - zhuhai.uk"
       - "MD - zhuhai.uk"
@@ -7748,14 +7654,12 @@ proxy-groups:
       - "🇩🇪 德国 | DEU 5"
       - "🇩🇪 德国 | DEU 6"
       - "🇩🇪 德国 | DEU 7"
-      - "🇩🇪 德国 | DEU 8 (2)"
       - "🇩🇪 德国 | DEU 9"
       - "🇩🇪 德国 | DEU 10"
       - "🇩🇪 德国 | DEU 11"
       - "🇩🇪 德国 | DEU 12"
       - "🇪🇪 爱沙尼亚 | EST"
       - "🇪🇸 西班牙 | ESP"
-      - "🇪🇸 西班牙 | ESP 2"
       - "🇪🇸 西班牙 | ESP 3"
       - "🇫🇷 法国 | FRA"
       - "🇫🇷 法国 | FRA 2"

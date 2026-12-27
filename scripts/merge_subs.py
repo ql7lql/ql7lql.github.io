@@ -329,6 +329,9 @@ def validate_proxy(p):
     # obfs 必须配对 obfs-password
     if p.get("obfs") and not p.get("obfs-password"):
         return None
+    # encryption 是新的后量子 VLESS 特性，多数 Clash 内核不支持，直接丢弃
+    if p.get("encryption"):
+        return None
     return p
 
 
