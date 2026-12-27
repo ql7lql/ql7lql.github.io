@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""检查 merged.yaml 中是否还有字符串格式的 dict 值。"""
+"""检查 merged.yaml 中是否有重复的 proxy name。"""
 import re
 lines = open('output/merged.yaml', encoding='utf-8').readlines()
-found = False
-for i, line in enumerate(lines, 1):
-    stripped = line.strip()
-    # 匹配 key: "{... 但不以 } 结尾的行
-    if ': "{' in stripped and not stripped.endswith("}"):
-        print(f'Line {i}: {stripped[:120]}')
-        found = True
-if not found:
-    print('OK: no string-valued dicts found')
+names = []
+for line in lines:
+    m = re.match(r'\s+- name:\s*(.+)', line)
+    if m:
+        names.append(m.group(1).strip().strip('"').strip("'"))
+dupes = [n for n in names if names.count(n) > 1]
+if dupes:
+    print(f"DUPLICATE NAMES ({len(dupes)}):")
+    for d in set(dupes):
+        print(f"  {d} (x{names.count(d)})")
+else:
+    print(f"OK: {len(names)} names, no duplicates")

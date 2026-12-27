@@ -387,6 +387,7 @@ def merge_all():
     """合并 subs/ 下所有文件，返回去重后的 proxy 列表。"""
     all_proxies = []
     seen = set()  # (server.lower(), port, type) 去重键
+    seen_names = set()  # proxy name 去重（Clash 不允许重名）
 
     if not SUBS_DIR.exists():
         print(f"subs/ 目录不存在: {SUBS_DIR}")
@@ -433,6 +434,15 @@ def merge_all():
             key = (p.get("server", "").lower(), p.get("port", 0), p.get("type", ""))
             if key in seen:
                 continue
+            # 同名节点去重：Clash 不允许 proxy name 重复，自动加后缀
+            name = p.get("name", "")
+            if name in seen_names:
+                suffix = 2
+                while f"{name} ({suffix})" in seen_names:
+                    suffix += 1
+                p["name"] = f"{name} ({suffix})"
+                name = p["name"]
+            seen_names.add(name)
             seen.add(key)
             p["_source"] = source  # 标记来源，便于排查
             all_proxies.append(p)
