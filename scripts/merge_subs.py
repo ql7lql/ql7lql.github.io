@@ -106,20 +106,33 @@ def parse_inline_proxy(line):
     proxy = {}
     # 按逗号切分 key: value 对（注意 value 里可能含逗号，如 base64 密码）
     # 用正则匹配 key: value，value 到下一个 key 或结尾
-    for km in re.finditer(r"([\w-]+):\s*([^,}]+(?:\{[^}]*\})?)", content):
+    for km in re.finditer(r"([\w-]+):\s*(\{[^}]*\}|[^,}]+)", content):
         key = km.group(1)
         val = km.group(2).strip().strip("'\"")
-        # 尝试转数字/布尔
-        try:
-            val = int(val)
-        except ValueError:
+        # 值以 { 开头：解析为 dict（如 reality-opts: {public-key: xxx, short-id: yyy}）
+        if val.startswith("{") and val.endswith("}"):
+            inner = val[1:-1]
+            sub_dict = {}
+            # 按逗号切分内联 dict 的 key: value 对
+            for pair in inner.split(","):
+                pair = pair.strip()
+                if ":" not in pair:
+                    continue
+                sk, sv = pair.split(":", 1)
+                sub_dict[sk.strip()] = sv.strip().strip("'\"")
+            val = sub_dict
+        else:
+            # 尝试转数字/布尔
             try:
-                val = float(val)
+                val = int(val)
             except ValueError:
-                if val.lower() == "true":
-                    val = True
-                elif val.lower() == "false":
-                    val = False
+                try:
+                    val = float(val)
+                except ValueError:
+                    if val.lower() == "true":
+                        val = True
+                    elif val.lower() == "false":
+                        val = False
         proxy[key] = val
     if not proxy.get("server") or not proxy.get("port"):
         return None
@@ -424,6 +437,15 @@ def write_merged(proxies):
             elif isinstance(val, dict):
                 lines.append(f"    {key}:")
                 for dk, dv in val.items():
+                    lines.append(f"      {dk}: {dv}")
+            elif isinstance(val, str) and val.startswith("{") and ":" in val:
+                # 兜底：字符串值以 { 开头且含 :，解析为 dict 输出（如 reality-opts）
+                inner = val.strip("{}")
+                sub_dict = {}
+                for sm in re.finditer(r"([\w-]+):\s*([^,}]+)", inner):
+                    sub_dict[sm.group(1)] = sm.group(2).strip().strip("'\"")
+                lines.append(f"    {key}:")
+                for dk, dv in sub_dict.items():
                     lines.append(f"      {dk}: {dv}")
             else:
                 lines.append(f"    {key}: {json.dumps(str(val), ensure_ascii=False)}")
