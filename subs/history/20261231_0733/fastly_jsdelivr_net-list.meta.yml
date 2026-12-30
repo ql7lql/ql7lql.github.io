@@ -1,0 +1,2970 @@
+# 由 ql7lql 自动清洗：仅保留节点，已去除冗余分流规则
+# 节点数：208
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+  - name: ⚠️ 本组仅作展示·请勿选择
+    type: ss
+    server: 127.0.0.1
+    port: 10000
+    cipher: aes-128-gcm
+    password: fake
+  - name: 🇩🇪 01
+    server: 64.204.147.62
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: 🇯🇵 02
+    server: 8.216.7.48
+    port: 5555
+    type: ss
+    cipher: aes-256-gcm
+    password: "123456"
+    udp: true
+  - name: "03"
+    server: 202.50.253.56
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "04"
+    server: 202.50.253.83
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "05"
+    server: 202.50.253.74
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "06"
+    server: 202.50.253.60
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "07"
+    server: 185.164.175.44
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: 🇩🇪 08
+    server: ja262.magiclampcloud.cn
+    port: 59443
+    type: trojan
+    password: 43deb843e3f5da502d0b394995fc42d2
+    sni: ja262.magiclampcloud.cn
+    skip-cert-verify: true
+    udp: true
+  - name: 🇩🇪 09
+    server: tyy129.magiclampcloud.com
+    port: 59443
+    type: trojan
+    password: bb611501dbb9aea577fd803fe11e945d
+    sni: tyy129.magiclampcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: 🇩🇪 10
+    server: 118.253.167.243
+    port: 59443
+    type: trojan
+    password: 14bac0e43c849123ccb0fd0690f24316
+    sni: tyy129.magiclampcloud.com
+    skip-cert-verify: true
+    udp: true
+  - name: "19"
+    server: rn.orangebeta.pp.ua
+    port: 53961
+    type: vmess
+    uuid: 754088fe-d634-4049-94c4-5aa3b466bcb4
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: rn.orangebeta.pp.ua
+    network: ws
+    ws-opts:
+      path: 754088fe-d634-4049-94c4-5aa3b466bcb4-vm
+      headers:
+        Host: rn.orangebeta.pp.ua
+    udp: true
+    sni: rn.orangebeta.pp.ua
+  - name: 🇦🇲_AM_亚美尼亚
+    type: vless
+    server: 2.56.204.183
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇹🇼_TW_中国台湾
+    type: vmess
+    server: 654168416355441.oylfmxz.cn
+    port: 443
+    uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    network: ws
+    udp: true
+  - name: 🇪🇸_ES_西班牙
+    type: vless
+    server: 152.114.195.163
+    port: 8443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇺🇸_US_美国
+    type: vless
+    server: 66.33.22.221
+    port: 15262
+    uuid: 9edfe008-51a5-48ee-ae99-945971227100
+    network: ws
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: 🇺🇸_US_美国_1
+    type: vless
+    server: 172.67.130.159
+    port: 2096
+    uuid: 550d6eb0-1775-44a4-a464-9176e3d74b50
+    network: ws
+    servername: cdn-us.skyvora.app
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /0i027asku
+      headers:
+        Host: cdn-us.skyvora.app
+    skip-cert-verify: true
+    udp: true
+    sni: cdn-us.skyvora.app
+  - name: 🇩🇪_DE_德国
+    type: vless
+    server: de777.lavivas.org
+    port: 7444
+    uuid: 44e1105d-b46e-402f-933b-eaa136fcbb24
+    tls: true
+    flow: xtls-rprx-vision
+    skip-cert-verify: true
+    udp: true
+  - name: 🇩🇪_DE_德国_1
+    type: vless
+    server: gesmankos.sadiepinki.com
+    port: 443
+    uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
+    servername: gesmankos.sadiepinki.com
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+      short-id: "4fa44664f6a566d3"
+    skip-cert-verify: true
+    udp: true
+    sni: gesmankos.sadiepinki.com
+  - name: 🇩🇪_DE_德国_2
+    type: vless
+    server: 2.59.134.226
+    port: 443
+    uuid: 88281d02-b387-4fe3-918e-26ed331e6d08
+    servername: rich-falcon.cdn.cachefleet.com
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: qq
+    reality-opts:
+      public-key: "1sSmdw90uTiGuitDvp_q8zcXTcHXKQS3IVjA7T1UNiY"
+    skip-cert-verify: true
+    udp: true
+    sni: rich-falcon.cdn.cachefleet.com
+  - name: 🇺🇸_US_美国_2
+    type: vless
+    server: 72.56.41.33
+    port: 40443
+    uuid: 5be7fb02-b6a5-450f-b041-3243b98e8420
+    servername: deepl.com
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "Uvj5H9pDJP0HX2bN7NN7sCQwVCrC5N2NbKf-yuy1ikE"
+      short-id: "ee33"
+    skip-cert-verify: true
+    udp: true
+    sni: deepl.com
+  - name: 🇺🇸_US_美国->🇫🇮_FI_芬兰
+    type: vless
+    server: a2.arshia-nova.ir
+    port: 443
+    uuid: 1fac5e18-2ca8-4626-c299-1f3f21c6b55e
+    network: ws
+    servername: ssl.fastly.com
+    tls: true
+    client-fingerprint: firefox
+    ws-opts:
+      path: /
+      headers:
+        Host: c12.com
+    skip-cert-verify: true
+    udp: true
+    sni: ssl.fastly.com
+  - name: 🇩🇪_DE_德国_3
+    type: vless
+    server: 45.95.96.236
+    port: 443
+    uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
+    servername: gesmankos.sadiepinki.com
+    tls: true
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs"
+      short-id: "4fa44664f6a566d3"
+    skip-cert-verify: true
+    udp: true
+    sni: gesmankos.sadiepinki.com
+  - name: 🇵🇱_PL_波兰
+    type: vless
+    server: 103.167.234.26
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇺🇸_US_美国_3
+    type: vless
+    server: 66.33.22.219
+    port: 27534
+    uuid: 55333b48-43d2-40f5-99ef-982046bdf437
+    network: ws
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: 🇭🇰_HK_中国香港->🇸🇬_SG_新加坡
+    type: vless
+    server: 103.143.81.178
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇦🇺_AU_澳大利亚->🇫🇮_FI_芬兰
+    type: vless
+    server: 202.166.187.132
+    port: 443
+    uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+    network: ws
+    servername: f.yoptybla.ru
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: f.yoptybla.ru
+    skip-cert-verify: true
+    udp: true
+    sni: f.yoptybla.ru
+  - name: 🇯🇵_JP_日本
+    type: vless
+    server: 35.72.179.15
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇹🇷_TR_土耳其->🇳🇱_NL_荷兰
+    type: vless
+    server: 104.143.204.23
+    port: 8443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇺🇸_US_美国_4
+    type: vless
+    server: 104.21.78.105
+    port: 443
+    uuid: a1a6a3be-2bf9-46a2-bc24-328306e49ab7
+    network: ws
+    servername: 6-m17.KUWaiT.kdNs.fR
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /fVs1qv0xm8dxmnwuaPwokxgY4XlP
+      headers:
+        Host: 6-M17.kuwAit.kDns.Fr
+    skip-cert-verify: true
+    udp: true
+    sni: 6-m17.KUWaiT.kdNs.fR
+  - name: 🇨🇳_CN_中国
+    type: vmess
+    server: 112.132.215.108
+    port: 50002
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: 🇭🇰_HK_中国香港
+    type: vless
+    server: 103.101.0.73
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇲🇩_MD_摩尔多瓦
+    type: vless
+    server: 185.153.198.86
+    port: 443
+    uuid: c18b978e-1c4e-415c-8bea-07942b563a64
+    network: ws
+    servername: shuma.ccwu.cc
+    tls: true
+    client-fingerprint: chrome
+    ws-opts:
+      path: /
+      headers:
+        Host: shuma.ccwu.cc
+    skip-cert-verify: true
+    udp: true
+    sni: shuma.ccwu.cc
+  - name: 🇧🇷 巴西+V2CROSS.COM
+    server: 177.202.71.199
+    port: 2053
+    type: vless
+    uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
+    tls: true
+    udp: true
+    sni: www.asus.com
+    servername: www.asus.com
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: grpc
+    reality-opts:
+      public-key: "tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI"
+      short-id: "a1b2c3d4e5f6a7b8"
+  - name: 🇺🇸 美国+V2CROSS.COM
+    server: 172.99.190.111
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    network: tcp
+    packet-encoding: xudp
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: '🇺🇸 美国+V2CROSS.COM #2'
+    type: ss
+    server: 172.99.190.111
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🇳🇿 新西兰 V2CROSS.COM
+    server: 202.50.253.87
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+    sni: xmfhlpy.com
+    udp: true
+  - name: DE 🇩🇪 | @Raydikalx | FF306B
+    server: 188.114.99.137
+    port: 2083
+    type: vless
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    tls: true
+    udp: true
+    skip-cert-verify: false
+    client-fingerprint: qq
+    network: ws
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+  - name: BG 🇧🇬 | @Raydikalx | 4ECD7F
+    server: 45.137.201.245
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: bl3-mwscloud.msemse.ru
+    servername: bl3-mwscloud.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    ws-opts:
+      path: /
+      headers:
+        Host: bl3-mwscloud.msemse.ru
+    reality-opts:
+      public-key: "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM"
+      short-id: "bf1e9d96359b4450"
+  - name: PL 🇵🇱 | @Raydikalx | 68E84A
+    server: pnldir.connectads.ir
+    port: 2089
+    type: vless
+    uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+    tls: true
+    udp: true
+    sni: www.apple.com
+    servername: www.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ"
+      short-id: "f6a7b8c9"
+  - name: US 🇺🇸 | @Raydikalx | EBEE6F
+    type: ss
+    server: 43.173.115.131
+    port: 36666
+    cipher: chacha20-ietf-poly1305
+    password: I1NdqCK5wP7UC4Md4aRp
+    udp: true
+  - name: SG 🇸🇬 | @Raydikalx | 2B1038
+    server: 46.250.231.137
+    port: 443
+    type: vless
+    uuid: 34e9c1d1-46ff-4561-bb56-4eafa8d3f195
+    tls: true
+    udp: true
+    sni: www.ubuntu.com
+    servername: www.ubuntu.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "nR5wnQRneBv-NV-NlHhbpbHFdn6JMMQvRXHJLoHk0DE"
+      short-id: "d073dd2e8fded097"
+  - name: US 🇺🇸 | @Raydikalx | F0B630
+    server: ghus21.westmgreen.com
+    port: 443
+    type: vmess
+    uuid: e46e8f1a-4a09-4610-a4d6-d7c2d90b6d29
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    sni: ghus21.westmgreen.com
+    udp: true
+    ws-opts:
+      path: /wes
+      headers:
+        Host: ghus21.westmgreen.com
+  - name: GB 🇬🇧 | @Raydikalx | 4C816C
+    server: 57.128.159.177
+    port: 443
+    type: vless
+    uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k"
+      short-id: "91caff7495c0"
+  - name: US 🇺🇸 | @Raydikalx | A934F1
+    server: copy_az_channel_faragate.web3.ndjp.net
+    port: 443
+    type: vless
+    uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
+    tls: true
+    udp: true
+    sni: mongodb.com
+    servername: mongodb.com
+    client-fingerprint: chrome
+    network: xhttp
+    ws-opts:
+      path: /e@SoonTeam
+      headers:
+        Host: www.speedtest.net
+    reality-opts:
+      public-key: "SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU"
+      short-id: "db"
+  - name: NL 🇳🇱 | @Raydikalx | 339D61
+    type: ss
+    server: 193.29.139.235
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: NL 🇳🇱 | @Raydikalx | E58D4C
+    server: install.bexmal.ir
+    port: 8080
+    type: vless
+    uuid: 5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503
+    tls: true
+    udp: true
+    sni: tgju.org
+    servername: tgju.org
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis"
+      short-id: "9aedd2b94769"
+  - name: US 🇺🇸 | @Raydikalx | 9A2303
+    type: ss
+    server: 149.40.57.134
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: SE 🇸🇪 | @Raydikalx | BD7B38
+    server: app.mediarice.com
+    port: 443
+    type: vless
+    uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
+    tls: true
+    udp: true
+    sni: app.mediarice.com
+    servername: app.mediarice.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+  - name: US 🇺🇸 | @Raydikalx | A7CAC8
+    server: 172.111.38.169
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: US 🇺🇸 | @Raydikalx | D97259
+    server: 169.197.142.22
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: false
+    sni: avgobeat.org
+    udp: true
+  - name: FR 🇫🇷 | @Raydikalx | RU➜FR 4F9EA8
+    server: api-07.maxcdn.lc
+    port: 443
+    type: vless
+    uuid: fea44a61-4341-40ec-9695-7e8af54f94b9
+    tls: true
+    udp: true
+    sni: api-07.maxcdn.lc
+    servername: api-07.maxcdn.lc
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: google.storage.v2.Storage
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+  - name: KZ 🇰🇿 | @Raydikalx | AD8D69
+    server: 38.107.234.57
+    port: 80
+    type: vmess
+    uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: false
+    sni: google.com
+    udp: true
+    ws-opts:
+      path: /vmess/
+      headers:
+        Host: ''
+  - name: JP 🇯🇵 | @Raydikalx | F39459
+    server: 140.245.91.236
+    port: 52923
+    type: vless
+    uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+    tls: false
+    udp: true
+    network: ws
+  - name: DK 🇩🇰 | @Raydikalx | 97C8AF
+    server: 109.176.202.7
+    port: 443
+    type: vless
+    uuid: 7f116341-0109-4266-875b-828176e74040
+    tls: true
+    udp: true
+    sni: id-nl-01.mintrocket.org
+    servername: id-nl-01.mintrocket.org
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q"
+      short-id: "fee1f986a72444db"
+  - name: FI 🇫🇮 | @Raydikalx | AF13A5
+    type: ss
+    server: fnq1.sublinkplas.ir
+    port: 53731
+    cipher: chacha20-ietf-poly1305
+    password: iDtGSHvG2ia2paEC61rQrSjnKW9ac5-j
+    udp: true
+  - name: CL 🇨🇱 | @Raydikalx | 6FA772
+    server: 130.94.104.132
+    port: 443
+    type: vless
+    uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
+    tls: true
+    udp: true
+    sni: www.ubuntu.com
+    servername: www.ubuntu.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    ws-opts:
+      path: /
+      headers:
+        Host: www.ubuntu.com
+    reality-opts:
+      public-key: "H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s"
+      short-id: "fc3c7dcee5b06c3b"
+  - name: PL 🇵🇱 | @Raydikalx | 2261B3
+    server: 82.41.188.67
+    port: 443
+    type: vless
+    uuid: 97095dcd-28c1-40c6-be6f-aa1679119586
+    tls: true
+    udp: true
+    sni: 9adc8ft.pl14.hopnode.icu
+    servername: 9adc8ft.pl14.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc"
+      short-id: "a617e095283c19d1"
+  - name: CA 🇨🇦 | @Raydikalx | 004741
+    type: ss
+    server: 51.222.200.165
+    port: 5000
+    cipher: aes-256-gcm
+    password: Y6R9pAtvxxzmGC
+    udp: true
+  - name: US 🇺🇸 | @Raydikalx | 7C5E74
+    server: 0592efg.us8.h1clayd.click
+    port: 443
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    udp: true
+    sni: 0592efg.us8.h1clayd.click
+    servername: 0592efg.us8.h1clayd.click
+    client-fingerprint: edge
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+    reality-opts:
+      public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
+      short-id: "bd8f712209a9c283"
+  - name: NL 🇳🇱 | @Raydikalx | 069DEC
+    server: 163.172.214.188
+    port: 80
+    type: vless
+    uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+    tls: false
+    udp: true
+    network: ws
+    ws-opts:
+      path: /vless/
+      headers:
+        Host: sc-thenetherlands1.09vpn.com
+  - name: GR 🇬🇷 | @Raydikalx | ED3A3E
+    server: 217.12.194.217
+    port: 443
+    type: vless
+    uuid: b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5
+    tls: true
+    udp: true
+    sni: www.ubuntu.com
+    servername: www.ubuntu.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg"
+      short-id: "f4f407b71158930d"
+  - name: US 🇺🇸 | @Raydikalx | EFC7C0
+    server: 47.253.226.114
+    port: 443
+    type: vless
+    uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+  - name: GB 🇬🇧 | @Raydikalx | EA7629
+    server: 130.12.242.106
+    port: 443
+    type: vless
+    uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+    tls: true
+    udp: true
+    sni: deepl.com
+    servername: deepl.com
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8"
+      short-id: "15affa0af66dfc79"
+  - name: US 🇺🇸 | @Raydikalx | E82A92
+    type: ss
+    server: 198.98.53.130
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+    udp: true
+  - name: NL 🇳🇱 | @Raydikalx | F63C08
+    server: 152.70.58.201
+    port: 443
+    type: vless
+    uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+    tls: true
+    udp: true
+    sni: www.nvidia.com
+    servername: www.nvidia.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    alpn:
+    - h3
+    reality-opts:
+      public-key: "Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28"
+      short-id: "52c723e0fad49689"
+  - name: CH 🇨🇭 | @Raydikalx | 15C43B
+    server: 45.90.59.15
+    port: 443
+    type: vless
+    uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
+  - name: US 🇺🇸 | @Raydikalx | 1590B4
+    type: ss
+    server: 15.204.247.124
+    port: 2375
+    cipher: aes-256-gcm
+    password: faBAoD54k87UJG7
+    udp: true
+  - name: US 🇺🇸 | @Raydikalx | 0FC6C0
+    server: 185.95.231.156
+    port: 443
+    type: vless
+    uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+    tls: true
+    udp: true
+    sni: www.apple.com
+    servername: www.apple.com
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    network: tcp
+    reality-opts:
+      public-key: "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To"
+      short-id: "a3a578ab"
+  - name: JP 🇯🇵 | @Raydikalx | 295B3A
+    server: time.is
+    port: 2083
+    type: vless
+    uuid: 019609d6-beeb-4d40-a574-604b734073cf
+    tls: true
+    udp: true
+    sni: rnus1.466688.xyz
+    servername: rnus1.466688.xyz
+    client-fingerprint: chrome
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    - h3
+    ws-opts:
+      path: /secure-xhttp?https://t.me/QiangLieTuiJian
+      headers:
+        Host: rnus1.466688.xyz
+  - name: CA 🇨🇦 | @Raydikalx | 31AC44
+    server: 209.200.246.148
+    port: 443
+    type: vless
+    uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    packet-encoding: xudp
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: NL 🇳🇱 | @Raydikalx | RU➜NL EB12C8
+    server: r7.pythonmakemigreat.wiki
+    port: 8443
+    type: vless
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    tls: true
+    udp: true
+    sni: cdn.study.golangwikito.cfd
+    servername: cdn.study.golangwikito.cfd
+    client-fingerprint: edge
+    network: xhttp
+    ws-opts:
+      path: /
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: "40a4b9403abe554c"
+  - name: 🇷🇺 NG 🇳🇬 | @Raydikalx | RU➜NG 196872
+    server: 83.171.241.164
+    port: 443
+    type: vless
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    udp: true
+    sni: da1c91t.es2.hopnode.icu
+    servername: da1c91t.es2.hopnode.icu
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    packet-encoding: xudp
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+  - name: PL 🇵🇱 | @Raydikalx | 958164
+    server: 91.92.49.181
+    port: 443
+    type: vless
+    uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+    tls: true
+    udp: true
+    sni: pola.amanservice.online
+    servername: pola.amanservice.online
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0"
+  - name: US 🇺🇸 | @Raydikalx | 295845
+    server: 95.181.173.109
+    port: 443
+    type: vless
+    uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    network: xhttp
+    ws-opts:
+      path: /manifest/app
+      headers:
+        Host: cloudflare.com
+    reality-opts:
+      public-key: "OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4"
+      short-id: "32393ff7e17c071e"
+  - name: US 🇺🇸 | @Raydikalx | 516E52
+    server: 195.211.98.43
+    port: 443
+    type: vless
+    uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: raw
+    reality-opts:
+      public-key: "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
+      short-id: "9c56fddf237e8eaf"
+  - name: DE 🇩🇪 | @Raydikalx | DAA70F
+    server: 172.217.117.24
+    port: 443
+    type: vless
+    uuid: 800a232e-97a0-4025-a3ab-afe7636ccacb
+    tls: true
+    udp: true
+    sni: play.google.com
+    servername: play.google.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    network: ws
+    alpn:
+    - http/1.1
+    ws-opts:
+      path: /
+      headers:
+        Host: tm-google-cloud-260151848748.europe-west3.run.app
+  - name: 🇪🇪 NL 🇳🇱 | @Raydikalx | 2A97EE
+    server: 51.158.206.34
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: true
+    udp: true
+    sni: fuck.rkn
+    servername: fuck.rkn
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: PL 🇵🇱 | @Raydikalx | 49F93B
+    server: 95.129.236.176
+    port: 443
+    type: vless
+    uuid: 00000000-0000-0001-0000-000000000000
+    tls: true
+    udp: true
+    sni: cdn.playremote.stream
+    servername: cdn.playremote.stream
+    client-fingerprint: chrome
+    network: ws
+    alpn:
+    - http/1.1
+    ws-opts:
+      path: /session-ws
+      headers:
+        Host: cdn.playremote.stream
+  - name: GB 🇬🇧 | @Raydikalx | 4B9793
+    server: 57.129.132.223
+    port: 80
+    type: vmess
+    uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: false
+    sni: null
+    udp: true
+    ws-opts:
+      path: /vmess/
+      headers:
+        Host: ''
+  - name: DE 🇩🇪 | @Raydikalx | 689E84
+    server: 104.21.46.87
+    port: 443
+    type: vless
+    uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+    tls: true
+    udp: true
+    sni: lunex.zonexbest.xyz
+    servername: lunex.zonexbest.xyz
+    network: ws
+    ws-opts:
+      path: /Lunex
+      headers:
+        Host: lunex.zonexbest.xyz
+  - name: DE 🇩🇪 | @Raydikalx | 95036A
+    server: 104.26.0.1
+    port: 2052
+    type: vless
+    uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+    tls: false
+    udp: true
+    network: ws
+    ws-opts:
+      path: /rain1226
+      headers:
+        Host: eu02.123450908.xyz
+  - name: JP 🇯🇵 | @Raydikalx | 7B4ED8
+    server: 172.111.146.64
+    port: 80
+    type: vmess
+    uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: false
+    sni: null
+    udp: true
+    ws-opts:
+      path: /vmess/
+      headers:
+        Host: ''
+  - name: DE 🇩🇪 | @Raydikalx | 026F23
+    server: 161.97.160.224
+    port: 443
+    type: vless
+    uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+    tls: true
+    udp: true
+    sni: passport.yandex.ru
+    servername: passport.yandex.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
+      short-id: "e6"
+  - name: US 🇺🇸 | @Raydikalx | 18811D
+    server: 129.146.143.80
+    port: 48111
+    type: vmess
+    uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+    alterId: 0
+    cipher: auto
+    network: raw
+    tls: false
+    sni: null
+    udp: true
+  - name: JP 🇯🇵 | @Raydikalx | E75AED
+    server: 104.18.53.172
+    port: 8443
+    type: vless
+    uuid: 8344360f-0349-4784-a19f-33fd92e89389
+    tls: true
+    udp: true
+    sni: sync.2ml.bid
+    servername: sync.2ml.bid
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v3-direct
+  - name: DE 🇩🇪 | @Raydikalx | 701753
+    server: ov-germany1.09vpn.com
+    port: 80
+    type: vless
+    uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+    tls: false
+    udp: true
+    network: ws
+    ws-opts:
+      path: /vless/
+  - name: JP 🇯🇵 | @Raydikalx | 8D5604
+    server: 69.8.130.157
+    port: 443
+    type: vless
+    uuid: 852e57d9-6af4-4a66-a38e-c3bbfcc84485
+    tls: true
+    udp: true
+    sni: gateway.icloud.com
+    servername: gateway.icloud.com
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: "MIIOO8NRKlfbHkSq3BsG7JpO_nECCu_lK1XFYUnyJgk"
+  - name: JP 🇯🇵 | @Raydikalx | B6DD2A
+    server: 188.114.96.3
+    port: 443
+    type: vless
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    tls: true
+    udp: true
+    sni: jp3.yohototo.top
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: JP 🇯🇵 | @Raydikalx | 4EDA84
+    server: node2.565651.xyz
+    port: 443
+    type: vless
+    uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+    tls: true
+    udp: true
+    sni: www.cloudflare.com
+    servername: www.cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4"
+      short-id: "e295fe30ac8e9c41"
+  - name: BG 🇧🇬 | @Raydikalx | 5E00DC
+    server: 45.137.201.93
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: bl3-mwscloud.msemse.ru
+    servername: bl3-mwscloud.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    ws-opts:
+      path: /
+      headers:
+        Host: bl3-mwscloud.msemse.ru
+    reality-opts:
+      public-key: "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM"
+      short-id: "bf1e9d96359b4450"
+  - name: US 🇺🇸 | @Raydikalx | 2F07C6
+    server: ghus23.westmgreen.com
+    port: 443
+    type: vmess
+    uuid: d74230f2-d6d0-40d2-9dbc-347dea437f24
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    sni: ghus23.westmgreen.com
+    udp: true
+    ws-opts:
+      path: /wes
+      headers:
+        Host: ghus23.westmgreen.com
+  - name: NL 🇳🇱 | @Raydikalx | 584FFA
+    server: pnldir.connectads.ir
+    port: 2054
+    type: vless
+    uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+    tls: true
+    udp: true
+    sni: www.microsoft.com
+    servername: www.microsoft.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: "urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE"
+      short-id: "c3d4e5f6"
+  - name: NL 🇳🇱 | @Raydikalx | CB1202
+    type: ss
+    server: 82.38.31.46
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: NL 🇳🇱 | @Raydikalx | 9E6EB2
+    type: ss
+    server: leviko-nl9355.shopingggg.ir
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: DE 🇩🇪 | @Raydikalx | CB7DAC
+    server: 172.67.247.113
+    port: 2083
+    type: vless
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    tls: true
+    udp: true
+    sni: site.check-looks.space
+    servername: site.check-looks.space
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+      headers:
+        Host: site.check-looks.space
+  - name: US 🇺🇸 | @Raydikalx | F642DA
+    server: 188.114.99.137
+    port: 443
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    sni: guanwang.awsno.com
+    udp: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: ''
+  - name: AT 🇦🇹 | @Raydikalx | 1BEBF1
+    type: ss
+    server: 154.47.19.33
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: AT 🇦🇹 | @Raydikalx | ABF4EF
+    server: 154.47.19.44
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: US 🇺🇸 | @Raydikalx | 157557
+    server: 172.67.190.164
+    port: 443
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    sni: guanwang.awsno.com
+    udp: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: ''
+  - name: CA 🇨🇦 | @Raydikalx | A7D452
+    server: 134.195.196.211
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: false
+    sni: 134.195.196.211
+    udp: true
+  - name: KZ 🇰🇿 | @Raydikalx | 796AF0
+    server: 38.107.234.57
+    port: 8443
+    type: vless
+    uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+    tls: true
+    udp: true
+    sni: 3h-kazakhstan1.09vpn.com
+    servername: 3h-kazakhstan1.09vpn.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /vless/
+      headers:
+        Host: 3h-kazakhstan1.09vpn.com
+  - name: NL 🇳🇱 | @Raydikalx | 282A9F
+    server: 11a3aet.al1.safetunn.shop
+    port: 443
+    type: vless
+    uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+    tls: true
+    udp: true
+    sni: 11a3aet.al1.safetunn.shop
+    servername: 11a3aet.al1.safetunn.shop
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: tcp
+    reality-opts:
+      public-key: "7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI"
+      short-id: "8a554f2a5bffb13f"
+  - name: JP 🇯🇵 | @Raydikalx | 5EF5F2
+    server: skk.moe
+    port: 2083
+    type: vless
+    uuid: 019609d6-beeb-4d40-a574-604b734073cf
+    tls: true
+    udp: true
+    sni: rnus1.466688.xyz
+    servername: rnus1.466688.xyz
+    client-fingerprint: chrome
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    - h3
+    ws-opts:
+      path: /secure-xhttp?https://t.me/QiangLieTuiJian
+      headers:
+        Host: rnus1.466688.xyz
+  - name: NG 🇳🇬 | @Raydikalx | 5430EB
+    server: b99f90x.es2.hopnode.icu
+    port: 443
+    type: vless
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    udp: true
+    sni: b99f90x.es2.hopnode.icu
+    servername: b99f90x.es2.hopnode.icu
+    client-fingerprint: chrome
+    network: xhttp
+    packet-encoding: xudp
+    ws-opts:
+      path: /1ea3c31d6df9
+    reality-opts:
+      public-key: "tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ"
+      short-id: "dcbb9788acdda38b"
+  - name: NL 🇳🇱 | @Raydikalx | RU➜NL 91100C
+    server: r8.pythonmakemigreat.wiki
+    port: 443
+    type: vless
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    tls: true
+    udp: true
+    sni: cdn.study.golangwikito.cfd
+    servername: cdn.study.golangwikito.cfd
+    client-fingerprint: firefox
+    network: xhttp
+    ws-opts:
+      path: /
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+  - name: NL 🇳🇱 | @Raydikalx | 41F8ED
+    server: 51.158.206.26
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: true
+    udp: true
+    sni: fuck.rkn
+    servername: fuck.rkn
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: FI 🇫🇮 | @Raydikalx | 249B46
+    server: fi-outgress.cdn.msemse.ru
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: fi-outgress.cdn.msemse.ru
+    servername: fi-outgress.cdn.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
+      short-id: "56cf3d9448b626bf"
+  - name: NL 🇳🇱 | @Raydikalx | 2213E0
+    type: ss
+    server: 82.38.31.204
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: AT 🇦🇹 | @Raydikalx | 973939
+    server: 154.47.19.45
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: US 🇺🇸 | @Raydikalx | 028A48
+    server: guanwang.awsno.com
+    port: 443
+    type: vmess
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    sni: null
+    udp: true
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: ''
+  - name: CA 🇨🇦 | @Raydikalx | 4BA3A6
+    server: 23.162.200.198
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: raw
+    tls: false
+    sni: null
+    udp: true
+  - name: DE 🇩🇪 | @Raydikalx | 536206
+    server: 188.114.97.6
+    port: 2083
+    type: vless
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    tls: true
+    udp: true
+    sni: site.check-looks.space
+    servername: site.check-looks.space
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      headers:
+        Host: site.check-looks.space
+  - name: JP 🇯🇵 | @Raydikalx | 8240DF
+    server: ip.sb
+    port: 2083
+    type: vless
+    uuid: 019609d6-beeb-4d40-a574-604b734073cf
+    tls: true
+    udp: true
+    sni: rnus1.466688.xyz
+    servername: rnus1.466688.xyz
+    client-fingerprint: chrome
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    - h3
+    ws-opts:
+      path: /secure-xhttp?https://t.me/QiangLieTuiJian
+      headers:
+        Host: rnus1.466688.xyz
+  - name: FR 🇫🇷 | @Raydikalx | 165A21
+    server: 62.210.91.2
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: true
+    udp: true
+    sni: fuck.rkn
+    servername: fuck.rkn
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: NG 🇳🇬 | @Raydikalx | C286E0
+    server: 82.41.188.107
+    port: 443
+    type: vless
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    udp: true
+    sni: b99f90x.es2.hopnode.icu
+    servername: b99f90x.es2.hopnode.icu
+    client-fingerprint: firefox
+    network: xhttp
+    ws-opts:
+      path: /1ea3c31d6df9
+    reality-opts:
+      public-key: "tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ"
+      short-id: "dcbb9788acdda38b"
+  - name: JP 🇯🇵 | @Raydikalx | 29261B
+    server: 188.114.99.0
+    port: 443
+    type: vless
+    uuid: 8344360f-0349-4784-a19f-33fd92e89389
+    tls: true
+    udp: true
+    sni: sync.2ml.bid
+    servername: sync.2ml.bid
+    client-fingerprint: unsafe
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v3-direct
+  - name: 🇪🇪 JP 🇯🇵 | @Raydikalx | 7EE5CB
+    server: 172.67.192.112
+    port: 443
+    type: vless
+    uuid: 8344360f-0349-4784-a19f-33fd92e89389
+    tls: true
+    udp: true
+    sni: sync.2ml.bid
+    servername: sync.2ml.bid
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v3-direct
+  - name: RO 🇷🇴 | @Raydikalx | DEF02E
+    server: 194.242.46.101
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: buchacloud.msemse.ru
+    servername: buchacloud.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: raw
+    reality-opts:
+      public-key: "O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE"
+      short-id: "15a718e184b318cd"
+  - name: NL 🇳🇱 | @Raydikalx | D6A012
+    type: ss
+    server: 82.38.31.218
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: AT 🇦🇹 | @Raydikalx | CB67C6
+    type: ss
+    server: 154.47.19.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: CH 🇨🇭 | @Raydikalx | 193B34
+    server: 149.50.214.5
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    udp: true
+    sni: cloudflare.com
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    network: tcp
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: US 🇺🇸 | @Raydikalx | 94BA12
+    server: 84.17.41.2
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: false
+    sni: 84.17.41.2
+    udp: true
+  - name: US 🇺🇸 | @Raydikalx | B5E24A
+    server: 15.204.97.219
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: true
+    udp: true
+    sni: fuck.rkn
+    servername: fuck.rkn
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    network: tcp
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+  - name: JP 🇯🇵 | @Raydikalx | 1D7354
+    server: cf2.466688.xyz
+    port: 2083
+    type: vless
+    uuid: 019609d6-beeb-4d40-a574-604b734073cf
+    tls: true
+    udp: true
+    sni: rnus1.466688.xyz
+    servername: rnus1.466688.xyz
+    client-fingerprint: chrome
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    - h3
+    ws-opts:
+      path: /secure-xhttp?https://t.me/QiangLieTuiJian
+      headers:
+        Host: rnus1.466688.xyz
+  - name: NL 🇳🇱 | @Raydikalx | 7FB3EC
+    server: nl-globalcdn.msemse.ru
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: nl-globalcdn.msemse.ru
+    servername: nl-globalcdn.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    network: raw
+    reality-opts:
+      public-key: "uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE"
+      short-id: "c68cb2aa8432aeb8"
+  - name: NL 🇳🇱 | @Raydikalx | CD0FA7
+    type: ss
+    server: 82.38.31.162
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: AT 🇦🇹 | @Raydikalx | A44692
+    type: ss
+    server: 154.47.19.43
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: US 🇺🇸 | @Raydikalx | F2583B
+    server: 67.220.85.46
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: false
+    sni: 67.220.85.46
+    udp: true
+  - name: US 🇺🇸 | @Raydikalx | 47E914
+    server: 15.204.97.216
+    port: 23576
+    type: vless
+    uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+    tls: true
+    udp: true
+    sni: fuck.rkn
+    servername: fuck.rkn
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    network: tcp
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+  - name: JP 🇯🇵 | @Raydikalx | A20B25
+    server: cf1.466688.xyz
+    port: 2083
+    type: vless
+    uuid: 019609d6-beeb-4d40-a574-604b734073cf
+    tls: true
+    udp: true
+    sni: rnus1.466688.xyz
+    servername: rnus1.466688.xyz
+    client-fingerprint: chrome
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    - h3
+    ws-opts:
+      path: /secure-xhttp?https://t.me/QiangLieTuiJian
+      headers:
+        Host: rnus1.466688.xyz
+  - name: NL 🇳🇱 | @Raydikalx | 37A1E6
+    server: swi-mws.msemse.ru
+    port: 443
+    type: vless
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    udp: true
+    sni: swi-mws.msemse.ru
+    servername: swi-mws.msemse.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: "nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw"
+      short-id: "eb13cdb2a5bce514"
+  - name: NL 🇳🇱 | @Raydikalx | 1605BD
+    type: ss
+    server: 82.38.31.203
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: NL 🇳🇱 | @Raydikalx | DB2252
+    type: ss
+    server: 193.29.139.223
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: AT 🇦🇹 | @Raydikalx | 3EFF1D
+    type: ss
+    server: 154.47.19.38
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: CH 🇨🇭 | @Raydikalx | 0B5D7C
+    type: ss
+    server: 149.50.214.5
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: SG 🇸🇬 | @Raydikalx | 8B6F73
+    server: 149.88.23.202
+    port: 18000
+    type: vmess
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: false
+    sni: 149.88.23.202
+    udp: true
+  - name: 🇪🇪EE_1|1.4MB/s
+    server: brba.onlinevsegda.com
+    port: 443
+    type: vless
+    uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+    tls: true
+    udp: true
+    sni: brba.onlinevsegda.com
+    servername: brba.onlinevsegda.com
+    client-fingerprint: firefox
+    network: xhttp
+    alpn:
+    - h2
+    - http/1.1
+    ws-opts:
+      path: /assets/transport/
+      headers:
+        Host: brba.onlinevsegda.com
+  - name: 🇭🇰HK_1|1.1MB/s
+    type: ss
+    server: vpn.ruby-chatgpt.cn
+    port: 8313
+    cipher: chacha20-ietf-poly1305
+    password: lengyue!
+    udp: true
+  - name: 🇭🇰HK_2|1.9MB/s
+    type: ss
+    server: vpn.ruby-chatgpt.cn
+    port: 8388
+    cipher: chacha20-ietf-poly1305
+    password: FZh5icSzB5JbuesNccpBP7LL
+    udp: true
+  - name: 🇮🇹IT_1|1.4MB/s
+    server: 104.105.95.80
+    port: 52446
+    type: hysteria2
+    password: 28b48446ccb714a831ed40b9dbd845e9
+    udp: true
+    sni: api.push.apple.com
+    skip-cert-verify: true
+    obfs: salamander
+    obfs-password: 38db7215428a2328ac66f512b3782c7d
+  - name: 🇳🇱NL_1|2.2MB/s
+    server: 172.239.240.66
+    port: 47751
+    type: hysteria2
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    udp: true
+    sni: api.push.apple.com
+    skip-cert-verify: true
+    obfs: salamander
+    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|e1f5|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.63
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|b8af|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.81
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|f92b|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.27
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|2d27|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.99
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|8e6f|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.72
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|bc46|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.54
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|6a01|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.18
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|1cc0|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.36
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|468f|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.45
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇳🇱 nl|5013|puddincat07@Telegram
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.90
+    type: ss
+  - client-fingerprint: chrome
+    name: xx|14f5|puddincat07@Telegram
+    password: d7563108-615c-4338-a7bd-77f359869a4a
+    port: 20028
+    server: sclass-b1.catcat321.com
+    skip-cert-verify: true
+    sni: hk.catxstar.com
+    type: trojan
+    udp: true
+  - name: 🇨🇭 CH_speednode_0002
+    server: 84.75.165.26
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇪🇸 ES_speednode_0015
+    server: 217.217.212.35
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇬🇧 GB_speednode_0024
+    server: 82.152.192.52
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇬🇧 GB_speednode_0025
+    server: 82.153.62.44
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇬🇧 GB_speednode_0026
+    server: 87.86.208.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇬🇧 GB_speednode_0027
+    server: 82.110.60.44
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇭🇺 HU_speednode_0029
+    server: 87.229.48.15
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇭🇺 HU_speednode_0030
+    server: 87.229.48.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0031
+    server: 151.244.213.27
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: IR_speednode_0032
+    server: 151.244.213.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: IR_speednode_0033
+    server: 151.242.20.26
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0035
+    server: 151.244.213.42
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0036
+    server: 151.244.213.26
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0037
+    server: 151.244.213.35
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0038
+    server: 151.244.213.60
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0039
+    server: 151.244.213.24
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0040
+    server: 151.244.213.53
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0041
+    server: 151.244.213.62
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0042
+    server: 151.244.213.45
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: IR_speednode_0043
+    server: 151.244.213.51
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: IR_speednode_0044
+    server: 151.244.213.6
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇮🇹 IT_speednode_0045
+    server: 202.50.253.69
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇯🇵 JP_speednode_0046
+    server: sclass-c2.catcat321.com
+    port: 20003
+    type: trojan
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+    udp: true
+  - name: 🇳🇱 NL_speednode_0069
+    server: 217.119.143.9
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: random
+    servername: cloudflare.com
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    network: tcp
+    udp: true
+    sni: cloudflare.com
+  - name: 🇸🇪 SE_speednode_0123
+    server: 45.159.13.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇸🇬 SG_speednode_0148
+    server: 13.229.94.83
+    port: 8443
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    udp: true
+  - name: 🇹🇭 TH_speednode_0150
+    server: 119.59.98.52
+    port: 443
+    type: vless
+    uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A"
+      short-id: "a6d88500078b6e0e"
+    network: tcp
+    udp: true
+    sni: www.cloudflare.com
+  - name: 🇺🇦 UA_speednode_0151
+    server: 178.94.213.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0152
+    server: 178.93.231.6
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0153
+    server: 178.93.231.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0154
+    server: 91.124.168.18
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🇺🇦 UA_speednode_0155
+    server: 91.124.168.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🇺🇦 UA_speednode_0156
+    server: 91.124.168.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0157
+    server: 91.124.168.15
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0158
+    server: 91.124.168.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇦 UA_speednode_0159
+    server: 91.124.168.6
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0162
+    server: 188.208.48.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0165
+    server: 68.67.199.44
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0171
+    server: 64.204.147.69
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0172
+    server: 64.204.147.53
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0173
+    server: 64.204.147.161
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0183
+    server: 140.174.60.5
+    port: 443
+    type: vless
+    uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: "yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI"
+      short-id: "203a26ad1f416a64"
+    network: tcp
+    udp: true
+    sni: www.cloudflare.com
+  - name: 🇺🇸 US_speednode_0187
+    server: 108.181.14.35
+    port: 443
+    type: vless
+    uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    servername: www.cloudflare.com
+    reality-opts:
+      public-key: "grv-cXqC1lkiff7RHIdylDZXBFowubLzG7i9CndZjgg"
+      short-id: "f31e089fd01a4285"
+    network: tcp
+    udp: true
+    sni: www.cloudflare.com
+  - name: 🇺🇸 US_speednode_0188
+    server: 178.208.186.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0227
+    server: 193.151.161.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0236
+    server: 188.208.49.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0243
+    server: 188.208.49.15
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0255
+    server: 188.208.48.6
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0268
+    server: 188.208.49.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0270
+    server: 188.208.48.15
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0271
+    server: 188.208.48.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🇺🇸 US_speednode_0272
+    server: 193.151.161.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0273
+    server: prsv.space.done.s-keno.ru
+    port: 443
+    type: vless
+    uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
+    flow: xtls-rprx-vision
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    servername: prsv.space.done.s-keno.ru
+    alpn:
+    - h2
+    - http/1.1
+    udp: true
+    sni: prsv.space.done.s-keno.ru
+  - name: 🇺🇸 US_speednode_0280
+    server: 188.208.48.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+  - name: 🇺🇸 US_speednode_0284
+    server: 64.204.147.89
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: false
+    servername: xmfhlpy.com
+    udp: true
+    sni: xmfhlpy.com
+proxy-groups:
+  - name: "♻️ 自动选择"
+    type: url-test
+    proxies:
+      - "⚠️ 本组仅作展示·请勿选择"
+      - "🇩🇪 01"
+      - "🇯🇵 02"
+      - "03"
+      - "04"
+      - "05"
+      - "06"
+      - "07"
+      - "🇩🇪 08"
+      - "🇩🇪 09"
+      - "🇩🇪 10"
+      - "19"
+      - "🇦🇲_AM_亚美尼亚"
+      - "🇹🇼_TW_中国台湾"
+      - "🇪🇸_ES_西班牙"
+      - "🇺🇸_US_美国"
+      - "🇺🇸_US_美国_1"
+      - "🇩🇪_DE_德国"
+      - "🇩🇪_DE_德国_1"
+      - "🇩🇪_DE_德国_2"
+      - "🇺🇸_US_美国_2"
+      - "🇺🇸_US_美国->🇫🇮_FI_芬兰"
+      - "🇩🇪_DE_德国_3"
+      - "🇵🇱_PL_波兰"
+      - "🇺🇸_US_美国_3"
+      - "🇭🇰_HK_中国香港->🇸🇬_SG_新加坡"
+      - "🇦🇺_AU_澳大利亚->🇫🇮_FI_芬兰"
+      - "🇯🇵_JP_日本"
+      - "🇹🇷_TR_土耳其->🇳🇱_NL_荷兰"
+      - "🇺🇸_US_美国_4"
+      - "🇨🇳_CN_中国"
+      - "🇭🇰_HK_中国香港"
+      - "🇲🇩_MD_摩尔多瓦"
+      - "🇧🇷 巴西+V2CROSS.COM"
+      - "🇺🇸 美国+V2CROSS.COM"
+      - "🇺🇸 美国+V2CROSS.COM #2"
+      - "🇳🇿 新西兰 V2CROSS.COM"
+      - "DE 🇩🇪 | @Raydikalx | FF306B"
+      - "BG 🇧🇬 | @Raydikalx | 4ECD7F"
+      - "PL 🇵🇱 | @Raydikalx | 68E84A"
+      - "US 🇺🇸 | @Raydikalx | EBEE6F"
+      - "SG 🇸🇬 | @Raydikalx | 2B1038"
+      - "US 🇺🇸 | @Raydikalx | F0B630"
+      - "GB 🇬🇧 | @Raydikalx | 4C816C"
+      - "US 🇺🇸 | @Raydikalx | A934F1"
+      - "NL 🇳🇱 | @Raydikalx | 339D61"
+      - "NL 🇳🇱 | @Raydikalx | E58D4C"
+      - "US 🇺🇸 | @Raydikalx | 9A2303"
+      - "SE 🇸🇪 | @Raydikalx | BD7B38"
+      - "US 🇺🇸 | @Raydikalx | A7CAC8"
+      - "US 🇺🇸 | @Raydikalx | D97259"
+      - "FR 🇫🇷 | @Raydikalx | RU➜FR 4F9EA8"
+      - "KZ 🇰🇿 | @Raydikalx | AD8D69"
+      - "JP 🇯🇵 | @Raydikalx | F39459"
+      - "DK 🇩🇰 | @Raydikalx | 97C8AF"
+      - "FI 🇫🇮 | @Raydikalx | AF13A5"
+      - "CL 🇨🇱 | @Raydikalx | 6FA772"
+      - "PL 🇵🇱 | @Raydikalx | 2261B3"
+      - "CA 🇨🇦 | @Raydikalx | 004741"
+      - "US 🇺🇸 | @Raydikalx | 7C5E74"
+      - "NL 🇳🇱 | @Raydikalx | 069DEC"
+      - "GR 🇬🇷 | @Raydikalx | ED3A3E"
+      - "US 🇺🇸 | @Raydikalx | EFC7C0"
+      - "GB 🇬🇧 | @Raydikalx | EA7629"
+      - "US 🇺🇸 | @Raydikalx | E82A92"
+      - "NL 🇳🇱 | @Raydikalx | F63C08"
+      - "CH 🇨🇭 | @Raydikalx | 15C43B"
+      - "US 🇺🇸 | @Raydikalx | 1590B4"
+      - "US 🇺🇸 | @Raydikalx | 0FC6C0"
+      - "JP 🇯🇵 | @Raydikalx | 295B3A"
+      - "CA 🇨🇦 | @Raydikalx | 31AC44"
+      - "NL 🇳🇱 | @Raydikalx | RU➜NL EB12C8"
+      - "🇷🇺 NG 🇳🇬 | @Raydikalx | RU➜NG 196872"
+      - "PL 🇵🇱 | @Raydikalx | 958164"
+      - "US 🇺🇸 | @Raydikalx | 295845"
+      - "US 🇺🇸 | @Raydikalx | 516E52"
+      - "DE 🇩🇪 | @Raydikalx | DAA70F"
+      - "🇪🇪 NL 🇳🇱 | @Raydikalx | 2A97EE"
+      - "PL 🇵🇱 | @Raydikalx | 49F93B"
+      - "GB 🇬🇧 | @Raydikalx | 4B9793"
+      - "DE 🇩🇪 | @Raydikalx | 689E84"
+      - "DE 🇩🇪 | @Raydikalx | 95036A"
+      - "JP 🇯🇵 | @Raydikalx | 7B4ED8"
+      - "DE 🇩🇪 | @Raydikalx | 026F23"
+      - "US 🇺🇸 | @Raydikalx | 18811D"
+      - "JP 🇯🇵 | @Raydikalx | E75AED"
+      - "DE 🇩🇪 | @Raydikalx | 701753"
+      - "JP 🇯🇵 | @Raydikalx | 8D5604"
+      - "JP 🇯🇵 | @Raydikalx | B6DD2A"
+      - "JP 🇯🇵 | @Raydikalx | 4EDA84"
+      - "BG 🇧🇬 | @Raydikalx | 5E00DC"
+      - "US 🇺🇸 | @Raydikalx | 2F07C6"
+      - "NL 🇳🇱 | @Raydikalx | 584FFA"
+      - "NL 🇳🇱 | @Raydikalx | CB1202"
+      - "NL 🇳🇱 | @Raydikalx | 9E6EB2"
+      - "DE 🇩🇪 | @Raydikalx | CB7DAC"
+      - "US 🇺🇸 | @Raydikalx | F642DA"
+      - "AT 🇦🇹 | @Raydikalx | 1BEBF1"
+      - "AT 🇦🇹 | @Raydikalx | ABF4EF"
+      - "US 🇺🇸 | @Raydikalx | 157557"
+      - "CA 🇨🇦 | @Raydikalx | A7D452"
+      - "KZ 🇰🇿 | @Raydikalx | 796AF0"
+      - "NL 🇳🇱 | @Raydikalx | 282A9F"
+      - "JP 🇯🇵 | @Raydikalx | 5EF5F2"
+      - "NG 🇳🇬 | @Raydikalx | 5430EB"
+      - "NL 🇳🇱 | @Raydikalx | RU➜NL 91100C"
+      - "NL 🇳🇱 | @Raydikalx | 41F8ED"
+      - "FI 🇫🇮 | @Raydikalx | 249B46"
+      - "NL 🇳🇱 | @Raydikalx | 2213E0"
+      - "AT 🇦🇹 | @Raydikalx | 973939"
+      - "US 🇺🇸 | @Raydikalx | 028A48"
+      - "CA 🇨🇦 | @Raydikalx | 4BA3A6"
+      - "DE 🇩🇪 | @Raydikalx | 536206"
+      - "JP 🇯🇵 | @Raydikalx | 8240DF"
+      - "FR 🇫🇷 | @Raydikalx | 165A21"
+      - "NG 🇳🇬 | @Raydikalx | C286E0"
+      - "JP 🇯🇵 | @Raydikalx | 29261B"
+      - "🇪🇪 JP 🇯🇵 | @Raydikalx | 7EE5CB"
+      - "RO 🇷🇴 | @Raydikalx | DEF02E"
+      - "NL 🇳🇱 | @Raydikalx | D6A012"
+      - "AT 🇦🇹 | @Raydikalx | CB67C6"
+      - "CH 🇨🇭 | @Raydikalx | 193B34"
+      - "US 🇺🇸 | @Raydikalx | 94BA12"
+      - "US 🇺🇸 | @Raydikalx | B5E24A"
+      - "JP 🇯🇵 | @Raydikalx | 1D7354"
+      - "NL 🇳🇱 | @Raydikalx | 7FB3EC"
+      - "NL 🇳🇱 | @Raydikalx | CD0FA7"
+      - "AT 🇦🇹 | @Raydikalx | A44692"
+      - "US 🇺🇸 | @Raydikalx | F2583B"
+      - "US 🇺🇸 | @Raydikalx | 47E914"
+      - "JP 🇯🇵 | @Raydikalx | A20B25"
+      - "NL 🇳🇱 | @Raydikalx | 37A1E6"
+      - "NL 🇳🇱 | @Raydikalx | 1605BD"
+      - "NL 🇳🇱 | @Raydikalx | DB2252"
+      - "AT 🇦🇹 | @Raydikalx | 3EFF1D"
+      - "CH 🇨🇭 | @Raydikalx | 0B5D7C"
+      - "SG 🇸🇬 | @Raydikalx | 8B6F73"
+      - "🇪🇪EE_1|1.4MB/s"
+      - "🇭🇰HK_1|1.1MB/s"
+      - "🇭🇰HK_2|1.9MB/s"
+      - "🇮🇹IT_1|1.4MB/s"
+      - "🇳🇱NL_1|2.2MB/s"
+      - "🇳🇱 nl|e1f5|puddincat07@Telegram"
+      - "🇳🇱 nl|b8af|puddincat07@Telegram"
+      - "🇳🇱 nl|f92b|puddincat07@Telegram"
+      - "🇳🇱 nl|2d27|puddincat07@Telegram"
+      - "🇳🇱 nl|8e6f|puddincat07@Telegram"
+      - "🇳🇱 nl|bc46|puddincat07@Telegram"
+      - "🇳🇱 nl|6a01|puddincat07@Telegram"
+      - "🇳🇱 nl|1cc0|puddincat07@Telegram"
+      - "🇳🇱 nl|468f|puddincat07@Telegram"
+      - "🇳🇱 nl|5013|puddincat07@Telegram"
+      - "xx|14f5|puddincat07@Telegram"
+      - "🇨🇭 CH_speednode_0002"
+      - "🇪🇸 ES_speednode_0015"
+      - "🇬🇧 GB_speednode_0024"
+      - "🇬🇧 GB_speednode_0025"
+      - "🇬🇧 GB_speednode_0026"
+      - "🇬🇧 GB_speednode_0027"
+      - "🇭🇺 HU_speednode_0029"
+      - "🇭🇺 HU_speednode_0030"
+      - "IR_speednode_0031"
+      - "IR_speednode_0032"
+      - "IR_speednode_0033"
+      - "IR_speednode_0035"
+      - "IR_speednode_0036"
+      - "IR_speednode_0037"
+      - "IR_speednode_0038"
+      - "IR_speednode_0039"
+      - "IR_speednode_0040"
+      - "IR_speednode_0041"
+      - "IR_speednode_0042"
+      - "IR_speednode_0043"
+      - "IR_speednode_0044"
+      - "🇮🇹 IT_speednode_0045"
+      - "🇯🇵 JP_speednode_0046"
+      - "🇳🇱 NL_speednode_0069"
+      - "🇸🇪 SE_speednode_0123"
+      - "🇸🇬 SG_speednode_0148"
+      - "🇹🇭 TH_speednode_0150"
+      - "🇺🇦 UA_speednode_0151"
+      - "🇺🇦 UA_speednode_0152"
+      - "🇺🇦 UA_speednode_0153"
+      - "🇺🇦 UA_speednode_0154"
+      - "🇺🇦 UA_speednode_0155"
+      - "🇺🇦 UA_speednode_0156"
+      - "🇺🇦 UA_speednode_0157"
+      - "🇺🇦 UA_speednode_0158"
+      - "🇺🇦 UA_speednode_0159"
+      - "🇺🇸 US_speednode_0162"
+      - "🇺🇸 US_speednode_0165"
+      - "🇺🇸 US_speednode_0171"
+      - "🇺🇸 US_speednode_0172"
+      - "🇺🇸 US_speednode_0173"
+      - "🇺🇸 US_speednode_0183"
+      - "🇺🇸 US_speednode_0187"
+      - "🇺🇸 US_speednode_0188"
+      - "🇺🇸 US_speednode_0227"
+      - "🇺🇸 US_speednode_0236"
+      - "🇺🇸 US_speednode_0243"
+      - "🇺🇸 US_speednode_0255"
+      - "🇺🇸 US_speednode_0268"
+      - "🇺🇸 US_speednode_0270"
+      - "🇺🇸 US_speednode_0271"
+      - "🇺🇸 US_speednode_0272"
+      - "🇺🇸 US_speednode_0273"
+      - "🇺🇸 US_speednode_0280"
+      - "🇺🇸 US_speednode_0284"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: "🚀 手动选择"
+    type: select
+    proxies:
+      - "♻️ 自动选择"
+      - "⚠️ 本组仅作展示·请勿选择"
+      - "🇩🇪 01"
+      - "🇯🇵 02"
+      - "03"
+      - "04"
+      - "05"
+      - "06"
+      - "07"
+      - "🇩🇪 08"
+      - "🇩🇪 09"
+      - "🇩🇪 10"
+      - "19"
+      - "🇦🇲_AM_亚美尼亚"
+      - "🇹🇼_TW_中国台湾"
+      - "🇪🇸_ES_西班牙"
+      - "🇺🇸_US_美国"
+      - "🇺🇸_US_美国_1"
+      - "🇩🇪_DE_德国"
+      - "🇩🇪_DE_德国_1"
+      - "🇩🇪_DE_德国_2"
+      - "🇺🇸_US_美国_2"
+      - "🇺🇸_US_美国->🇫🇮_FI_芬兰"
+      - "🇩🇪_DE_德国_3"
+      - "🇵🇱_PL_波兰"
+      - "🇺🇸_US_美国_3"
+      - "🇭🇰_HK_中国香港->🇸🇬_SG_新加坡"
+      - "🇦🇺_AU_澳大利亚->🇫🇮_FI_芬兰"
+      - "🇯🇵_JP_日本"
+      - "🇹🇷_TR_土耳其->🇳🇱_NL_荷兰"
+      - "🇺🇸_US_美国_4"
+      - "🇨🇳_CN_中国"
+      - "🇭🇰_HK_中国香港"
+      - "🇲🇩_MD_摩尔多瓦"
+      - "🇧🇷 巴西+V2CROSS.COM"
+      - "🇺🇸 美国+V2CROSS.COM"
+      - "🇺🇸 美国+V2CROSS.COM #2"
+      - "🇳🇿 新西兰 V2CROSS.COM"
+      - "DE 🇩🇪 | @Raydikalx | FF306B"
+      - "BG 🇧🇬 | @Raydikalx | 4ECD7F"
+      - "PL 🇵🇱 | @Raydikalx | 68E84A"
+      - "US 🇺🇸 | @Raydikalx | EBEE6F"
+      - "SG 🇸🇬 | @Raydikalx | 2B1038"
+      - "US 🇺🇸 | @Raydikalx | F0B630"
+      - "GB 🇬🇧 | @Raydikalx | 4C816C"
+      - "US 🇺🇸 | @Raydikalx | A934F1"
+      - "NL 🇳🇱 | @Raydikalx | 339D61"
+      - "NL 🇳🇱 | @Raydikalx | E58D4C"
+      - "US 🇺🇸 | @Raydikalx | 9A2303"
+      - "SE 🇸🇪 | @Raydikalx | BD7B38"
+      - "US 🇺🇸 | @Raydikalx | A7CAC8"
+      - "US 🇺🇸 | @Raydikalx | D97259"
+      - "FR 🇫🇷 | @Raydikalx | RU➜FR 4F9EA8"
+      - "KZ 🇰🇿 | @Raydikalx | AD8D69"
+      - "JP 🇯🇵 | @Raydikalx | F39459"
+      - "DK 🇩🇰 | @Raydikalx | 97C8AF"
+      - "FI 🇫🇮 | @Raydikalx | AF13A5"
+      - "CL 🇨🇱 | @Raydikalx | 6FA772"
+      - "PL 🇵🇱 | @Raydikalx | 2261B3"
+      - "CA 🇨🇦 | @Raydikalx | 004741"
+      - "US 🇺🇸 | @Raydikalx | 7C5E74"
+      - "NL 🇳🇱 | @Raydikalx | 069DEC"
+      - "GR 🇬🇷 | @Raydikalx | ED3A3E"
+      - "US 🇺🇸 | @Raydikalx | EFC7C0"
+      - "GB 🇬🇧 | @Raydikalx | EA7629"
+      - "US 🇺🇸 | @Raydikalx | E82A92"
+      - "NL 🇳🇱 | @Raydikalx | F63C08"
+      - "CH 🇨🇭 | @Raydikalx | 15C43B"
+      - "US 🇺🇸 | @Raydikalx | 1590B4"
+      - "US 🇺🇸 | @Raydikalx | 0FC6C0"
+      - "JP 🇯🇵 | @Raydikalx | 295B3A"
+      - "CA 🇨🇦 | @Raydikalx | 31AC44"
+      - "NL 🇳🇱 | @Raydikalx | RU➜NL EB12C8"
+      - "🇷🇺 NG 🇳🇬 | @Raydikalx | RU➜NG 196872"
+      - "PL 🇵🇱 | @Raydikalx | 958164"
+      - "US 🇺🇸 | @Raydikalx | 295845"
+      - "US 🇺🇸 | @Raydikalx | 516E52"
+      - "DE 🇩🇪 | @Raydikalx | DAA70F"
+      - "🇪🇪 NL 🇳🇱 | @Raydikalx | 2A97EE"
+      - "PL 🇵🇱 | @Raydikalx | 49F93B"
+      - "GB 🇬🇧 | @Raydikalx | 4B9793"
+      - "DE 🇩🇪 | @Raydikalx | 689E84"
+      - "DE 🇩🇪 | @Raydikalx | 95036A"
+      - "JP 🇯🇵 | @Raydikalx | 7B4ED8"
+      - "DE 🇩🇪 | @Raydikalx | 026F23"
+      - "US 🇺🇸 | @Raydikalx | 18811D"
+      - "JP 🇯🇵 | @Raydikalx | E75AED"
+      - "DE 🇩🇪 | @Raydikalx | 701753"
+      - "JP 🇯🇵 | @Raydikalx | 8D5604"
+      - "JP 🇯🇵 | @Raydikalx | B6DD2A"
+      - "JP 🇯🇵 | @Raydikalx | 4EDA84"
+      - "BG 🇧🇬 | @Raydikalx | 5E00DC"
+      - "US 🇺🇸 | @Raydikalx | 2F07C6"
+      - "NL 🇳🇱 | @Raydikalx | 584FFA"
+      - "NL 🇳🇱 | @Raydikalx | CB1202"
+      - "NL 🇳🇱 | @Raydikalx | 9E6EB2"
+      - "DE 🇩🇪 | @Raydikalx | CB7DAC"
+      - "US 🇺🇸 | @Raydikalx | F642DA"
+      - "AT 🇦🇹 | @Raydikalx | 1BEBF1"
+      - "AT 🇦🇹 | @Raydikalx | ABF4EF"
+      - "US 🇺🇸 | @Raydikalx | 157557"
+      - "CA 🇨🇦 | @Raydikalx | A7D452"
+      - "KZ 🇰🇿 | @Raydikalx | 796AF0"
+      - "NL 🇳🇱 | @Raydikalx | 282A9F"
+      - "JP 🇯🇵 | @Raydikalx | 5EF5F2"
+      - "NG 🇳🇬 | @Raydikalx | 5430EB"
+      - "NL 🇳🇱 | @Raydikalx | RU➜NL 91100C"
+      - "NL 🇳🇱 | @Raydikalx | 41F8ED"
+      - "FI 🇫🇮 | @Raydikalx | 249B46"
+      - "NL 🇳🇱 | @Raydikalx | 2213E0"
+      - "AT 🇦🇹 | @Raydikalx | 973939"
+      - "US 🇺🇸 | @Raydikalx | 028A48"
+      - "CA 🇨🇦 | @Raydikalx | 4BA3A6"
+      - "DE 🇩🇪 | @Raydikalx | 536206"
+      - "JP 🇯🇵 | @Raydikalx | 8240DF"
+      - "FR 🇫🇷 | @Raydikalx | 165A21"
+      - "NG 🇳🇬 | @Raydikalx | C286E0"
+      - "JP 🇯🇵 | @Raydikalx | 29261B"
+      - "🇪🇪 JP 🇯🇵 | @Raydikalx | 7EE5CB"
+      - "RO 🇷🇴 | @Raydikalx | DEF02E"
+      - "NL 🇳🇱 | @Raydikalx | D6A012"
+      - "AT 🇦🇹 | @Raydikalx | CB67C6"
+      - "CH 🇨🇭 | @Raydikalx | 193B34"
+      - "US 🇺🇸 | @Raydikalx | 94BA12"
+      - "US 🇺🇸 | @Raydikalx | B5E24A"
+      - "JP 🇯🇵 | @Raydikalx | 1D7354"
+      - "NL 🇳🇱 | @Raydikalx | 7FB3EC"
+      - "NL 🇳🇱 | @Raydikalx | CD0FA7"
+      - "AT 🇦🇹 | @Raydikalx | A44692"
+      - "US 🇺🇸 | @Raydikalx | F2583B"
+      - "US 🇺🇸 | @Raydikalx | 47E914"
+      - "JP 🇯🇵 | @Raydikalx | A20B25"
+      - "NL 🇳🇱 | @Raydikalx | 37A1E6"
+      - "NL 🇳🇱 | @Raydikalx | 1605BD"
+      - "NL 🇳🇱 | @Raydikalx | DB2252"
+      - "AT 🇦🇹 | @Raydikalx | 3EFF1D"
+      - "CH 🇨🇭 | @Raydikalx | 0B5D7C"
+      - "SG 🇸🇬 | @Raydikalx | 8B6F73"
+      - "🇪🇪EE_1|1.4MB/s"
+      - "🇭🇰HK_1|1.1MB/s"
+      - "🇭🇰HK_2|1.9MB/s"
+      - "🇮🇹IT_1|1.4MB/s"
+      - "🇳🇱NL_1|2.2MB/s"
+      - "🇳🇱 nl|e1f5|puddincat07@Telegram"
+      - "🇳🇱 nl|b8af|puddincat07@Telegram"
+      - "🇳🇱 nl|f92b|puddincat07@Telegram"
+      - "🇳🇱 nl|2d27|puddincat07@Telegram"
+      - "🇳🇱 nl|8e6f|puddincat07@Telegram"
+      - "🇳🇱 nl|bc46|puddincat07@Telegram"
+      - "🇳🇱 nl|6a01|puddincat07@Telegram"
+      - "🇳🇱 nl|1cc0|puddincat07@Telegram"
+      - "🇳🇱 nl|468f|puddincat07@Telegram"
+      - "🇳🇱 nl|5013|puddincat07@Telegram"
+      - "xx|14f5|puddincat07@Telegram"
+      - "🇨🇭 CH_speednode_0002"
+      - "🇪🇸 ES_speednode_0015"
+      - "🇬🇧 GB_speednode_0024"
+      - "🇬🇧 GB_speednode_0025"
+      - "🇬🇧 GB_speednode_0026"
+      - "🇬🇧 GB_speednode_0027"
+      - "🇭🇺 HU_speednode_0029"
+      - "🇭🇺 HU_speednode_0030"
+      - "IR_speednode_0031"
+      - "IR_speednode_0032"
+      - "IR_speednode_0033"
+      - "IR_speednode_0035"
+      - "IR_speednode_0036"
+      - "IR_speednode_0037"
+      - "IR_speednode_0038"
+      - "IR_speednode_0039"
+      - "IR_speednode_0040"
+      - "IR_speednode_0041"
+      - "IR_speednode_0042"
+      - "IR_speednode_0043"
+      - "IR_speednode_0044"
+      - "🇮🇹 IT_speednode_0045"
+      - "🇯🇵 JP_speednode_0046"
+      - "🇳🇱 NL_speednode_0069"
+      - "🇸🇪 SE_speednode_0123"
+      - "🇸🇬 SG_speednode_0148"
+      - "🇹🇭 TH_speednode_0150"
+      - "🇺🇦 UA_speednode_0151"
+      - "🇺🇦 UA_speednode_0152"
+      - "🇺🇦 UA_speednode_0153"
+      - "🇺🇦 UA_speednode_0154"
+      - "🇺🇦 UA_speednode_0155"
+      - "🇺🇦 UA_speednode_0156"
+      - "🇺🇦 UA_speednode_0157"
+      - "🇺🇦 UA_speednode_0158"
+      - "🇺🇦 UA_speednode_0159"
+      - "🇺🇸 US_speednode_0162"
+      - "🇺🇸 US_speednode_0165"
+      - "🇺🇸 US_speednode_0171"
+      - "🇺🇸 US_speednode_0172"
+      - "🇺🇸 US_speednode_0173"
+      - "🇺🇸 US_speednode_0183"
+      - "🇺🇸 US_speednode_0187"
+      - "🇺🇸 US_speednode_0188"
+      - "🇺🇸 US_speednode_0227"
+      - "🇺🇸 US_speednode_0236"
+      - "🇺🇸 US_speednode_0243"
+      - "🇺🇸 US_speednode_0255"
+      - "🇺🇸 US_speednode_0268"
+      - "🇺🇸 US_speednode_0270"
+      - "🇺🇸 US_speednode_0271"
+      - "🇺🇸 US_speednode_0272"
+      - "🇺🇸 US_speednode_0273"
+      - "🇺🇸 US_speednode_0280"
+      - "🇺🇸 US_speednode_0284"
+rules:
+  - "MATCH,🚀 手动选择"
