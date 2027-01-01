@@ -1,10 +1,15 @@
 {
-  "updated": "2027-01-01 17:41:57",
+  "updated": "2027-01-02 07:30:21",
   "source": "https://github.com/free18/v2ray",
   "total": 11,
   "ok": 10,
   "retention_days": 7,
   "history": [
+    {
+      "date": "20270102_0730",
+      "label": "2027-01-02 07:30",
+      "count": 10
+    },
     {
       "date": "20270101_1741",
       "label": "2027-01-01 17:41",
@@ -89,21 +94,6 @@
       "date": "20261227_0719",
       "label": "2026-12-27 07:19",
       "count": 11
-    },
-    {
-      "date": "20261226_1727",
-      "label": "2026-12-26 17:27",
-      "count": 12
-    },
-    {
-      "date": "20261226_1532",
-      "label": "2026-12-26 15:32",
-      "count": 12
-    },
-    {
-      "date": "20261226_0730",
-      "label": "2026-12-26 07:30",
-      "count": 11
     }
   ],
   "records": [
@@ -114,9 +104,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "01_list.meta.yml",
-      "bytes": 117209,
-      "raw_bytes": 522687,
-      "nodes": 399,
+      "bytes": 103456,
+      "raw_bytes": 509578,
+      "nodes": 338,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -128,8 +118,8 @@
       "date_replaced": false,
       "status": "ok",
       "file": "02_clash_config.yaml",
-      "bytes": 7797,
-      "raw_bytes": 6390,
+      "bytes": 7369,
+      "raw_bytes": 6137,
       "nodes": 28,
       "kind": "clash-yaml",
       "error": null,
@@ -170,9 +160,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "05_sub",
-      "bytes": 3884,
-      "raw_bytes": 3884,
-      "nodes": 11,
+      "bytes": 4180,
+      "raw_bytes": 4180,
+      "nodes": 12,
       "kind": "base64-subscription",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -180,7 +170,7 @@
     {
       "index": 6,
       "source_url": "https://static.v2rayshare.net/2026/12/20261216.yaml",
-      "fetch_url": "https://static.v2rayshare.net/2027/01/20270101.yaml",
+      "fetch_url": "https://static.v2rayshare.net/2027/01/20270102.yaml",
       "date_replaced": true,
       "status": "failed",
       "file": null,
@@ -211,9 +201,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "08_clash.yml",
-      "bytes": 128434,
-      "raw_bytes": 765851,
-      "nodes": 435,
+      "bytes": 124915,
+      "raw_bytes": 735749,
+      "nodes": 416,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -225,9 +215,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "09_sub.yaml",
-      "bytes": 24875,
-      "raw_bytes": 30377,
-      "nodes": 88,
+      "bytes": 25359,
+      "raw_bytes": 30866,
+      "nodes": 90,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/plain; charset=utf-8"
@@ -239,8 +229,8 @@
       "date_replaced": false,
       "status": "ok",
       "file": "10_mf-clash-smart.yaml",
-      "bytes": 33828,
-      "raw_bytes": 44538,
+      "bytes": 35580,
+      "raw_bytes": 46326,
       "nodes": 100,
       "kind": "clash-yaml",
       "error": null,
@@ -253,9 +243,9 @@
       "date_replaced": false,
       "status": "ok",
       "file": "11_list.meta.yml",
-      "bytes": 91942,
-      "raw_bytes": 112142,
-      "nodes": 217,
+      "bytes": 416567,
+      "raw_bytes": 435938,
+      "nodes": 1540,
       "kind": "clash-yaml",
       "error": null,
       "content_type": "text/yaml; charset=utf-8"
